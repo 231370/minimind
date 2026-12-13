@@ -15,7 +15,7 @@ def main():
             rows.append({'epoch':int(epoch),'epochs':int(epochs),'step':int(step),'iters':int(iters),'global_microbatch':(int(epoch)-1)*int(iters)+int(step),'loss':float(loss),'lr':float(lr),'eta_remaining_min':float(eta)})
         dest=ROOT/'results/training'; dest.mkdir(parents=True,exist_ok=True)
         with (dest/f'{name}.csv').open('w') as f:
-            w=csv.DictWriter(f,fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+            w=csv.DictWriter(f,fieldnames=list(rows[0]),lineterminator="\n"); w.writeheader(); w.writerows(rows)
         fig,axes=plt.subplots(2,1,figsize=(9,6),sharex=True)
         axes[0].plot([r['global_microbatch'] for r in rows],[r['loss'] for r in rows],alpha=.3,label='logged batch loss')
         smooth=[sum(r['loss'] for r in rows[max(0,i-49):i+1])/len(rows[max(0,i-49):i+1]) for i in range(len(rows))]
