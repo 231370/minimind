@@ -55,3 +55,25 @@ def test_small_model_cache_and_generation():
     assert torch.equal(a,b); assert cache[0][0].shape==(1,11,2,16)
     reference=m.generate(ids,max_new_tokens=8,do_sample=False,temperature=1,top_k=0,top_p=1,eos_token_id=None)
     assert torch.equal(a,reference[:,ids.shape[1]:])
+
+def test_protocol_b_identical_and_a_distinct():
+    from experiments.common import tokenizer
+    tok=tokenizer(); s=sample()
+    assert prompt_text(tok,s,'pretrain','B')==prompt_text(tok,s,'sft','B')
+    assert prompt_text(tok,s,'pretrain','A')!=prompt_text(tok,s,'sft','A')
+
+def test_resume_cli_appends_missing_only(tmp_path,monkeypatch):
+    import sys
+    import experiments.evaluate as ev
+    weight=tmp_path/'weight'; weight.write_bytes(b'fake')
+    dest=tmp_path/'out'; calls=[]
+    monkeypatch.setattr(ev,'load_model',lambda *args,**kw:object())
+    def fake_generate(model,ids,steps,cache,eos):
+        calls.append(1); return torch.tensor([[eos]]),{'total_s':.1},None
+    monkeypatch.setattr(ev,'greedy',fake_generate)
+    monkeypatch.setattr(sys,'argv',['evaluate','--weight',str(weight),'--kind','sft','--split','dev','--pilot','--output',str(dest)])
+    ev.main(); assert len(calls)==6
+    rows=(dest/'samples.jsonl').read_text().splitlines(); (dest/'samples.jsonl').write_text('\n'.join(rows[:3])+'\n')
+    ev.main(); assert len(calls)==9
+    assert len((dest/'samples.jsonl').read_text().splitlines())==6
+    ev.main(); assert len(calls)==9

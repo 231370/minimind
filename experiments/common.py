@@ -2,6 +2,8 @@ import hashlib
 import json
 import subprocess
 import time
+import platform
+import sys
 from pathlib import Path
 import torch
 from transformers import AutoTokenizer
@@ -22,11 +24,17 @@ def dump(path, value):
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(value, ensure_ascii=False, indent=2) + '\n')
 
+def sysctl_value(name):
+    try:
+        return subprocess.check_output(['sysctl','-n',name],text=True,stderr=subprocess.DEVNULL).strip()
+    except (OSError,subprocess.CalledProcessError):
+        return None
+
 def metadata():
     return {'git_commit': subprocess.check_output(['git','rev-parse','HEAD'], cwd=ROOT, text=True).strip(),
             'tracked_diff_sha256': hashlib.sha256(subprocess.check_output(['git','diff','HEAD'],cwd=ROOT)).hexdigest(),
             'torch': torch.__version__, 'seed':42, 'time_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),
-            'hardware':'Apple M5 / 10 CPU cores / 16 GB unified memory / macOS 26.6'}
+            'hardware':{'chip':sysctl_value('machdep.cpu.brand_string'),'cpu_cores':sysctl_value('hw.ncpu'),'memory_bytes':sysctl_value('hw.memsize'),'os':platform.platform(),'architecture':platform.machine()},'python':sys.version,'torch_num_threads':torch.get_num_threads(),'torch_num_interop_threads':torch.get_num_interop_threads()}
 
 def sync(device):
     if str(device).startswith('mps'):

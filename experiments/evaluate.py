@@ -31,8 +31,11 @@ def resume_rows(path, manifest, expected):
     return []
 
 def main():
-    p=argparse.ArgumentParser(); p.add_argument('--weight',required=True); p.add_argument('--kind',choices=['pretrain','sft'],required=True); p.add_argument('--device',default='cpu'); p.add_argument('--dataset',default='dataset/eval_v1.jsonl'); p.add_argument('--model-config',default=str(DEFAULT_CONFIG)); p.add_argument('--generation-config',default='experiments/eval_config.json'); p.add_argument('--split',choices=['dev','test'],default='test'); p.add_argument('--protocol',choices=['A','B'],default='A'); p.add_argument('--pilot',action='store_true'); p.add_argument('--output',required=True); a=p.parse_args()
-    cfg=json.loads(Path(a.generation_config).read_text()); dm=json.loads((ROOT/'experiments/dataset_manifest.json').read_text()); data=read_dataset(a.dataset,dm)
+    p=argparse.ArgumentParser(); p.add_argument('--weight',required=True); p.add_argument('--kind',choices=['pretrain','sft'],required=True); p.add_argument('--device',default='cpu'); p.add_argument('--dataset',default='dataset/eval_v1.jsonl'); p.add_argument('--dataset-manifest',default='experiments/dataset_manifest.json'); p.add_argument('--model-config',default=str(DEFAULT_CONFIG)); p.add_argument('--generation-config',default='experiments/eval_config.json'); p.add_argument('--split',choices=['dev','test'],default='test'); p.add_argument('--protocol',choices=['A','B'],default='A'); p.add_argument('--pilot',action='store_true'); p.add_argument('--output',required=True); a=p.parse_args()
+    cfg=json.loads(Path(a.generation_config).read_text());
+    for key,value in {'decode':'greedy','temperature':1.0,'top_k':0,'top_p':1.0,'repetition_penalty':1.0,'scoring_version':'v1'}.items():
+        if cfg.get(key)!=value: raise ValueError('Unsupported generation setting: '+key)
+    dm=json.loads(Path(a.dataset_manifest).read_text()); data=read_dataset(a.dataset,dm)
     selected=[s for s in data if s['split']==a.split]
     if a.protocol=='B': selected=[s for s in selected if s['id'] in dm['protocol_b_test_ids']]
     if a.pilot:
