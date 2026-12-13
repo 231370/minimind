@@ -1,0 +1,1 @@
+{"max_new_tokens":64,"dtype":"float32","seed":42,"cache":true,"decode":"greedy","temperature":1.0,"top_k":0,"top_p":1.0,"repetition_penalty":1.0,"stop_eos":true,"scoring_version":"v1"}

@@ -1,0 +1,1 @@
+{"prompt_lengths":[64,256],"generation_lengths":[32,128,256],"repeats":5,"warmup":1,"batch_size":1,"dtype":"float32","seed":42,"decode":"greedy","eos_stop":false}

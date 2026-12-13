@@ -4,3 +4,26 @@ __pycache__/
 out
 website/
 docs-minimind/
+# Local experiment assets, private records and environments
+.venv/
+minimind_assets/
+weights/
+logs/
+checkpoints/
+*.pth
+*.pt
+*.safetensors
+*.ckpt
+*.log
+.env
+.env.*
+*.pem
+*.key
+.aws/
+.codex/
+.agents/
+.pytest_cache/
+.cache/
+__MACOSX/
+dataset/*.jsonl
+!dataset/eval_*.jsonl

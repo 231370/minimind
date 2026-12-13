@@ -1,0 +1,29 @@
+{
+  "version": "self_authored_v1",
+  "sha256": "3a684f6216bd5ec812ebbd21d4b8ae1163e12f571815eb682f2ad4cc240c66f1",
+  "samples": 200,
+  "dev": 60,
+  "test": 140,
+  "split_seed": 42,
+  "protocol_b_test_ids": [
+    "format-001",
+    "format-002",
+    "format-003",
+    "instruction-001",
+    "instruction-002",
+    "instruction-003",
+    "knowledge-002",
+    "knowledge-003",
+    "knowledge-004",
+    "logic-002",
+    "logic-004",
+    "logic-005",
+    "reading-001",
+    "reading-002",
+    "reading-003",
+    "robustness-001",
+    "robustness-004",
+    "robustness-005"
+  ],
+  "source": "Locally authored deterministic elementary Chinese tasks; no training corpus searched. Overlap unknown; template siblings across dev/test; not an industry benchmark."
+}
