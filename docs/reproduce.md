@@ -51,3 +51,5 @@ export MPLCONFIGDIR=/private/tmp/minimind-matplotlib
 可指定 `--model-config`、`--generation-config`、`--dataset`、`--dataset-manifest`。当前执行器只支持已定义的贪心设置，拒绝传入尚未实现的采样配置。自建新数据/规则应新增版本及固定哈希，不能改v1迎合模型输出。
 
 单元测试包含数据冻结、读入校验、严格答案/JSON评分、echo豁免、重复/异常、分类分母、cache logits与原始generate一致性、模板差异、断点续评仅补缺项与防混跑。没有原仓库tests目录可额外运行；原始接口由新增测试交叉验证，不训练。
+
+Git交付：当前本地HTTPS凭据未配置，push返回 `could not read Username`。配置Mac的GitHub凭据后执行 `git push -u origin resume-optimization`；不要强推或合并master。

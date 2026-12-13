@@ -82,4 +82,6 @@ Loss Mask消融值得做，但必须固定此基线并验证实际mask覆盖，�
 - 正式SFT评测命令原目录重跑后未增加/重复样本，测试还模拟中断后仅补缺失行。没有其他原有tests套件。
 - 完整新增/修改文件与用途见file_inventory.md；全部主要复现命令见reproduce.md。
 
-无剩余计算阻塞。局限包括无训练语料哈希、历史初始化权重无保存时hash证明、轻量模板诊断集非标准Benchmark、严格形式评分与截断影响、MPS时延有波动、未测峰值显存。训练单元耗时证据支持5h14m29s/3h12m31s，不能称纯GPU计算时间。所有原始权重与Notebook留本地，不上传公共仓库。
+计算任务无剩余阻塞。Git交付存在认证阻塞：`git push -u origin resume-optimization` 返回 `fatal: could not read Username for 'https://github.com': Device not configured`。本地提交完整保留，master未改、没有强推；现有GitHub连接器未提供推送本地Git对象历史的接口，未用重新生成远端提交的方式改变实验commit来源。需在Mac配置Git凭据后重试上述push命令，无需把Token发到对话。
+
+局限包括无训练语料哈希、历史初始化权重无保存时hash证明、轻量模板诊断集非标准Benchmark、严格形式评分与截断影响、MPS时延有波动、未测峰值显存。训练单元耗时证据支持5h14m29s/3h12m31s，不能称纯GPU计算时间。所有原始权重与Notebook留本地，不上传公共仓库。
