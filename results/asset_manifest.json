@@ -1,0 +1,47 @@
+[
+  {
+    "path": "minimind_assets/checkpoints/full_sft_t4_seq512_768.pth",
+    "size_bytes": 137685829,
+    "sha256": "3bc971efbc0de6bbd9d9b88cc13fa24afb32b57b14397b6eb1551453526b5e20"
+  },
+  {
+    "path": "minimind_assets/checkpoints/full_sft_t4_seq512_768_resume.pth",
+    "size_bytes": 649068211,
+    "sha256": "85bc41fc22a9d1dfc19806591f26b562b4e65320749f413c8cc655e0662b1a86"
+  },
+  {
+    "path": "minimind_assets/checkpoints/pretrain_768.pth",
+    "size_bytes": 137684795,
+    "sha256": "4b0791ac72842c761c829ad18cf9c80075c8f90e68f1c97b2acd1228047d9659"
+  },
+  {
+    "path": "minimind_assets/logs/pretrain.log",
+    "size_bytes": 458602,
+    "sha256": "568fe275bea131ea838502b70b6544af30d251104abe7e8520a2ab364ca3421d"
+  },
+  {
+    "path": "minimind_assets/logs/sft.log",
+    "size_bytes": 332438,
+    "sha256": "9c570c99ce1dddf2f1d6d077bdd91fe7825d7c5dfa55a2226d9bb0134fc1bcc6"
+  },
+  {
+    "path": "minimind_assets/notebooks/minimind-pretrain.ipynb",
+    "size_bytes": 518995,
+    "sha256": "b7661f333837baa9f6b04e90e91dd634e676124c4c93c9dc8bf5840f4196872b"
+  },
+  {
+    "path": "minimind_assets/notebooks/minimind-sft.ipynb",
+    "size_bytes": 384359,
+    "sha256": "2591da46c63277ee2a5eb399e243bb77aa994325de36be7155d396dfcb694d53"
+  },
+  {
+    "path": "minimind_assets/weights/full_sft_t4_seq512_768.pth",
+    "size_bytes": 137685441,
+    "sha256": "3d9cc6ffc8f871e3821d69fcf3d8f0d922be84b5bfcbfef62903a20da14e3a3f"
+  },
+  {
+    "path": "minimind_assets/weights/pretrain_768.pth",
+    "size_bytes": 137684407,
+    "sha256": "a900d8585a1ad9fc2c75454759368e10491978fe723d5dea1590e882be489029"
+  }
+]

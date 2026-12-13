@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "formal_samples": {
+    "A_pretrain": 140,
+    "A_sft": 140,
+    "B_pretrain": 18,
+    "B_sft": 18
+  },
+  "performance_measurements": 60,
+  "checks": [
+    "frozen_dataset_hash",
+    "unique_complete_samples",
+    "all_scores_recomputed",
+    "metrics_recomputed",
+    "no_inference_failures",
+    "protocol_B_identical_tokens",
+    "five_repetitions_per_cache_length_group",
+    "greedy_and_logit_correctness"
+  ]
+}

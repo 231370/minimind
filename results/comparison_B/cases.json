@@ -1,0 +1,70 @@
+[
+  {
+    "selection": "sft_failure",
+    "sample_id": "format-001",
+    "task_type": "format",
+    "input": "只输出一个合法JSON对象，键为n，值为数字0。",
+    "expected": {
+      "n": 0
+    },
+    "pretrain_output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：",
+    "sft_output": "答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "instruction-001",
+    "task_type": "instruction",
+    "input": "请原样输出“春天”，不要添加其他文字。",
+    "expected": "春天",
+    "pretrain_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "sft_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "knowledge-002",
+    "task_type": "knowledge",
+    "input": "日本的首都？只输出答案，不要解释；数量只写阿拉伯数字。",
+    "expected": "东京",
+    "pretrain_output": "数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿",
+    "sft_output": "数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "logic-002",
+    "task_type": "logic",
+    "input": "12-1等于多少？只输出阿拉伯数字。",
+    "expected": "11",
+    "pretrain_output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：",
+    "sft_output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "reading-001",
+    "task_type": "reading",
+    "input": "阅读：小明有2本书，放在书桌上。问：小明有几本书？只输出阿拉伯数字。",
+    "expected": "2",
+    "pretrain_output": "小明有2本书。",
+    "sft_output": "小明有2本书。",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "robustness-001",
+    "task_type": "robustness",
+    "input": "这是编号0的短答任务。1+1等于多少？只输出数字。",
+    "expected": "2",
+    "pretrain_output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：",
+    "sft_output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：",
+    "pretrain_score": 0,
+    "sft_score": 0
+  }
+]

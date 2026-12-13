@@ -1,0 +1,506 @@
+[
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 64,
+    "dtype": "float32",
+    "bytes": 3145728
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 64,
+    "dtype": "float16",
+    "bytes": 1572864
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 128,
+    "dtype": "float32",
+    "bytes": 6291456
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 128,
+    "dtype": "float16",
+    "bytes": 3145728
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 256,
+    "dtype": "float32",
+    "bytes": 12582912
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 256,
+    "dtype": "float16",
+    "bytes": 6291456
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 512,
+    "dtype": "float32",
+    "bytes": 25165824
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 512,
+    "dtype": "float16",
+    "bytes": 12582912
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 1024,
+    "dtype": "float32",
+    "bytes": 50331648
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 1024,
+    "dtype": "float16",
+    "bytes": 25165824
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 2048,
+    "dtype": "float32",
+    "bytes": 100663296
+  },
+  {
+    "kind": "MHA",
+    "batch": 1,
+    "sequence": 2048,
+    "dtype": "float16",
+    "bytes": 50331648
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 64,
+    "dtype": "float32",
+    "bytes": 12582912
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 64,
+    "dtype": "float16",
+    "bytes": 6291456
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 128,
+    "dtype": "float32",
+    "bytes": 25165824
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 128,
+    "dtype": "float16",
+    "bytes": 12582912
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 256,
+    "dtype": "float32",
+    "bytes": 50331648
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 256,
+    "dtype": "float16",
+    "bytes": 25165824
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 512,
+    "dtype": "float32",
+    "bytes": 100663296
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 512,
+    "dtype": "float16",
+    "bytes": 50331648
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 1024,
+    "dtype": "float32",
+    "bytes": 201326592
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 1024,
+    "dtype": "float16",
+    "bytes": 100663296
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 2048,
+    "dtype": "float32",
+    "bytes": 402653184
+  },
+  {
+    "kind": "MHA",
+    "batch": 4,
+    "sequence": 2048,
+    "dtype": "float16",
+    "bytes": 201326592
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 64,
+    "dtype": "float32",
+    "bytes": 1572864
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 64,
+    "dtype": "float16",
+    "bytes": 786432
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 128,
+    "dtype": "float32",
+    "bytes": 3145728
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 128,
+    "dtype": "float16",
+    "bytes": 1572864
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 256,
+    "dtype": "float32",
+    "bytes": 6291456
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 256,
+    "dtype": "float16",
+    "bytes": 3145728
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 512,
+    "dtype": "float32",
+    "bytes": 12582912
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 512,
+    "dtype": "float16",
+    "bytes": 6291456
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 1024,
+    "dtype": "float32",
+    "bytes": 25165824
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 1024,
+    "dtype": "float16",
+    "bytes": 12582912
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 2048,
+    "dtype": "float32",
+    "bytes": 50331648
+  },
+  {
+    "kind": "GQA",
+    "batch": 1,
+    "sequence": 2048,
+    "dtype": "float16",
+    "bytes": 25165824
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 64,
+    "dtype": "float32",
+    "bytes": 6291456
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 64,
+    "dtype": "float16",
+    "bytes": 3145728
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 128,
+    "dtype": "float32",
+    "bytes": 12582912
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 128,
+    "dtype": "float16",
+    "bytes": 6291456
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 256,
+    "dtype": "float32",
+    "bytes": 25165824
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 256,
+    "dtype": "float16",
+    "bytes": 12582912
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 512,
+    "dtype": "float32",
+    "bytes": 50331648
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 512,
+    "dtype": "float16",
+    "bytes": 25165824
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 1024,
+    "dtype": "float32",
+    "bytes": 100663296
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 1024,
+    "dtype": "float16",
+    "bytes": 50331648
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 2048,
+    "dtype": "float32",
+    "bytes": 201326592
+  },
+  {
+    "kind": "GQA",
+    "batch": 4,
+    "sequence": 2048,
+    "dtype": "float16",
+    "bytes": 100663296
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 64,
+    "dtype": "float32",
+    "bytes": 393216
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 64,
+    "dtype": "float16",
+    "bytes": 196608
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 128,
+    "dtype": "float32",
+    "bytes": 786432
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 128,
+    "dtype": "float16",
+    "bytes": 393216
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 256,
+    "dtype": "float32",
+    "bytes": 1572864
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 256,
+    "dtype": "float16",
+    "bytes": 786432
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 512,
+    "dtype": "float32",
+    "bytes": 3145728
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 512,
+    "dtype": "float16",
+    "bytes": 1572864
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 1024,
+    "dtype": "float32",
+    "bytes": 6291456
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 1024,
+    "dtype": "float16",
+    "bytes": 3145728
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 2048,
+    "dtype": "float32",
+    "bytes": 12582912
+  },
+  {
+    "kind": "MQA",
+    "batch": 1,
+    "sequence": 2048,
+    "dtype": "float16",
+    "bytes": 6291456
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 64,
+    "dtype": "float32",
+    "bytes": 1572864
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 64,
+    "dtype": "float16",
+    "bytes": 786432
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 128,
+    "dtype": "float32",
+    "bytes": 3145728
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 128,
+    "dtype": "float16",
+    "bytes": 1572864
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 256,
+    "dtype": "float32",
+    "bytes": 6291456
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 256,
+    "dtype": "float16",
+    "bytes": 3145728
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 512,
+    "dtype": "float32",
+    "bytes": 12582912
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 512,
+    "dtype": "float16",
+    "bytes": 6291456
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 1024,
+    "dtype": "float32",
+    "bytes": 25165824
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 1024,
+    "dtype": "float16",
+    "bytes": 12582912
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 2048,
+    "dtype": "float32",
+    "bytes": 50331648
+  },
+  {
+    "kind": "MQA",
+    "batch": 4,
+    "sequence": 2048,
+    "dtype": "float16",
+    "bytes": 25165824
+  }
+]

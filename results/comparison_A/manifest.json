@@ -1,0 +1,8 @@
+{
+  "protocol": "A",
+  "pretrain_results_sha256": "d67c544bceb05124ba8aad8596d6eff5e0d9446f4968c6cebead6b78952c22a0",
+  "sft_results_sha256": "c4d3708db73ca1aa0545edecea075660668d14a5cf8a28a06d2fcd83f5c44ade",
+  "bootstrap_seed": 42,
+  "bootstrap_repeats": 10000,
+  "input_tokens_identical": false
+}

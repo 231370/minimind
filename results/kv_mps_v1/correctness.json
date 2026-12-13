@@ -1,0 +1,38 @@
+[
+  {
+    "prompt": 64,
+    "generation": 32,
+    "max_logit_abs_diff": 9.298324584960938e-06,
+    "greedy_equal": true
+  },
+  {
+    "prompt": 64,
+    "generation": 128,
+    "max_logit_abs_diff": 9.298324584960938e-06,
+    "greedy_equal": true
+  },
+  {
+    "prompt": 64,
+    "generation": 256,
+    "max_logit_abs_diff": 9.298324584960938e-06,
+    "greedy_equal": true
+  },
+  {
+    "prompt": 256,
+    "generation": 32,
+    "max_logit_abs_diff": 9.059906005859375e-06,
+    "greedy_equal": true
+  },
+  {
+    "prompt": 256,
+    "generation": 128,
+    "max_logit_abs_diff": 9.059906005859375e-06,
+    "greedy_equal": true
+  },
+  {
+    "prompt": 256,
+    "generation": 256,
+    "max_logit_abs_diff": 9.059906005859375e-06,
+    "greedy_equal": true
+  }
+]

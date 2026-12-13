@@ -1,0 +1,44 @@
+{
+  "pretrain": {
+    "cell_index": 10,
+    "metadata": {
+      "execution": {
+        "iopub.execute_input": "2026-11-08T09:52:47.736654Z",
+        "iopub.status.busy": "2026-11-08T09:52:47.735707Z",
+        "iopub.status.idle": "2026-11-08T15:07:16.893579Z",
+        "shell.execute_reply": "2026-11-08T15:07:16.892821Z"
+      },
+      "papermill": {
+        "duration": 18869.190961,
+        "end_time": "2026-11-08T15:07:16.921472+00:00",
+        "exception": false,
+        "start_time": "2026-11-08T09:52:47.730511+00:00",
+        "status": "completed"
+      },
+      "tags": []
+    },
+    "notebook_sha256": "b7661f333837baa9f6b04e90e91dd634e676124c4c93c9dc8bf5840f4196872b",
+    "interpretation": "Notebook training cell wall time includes launch, setup and tee I/O; not isolated GPU training time."
+  },
+  "sft": {
+    "cell_index": 7,
+    "metadata": {
+      "execution": {
+        "iopub.execute_input": "2026-11-09T04:58:02.074001Z",
+        "iopub.status.busy": "2026-11-09T04:58:02.073622Z",
+        "iopub.status.idle": "2026-11-09T08:10:32.667696Z",
+        "shell.execute_reply": "2026-11-09T08:10:32.66686Z"
+      },
+      "papermill": {
+        "duration": 11550.603165,
+        "end_time": "2026-11-09T08:10:32.669798+00:00",
+        "exception": false,
+        "start_time": "2026-11-09T04:58:02.066633+00:00",
+        "status": "completed"
+      },
+      "tags": []
+    },
+    "notebook_sha256": "2591da46c63277ee2a5eb399e243bb77aa994325de36be7155d396dfcb694d53",
+    "interpretation": "Notebook training cell wall time includes launch, setup and tee I/O; not isolated GPU training time."
+  }
+}

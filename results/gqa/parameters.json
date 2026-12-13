@@ -1,0 +1,86 @@
+[
+  {
+    "kind": "MHA",
+    "kv_heads": 8,
+    "projections_per_layer": {
+      "q_proj": 589824,
+      "k_proj": 589824,
+      "v_proj": 589824,
+      "o_proj": 589824
+    },
+    "attention_per_layer": 2359488,
+    "attention_all_layers": 18875904,
+    "whole_model": 68630784,
+    "cache_shape": [
+      1,
+      64,
+      8,
+      96
+    ],
+    "cache_logical_bytes_seq64_fp32": 3145728,
+    "cache_storage_bytes_seq64_fp32": 3145728,
+    "repeat_kv_shares_storage": true,
+    "expanded_shape": [
+      1,
+      64,
+      8,
+      96
+    ]
+  },
+  {
+    "kind": "GQA",
+    "kv_heads": 4,
+    "projections_per_layer": {
+      "q_proj": 589824,
+      "k_proj": 294912,
+      "v_proj": 294912,
+      "o_proj": 589824
+    },
+    "attention_per_layer": 1769664,
+    "attention_all_layers": 14157312,
+    "whole_model": 63912192,
+    "cache_shape": [
+      1,
+      64,
+      4,
+      96
+    ],
+    "cache_logical_bytes_seq64_fp32": 1572864,
+    "cache_storage_bytes_seq64_fp32": 1572864,
+    "repeat_kv_shares_storage": false,
+    "expanded_shape": [
+      1,
+      64,
+      8,
+      96
+    ]
+  },
+  {
+    "kind": "MQA",
+    "kv_heads": 1,
+    "projections_per_layer": {
+      "q_proj": 589824,
+      "k_proj": 73728,
+      "v_proj": 73728,
+      "o_proj": 589824
+    },
+    "attention_per_layer": 1327296,
+    "attention_all_layers": 10618368,
+    "whole_model": 60373248,
+    "cache_shape": [
+      1,
+      64,
+      1,
+      96
+    ],
+    "cache_logical_bytes_seq64_fp32": 393216,
+    "cache_storage_bytes_seq64_fp32": 393216,
+    "repeat_kv_shares_storage": true,
+    "expanded_shape": [
+      1,
+      64,
+      8,
+      96
+    ]
+  }
+]

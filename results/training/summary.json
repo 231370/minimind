@@ -1,0 +1,58 @@
+{
+  "pretrain": {
+    "source": "minimind_assets/logs/pretrain.log",
+    "source_sha256": "568fe275bea131ea838502b70b6544af30d251104abe7e8520a2ab364ca3421d",
+    "logged_points": 3970,
+    "first": {
+      "epoch": 1,
+      "epochs": 2,
+      "step": 10,
+      "iters": 19848,
+      "global_microbatch": 10,
+      "loss": 8.4143,
+      "lr": 0.0005,
+      "eta_remaining_min": 212.0
+    },
+    "last": {
+      "epoch": 2,
+      "epochs": 2,
+      "step": 19848,
+      "iters": 19848,
+      "global_microbatch": 39696,
+      "loss": 1.7151,
+      "lr": 5e-05,
+      "eta_remaining_min": 0.0
+    },
+    "reached_final_batch": true,
+    "actual_training_duration": "unknown: epoch_time is ETA, not elapsed time",
+    "nonfinite_loss": 0
+  },
+  "sft": {
+    "source": "minimind_assets/logs/sft.log",
+    "source_sha256": "9c570c99ce1dddf2f1d6d077bdd91fe7825d7c5dfa55a2226d9bb0134fc1bcc6",
+    "logged_points": 2831,
+    "first": {
+      "epoch": 1,
+      "epochs": 1,
+      "step": 10,
+      "iters": 28304,
+      "global_microbatch": 10,
+      "loss": 2.3439,
+      "lr": 1e-05,
+      "eta_remaining_min": 299.0
+    },
+    "last": {
+      "epoch": 1,
+      "epochs": 1,
+      "step": 28304,
+      "iters": 28304,
+      "global_microbatch": 28304,
+      "loss": 1.3174,
+      "lr": 1e-06,
+      "eta_remaining_min": 0.0
+    },
+    "reached_final_batch": true,
+    "actual_training_duration": "unknown: epoch_time is ETA, not elapsed time",
+    "nonfinite_loss": 0
+  }
+}

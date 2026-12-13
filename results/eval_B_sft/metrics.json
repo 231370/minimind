@@ -1,0 +1,120 @@
+{
+  "format_accuracy": {
+    "numerator": 0,
+    "denominator": 3,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.5615060804490177
+    ]
+  },
+  "instruction_accuracy": {
+    "numerator": 0,
+    "denominator": 3,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.5615060804490177
+    ]
+  },
+  "knowledge_accuracy": {
+    "numerator": 0,
+    "denominator": 3,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.5615060804490177
+    ]
+  },
+  "logic_accuracy": {
+    "numerator": 0,
+    "denominator": 3,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.5615060804490177
+    ]
+  },
+  "reading_accuracy": {
+    "numerator": 0,
+    "denominator": 3,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.5615060804490177
+    ]
+  },
+  "robustness_accuracy": {
+    "numerator": 0,
+    "denominator": 3,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.5615060804490177
+    ]
+  },
+  "instruction_following": {
+    "numerator": 0,
+    "denominator": 3,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.5615060804490177
+    ]
+  },
+  "format_compliance": {
+    "numerator": 0,
+    "denominator": 3,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.5615060804490177
+    ]
+  },
+  "prompt_echo": {
+    "numerator": 0,
+    "denominator": 18,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.1758845505823749
+    ]
+  },
+  "repetition": {
+    "numerator": 12,
+    "denominator": 18,
+    "rate": 0.6666666666666666,
+    "wilson_95": [
+      0.4374906934425036,
+      0.8372144563633714
+    ]
+  },
+  "empty": {
+    "numerator": 2,
+    "denominator": 18,
+    "rate": 0.1111111111111111,
+    "wilson_95": [
+      0.031018868453582787,
+      0.3280024486660421
+    ]
+  },
+  "abnormal": {
+    "numerator": 14,
+    "denominator": 18,
+    "rate": 0.7777777777777778,
+    "wilson_95": [
+      0.5478497354769452,
+      0.90999218086618
+    ]
+  },
+  "eos": {
+    "numerator": 4,
+    "denominator": 18,
+    "rate": 0.2222222222222222,
+    "wilson_95": [
+      0.09000781913382,
+      0.4521502645230549
+    ]
+  },
+  "average_generated_tokens": 51.05555555555556
+}

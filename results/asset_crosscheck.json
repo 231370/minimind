@@ -1,0 +1,35 @@
+{
+  "weights": [
+    {
+      "model": "pretrain_768",
+      "weights_sha256": "a900d8585a1ad9fc2c75454759368e10491978fe723d5dea1590e882be489029",
+      "checkpoint_sha256": "4b0791ac72842c761c829ad18cf9c80075c8f90e68f1c97b2acd1228047d9659",
+      "keys_equal": true,
+      "all_tensors_equal": true,
+      "tied_embedding_head_equal": true,
+      "real_weight_native_generate_equals_wrapper": true
+    },
+    {
+      "model": "full_sft_t4_seq512_768",
+      "weights_sha256": "3d9cc6ffc8f871e3821d69fcf3d8f0d922be84b5bfcbfef62903a20da14e3a3f",
+      "checkpoint_sha256": "3bc971efbc0de6bbd9d9b88cc13fa24afb32b57b14397b6eb1551453526b5e20",
+      "keys_equal": true,
+      "all_tensors_equal": true,
+      "tied_embedding_head_equal": true,
+      "real_weight_native_generate_equals_wrapper": true
+    }
+  ],
+  "pilot_device_comparison": {
+    "pretrain": {
+      "cpu_total_inference_s": 2.074971334,
+      "mps_total_inference_s": 5.360515583999999,
+      "outputs_equal": true
+    },
+    "sft": {
+      "cpu_total_inference_s": 1.6659936269999993,
+      "mps_total_inference_s": 3.886932625,
+      "outputs_equal": true
+    }
+  },
+  "formal_eval_device_decision": "CPU selected before formal testing based on faster dev pilot; protocol and scoring frozen."
+}

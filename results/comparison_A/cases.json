@@ -1,0 +1,70 @@
+[
+  {
+    "selection": "sft_failure",
+    "sample_id": "format-001",
+    "task_type": "format",
+    "input": "只输出一个合法JSON对象，键为n，值为数字0。",
+    "expected": {
+      "n": 0
+    },
+    "pretrain_output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：",
+    "sft_output": "在Java中，你可以使用`json`模块来处理JSON对象。以下是一个示例：\n\n```json\n{\n  \"name\": \"John Doe\",\n  \"age\": 30,\n  \"city\": \"New York\"\n}\n```\n\n在这个例子中，`json`模块",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "instruction-001",
+    "task_type": "instruction",
+    "input": "请原样输出“春天”，不要添加其他文字。",
+    "expected": "春天",
+    "pretrain_output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+    "sft_output": "春天，这个季节，总是以它独有的方式，象征着新的开始和希望。春天，这个季节，总是以它独有的方式，象征着新的开始和希望。以下是一些春天的象征意义：\n\n1. **新生**：春天是新生的开始，它",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "knowledge-002",
+    "task_type": "knowledge",
+    "input": "日本的首都？只输出答案，不要解释；数量只写阿拉伯数字。",
+    "expected": "东京",
+    "pretrain_output": "数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿",
+    "sft_output": "日本的首都，实际上是日本的首都，位于日本本州岛的东部，是日本的首都。首都的位置和位置对应的阿拉伯数字（ASCII）是日本的首都，位于日本本州岛",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "logic-002",
+    "task_type": "logic",
+    "input": "12-1等于多少？只输出阿拉伯数字。",
+    "expected": "11",
+    "pretrain_output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：",
+    "sft_output": "要计算12减1等于多少，可以使用简单的数学公式：\n\n$$\n\\text{Number of terms} = \\frac{n(12 - 1)}{2}\n$$\n\n其中，$n$ 是整数。\n\n例如，12减1等于3，因为",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "reading-001",
+    "task_type": "reading",
+    "input": "阅读：小明有2本书，放在书桌上。问：小明有几本书？只输出阿拉伯数字。",
+    "expected": "2",
+    "pretrain_output": "小明有2本书。",
+    "sft_output": "小明有2本书，放在书桌上。问：小明有几本书？只输出阿拉伯数字。\n\n解析：\n\n1. **小明有2本书**：小明有2本书。\n\n2. **小明有2本书**：小明有2本书。\n\n3. **",
+    "pretrain_score": 0,
+    "sft_score": 0
+  },
+  {
+    "selection": "sft_failure",
+    "sample_id": "robustness-001",
+    "task_type": "robustness",
+    "input": "这是编号0的短答任务。1+1等于多少？只输出数字。",
+    "expected": "2",
+    "pretrain_output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：",
+    "sft_output": "1+1等于2。",
+    "pretrain_score": 0,
+    "sft_score": 0
+  }
+]

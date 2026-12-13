@@ -1,0 +1,120 @@
+{
+  "format_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "instruction_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "knowledge_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "logic_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "reading_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "robustness_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "instruction_following": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "format_compliance": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "prompt_echo": {
+    "numerator": 0,
+    "denominator": 6,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.3903430336530645
+    ]
+  },
+  "repetition": {
+    "numerator": 6,
+    "denominator": 6,
+    "rate": 1.0,
+    "wilson_95": [
+      0.6096569663469354,
+      0.9999999999999999
+    ]
+  },
+  "empty": {
+    "numerator": 0,
+    "denominator": 6,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.3903430336530645
+    ]
+  },
+  "abnormal": {
+    "numerator": 6,
+    "denominator": 6,
+    "rate": 1.0,
+    "wilson_95": [
+      0.6096569663469354,
+      0.9999999999999999
+    ]
+  },
+  "eos": {
+    "numerator": 0,
+    "denominator": 6,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.3903430336530645
+    ]
+  },
+  "average_generated_tokens": 64.0
+}

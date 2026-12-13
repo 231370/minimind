@@ -1,0 +1,24 @@
+{
+  "environment": {
+    "git_commit": "f659b55761b754d306bd140573493a6543cafd7f",
+    "tracked_diff_sha256": "29ee51d9faf38e651e89f9122877a4c129edae1bbfb6118af2d857f0255dff83",
+    "torch": "2.8.0",
+    "seed": 42,
+    "time_utc": "2026-12-13T00:54:33Z",
+    "hardware": "Apple M5 / 10 CPU cores / 16 GB unified memory / macOS 26.6"
+  },
+  "config": {
+    "hidden_size": 768,
+    "num_hidden_layers": 8,
+    "num_attention_heads": 8,
+    "num_key_value_heads": 4,
+    "head_dim": 96,
+    "vocab_size": 6400,
+    "intermediate_size": 2432,
+    "use_moe": false,
+    "max_position_embeddings": 32768,
+    "rope_theta": 1000000.0,
+    "flash_attn": true
+  },
+  "random_models_structure_only": true
+}

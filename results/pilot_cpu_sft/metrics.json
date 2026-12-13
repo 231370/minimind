@@ -1,0 +1,120 @@
+{
+  "format_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "instruction_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "knowledge_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "logic_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "reading_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "robustness_accuracy": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "instruction_following": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "format_compliance": {
+    "numerator": 0,
+    "denominator": 1,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.7934567085261071
+    ]
+  },
+  "prompt_echo": {
+    "numerator": 3,
+    "denominator": 6,
+    "rate": 0.5,
+    "wilson_95": [
+      0.18761280689940868,
+      0.8123871931005913
+    ]
+  },
+  "repetition": {
+    "numerator": 1,
+    "denominator": 6,
+    "rate": 0.16666666666666666,
+    "wilson_95": [
+      0.03005258587173032,
+      0.563509436563646
+    ]
+  },
+  "empty": {
+    "numerator": 0,
+    "denominator": 6,
+    "rate": 0.0,
+    "wilson_95": [
+      0.0,
+      0.3903430336530645
+    ]
+  },
+  "abnormal": {
+    "numerator": 3,
+    "denominator": 6,
+    "rate": 0.5,
+    "wilson_95": [
+      0.18761280689940868,
+      0.8123871931005913
+    ]
+  },
+  "eos": {
+    "numerator": 2,
+    "denominator": 6,
+    "rate": 0.3333333333333333,
+    "wilson_95": [
+      0.09676933255921683,
+      0.7000116786584712
+    ]
+  },
+  "average_generated_tokens": 52.666666666666664
+}
