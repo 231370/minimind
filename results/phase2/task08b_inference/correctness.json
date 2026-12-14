@@ -1,0 +1,9 @@
+{
+  "greedy_native_cache_nocache_equal": true,
+  "sampling_native_equal": true,
+  "bos": 1,
+  "eos": 2,
+  "pad": 0,
+  "default_and_false_tokenization_equal": true,
+  "cpu_smoke_s": 0.09124870800000018
+}

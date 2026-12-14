@@ -1,0 +1,2293 @@
+{
+  "counts": {
+    "single_turn": 8777,
+    "multi_turn": 1223,
+    "mismatch_samples_256": 0,
+    "user_supervised_samples_256": 0,
+    "mismatch_samples_512": 5,
+    "user_supervised_samples_512": 0,
+    "mismatch_samples_768": 5,
+    "user_supervised_samples_768": 0
+  },
+  "augmented_system_distribution": {
+    "You are minimind, a lightweight intelligent assistant.": 184,
+    "You are a knowledgeable AI. Try your best to provide accurate information.": 196,
+    "You are minimind, a small but useful language model.": 203,
+    "你是minimind，一个小巧但有用的语言模型。": 211,
+    "You are a helpful AI assistant.": 215,
+    "你是minimind，请尽力帮助用户解决问题。": 215,
+    "You are a friendly chatbot. Please answer the user's questions carefully.": 236,
+    "你是一个知识丰富的AI，尽力为用户提供准确的信息。": 214,
+    "你是一个可靠的AI，请给出准确的回答。": 214,
+    "你是一个专业的AI助手，请提供有价值的回答。": 201
+  },
+  "reasoning_tokens_mean": 119.1563,
+  "reasoning_nonempty_samples": 3479,
+  "mismatches_512": [
+    {
+      "index": 844,
+      "record_sha256": "93e51467942b6346ea9a5b2a07ae2d0289a47803be7ba038ea55c6eb9951dfb0",
+      "leading_whitespace_assistant": true,
+      "stats": {
+        "index": 844,
+        "assistant_body_truncated": 0,
+        "truncated": 0,
+        "assistant_truncated": 0,
+        "eos_total": 2,
+        "eos_retained": 1,
+        "supervised": 316,
+        "nonpad": 454,
+        "pad_supervised": 0,
+        "user_system_supervised": 0,
+        "zero_supervision": 0,
+        "mask_mismatch": 93,
+        "assistant_turns": 2,
+        "assistant_turns_retained": 1,
+        "full_tokens": 455,
+        "effective_labels": 316,
+        "eos_newline_matches": 2
+      },
+      "differences": [
+        {
+          "position": 362,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 363,
+          "id": 860,
+          "role": "assistant",
+          "label": -100,
+          "reference": 860
+        },
+        {
+          "position": 364,
+          "id": 318,
+          "role": "assistant",
+          "label": -100,
+          "reference": 318
+        },
+        {
+          "position": 365,
+          "id": 284,
+          "role": "assistant",
+          "label": -100,
+          "reference": 284
+        },
+        {
+          "position": 366,
+          "id": 2478,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2478
+        },
+        {
+          "position": 367,
+          "id": 296,
+          "role": "assistant",
+          "label": -100,
+          "reference": 296
+        },
+        {
+          "position": 368,
+          "id": 3512,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3512
+        },
+        {
+          "position": 369,
+          "id": 388,
+          "role": "assistant",
+          "label": -100,
+          "reference": 388
+        },
+        {
+          "position": 370,
+          "id": 410,
+          "role": "assistant",
+          "label": -100,
+          "reference": 410
+        },
+        {
+          "position": 371,
+          "id": 5024,
+          "role": "assistant",
+          "label": -100,
+          "reference": 5024
+        },
+        {
+          "position": 372,
+          "id": 597,
+          "role": "assistant",
+          "label": -100,
+          "reference": 597
+        },
+        {
+          "position": 373,
+          "id": 923,
+          "role": "assistant",
+          "label": -100,
+          "reference": 923
+        },
+        {
+          "position": 374,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 375,
+          "id": 4330,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4330
+        },
+        {
+          "position": 376,
+          "id": 2981,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2981
+        },
+        {
+          "position": 377,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 378,
+          "id": 1894,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1894
+        },
+        {
+          "position": 379,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 380,
+          "id": 1995,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1995
+        },
+        {
+          "position": 381,
+          "id": 1999,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1999
+        },
+        {
+          "position": 382,
+          "id": 2757,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2757
+        },
+        {
+          "position": 383,
+          "id": 873,
+          "role": "assistant",
+          "label": -100,
+          "reference": 873
+        },
+        {
+          "position": 384,
+          "id": 2002,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2002
+        },
+        {
+          "position": 385,
+          "id": 456,
+          "role": "assistant",
+          "label": -100,
+          "reference": 456
+        },
+        {
+          "position": 386,
+          "id": 3575,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3575
+        },
+        {
+          "position": 387,
+          "id": 345,
+          "role": "assistant",
+          "label": -100,
+          "reference": 345
+        },
+        {
+          "position": 388,
+          "id": 3508,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3508
+        },
+        {
+          "position": 389,
+          "id": 464,
+          "role": "assistant",
+          "label": -100,
+          "reference": 464
+        },
+        {
+          "position": 390,
+          "id": 4330,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4330
+        },
+        {
+          "position": 391,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 392,
+          "id": 4809,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4809
+        },
+        {
+          "position": 393,
+          "id": 1687,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1687
+        },
+        {
+          "position": 394,
+          "id": 1629,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1629
+        },
+        {
+          "position": 395,
+          "id": 334,
+          "role": "assistant",
+          "label": -100,
+          "reference": 334
+        },
+        {
+          "position": 396,
+          "id": 1135,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1135
+        },
+        {
+          "position": 397,
+          "id": 1999,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1999
+        },
+        {
+          "position": 398,
+          "id": 949,
+          "role": "assistant",
+          "label": -100,
+          "reference": 949
+        },
+        {
+          "position": 399,
+          "id": 270,
+          "role": "assistant",
+          "label": -100,
+          "reference": 270
+        },
+        {
+          "position": 400,
+          "id": 596,
+          "role": "assistant",
+          "label": -100,
+          "reference": 596
+        },
+        {
+          "position": 401,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 402,
+          "id": 418,
+          "role": "assistant",
+          "label": -100,
+          "reference": 418
+        },
+        {
+          "position": 403,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 404,
+          "id": 1995,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1995
+        },
+        {
+          "position": 405,
+          "id": 1999,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1999
+        },
+        {
+          "position": 406,
+          "id": 2757,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2757
+        },
+        {
+          "position": 407,
+          "id": 2024,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2024
+        },
+        {
+          "position": 408,
+          "id": 897,
+          "role": "assistant",
+          "label": -100,
+          "reference": 897
+        },
+        {
+          "position": 409,
+          "id": 897,
+          "role": "assistant",
+          "label": -100,
+          "reference": 897
+        },
+        {
+          "position": 410,
+          "id": 1999,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1999
+        },
+        {
+          "position": 411,
+          "id": 296,
+          "role": "assistant",
+          "label": -100,
+          "reference": 296
+        },
+        {
+          "position": 412,
+          "id": 4542,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4542
+        },
+        {
+          "position": 413,
+          "id": 302,
+          "role": "assistant",
+          "label": -100,
+          "reference": 302
+        },
+        {
+          "position": 414,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 415,
+          "id": 742,
+          "role": "assistant",
+          "label": -100,
+          "reference": 742
+        },
+        {
+          "position": 416,
+          "id": 369,
+          "role": "assistant",
+          "label": -100,
+          "reference": 369
+        },
+        {
+          "position": 417,
+          "id": 1298,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1298
+        },
+        {
+          "position": 418,
+          "id": 1042,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1042
+        },
+        {
+          "position": 419,
+          "id": 908,
+          "role": "assistant",
+          "label": -100,
+          "reference": 908
+        },
+        {
+          "position": 420,
+          "id": 5726,
+          "role": "assistant",
+          "label": -100,
+          "reference": 5726
+        },
+        {
+          "position": 421,
+          "id": 2017,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2017
+        },
+        {
+          "position": 422,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 423,
+          "id": 4954,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4954
+        },
+        {
+          "position": 424,
+          "id": 3992,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3992
+        },
+        {
+          "position": 425,
+          "id": 345,
+          "role": "assistant",
+          "label": -100,
+          "reference": 345
+        },
+        {
+          "position": 426,
+          "id": 2226,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2226
+        },
+        {
+          "position": 427,
+          "id": 345,
+          "role": "assistant",
+          "label": -100,
+          "reference": 345
+        },
+        {
+          "position": 428,
+          "id": 2584,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2584
+        },
+        {
+          "position": 429,
+          "id": 4027,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4027
+        },
+        {
+          "position": 430,
+          "id": 302,
+          "role": "assistant",
+          "label": -100,
+          "reference": 302
+        },
+        {
+          "position": 431,
+          "id": 5517,
+          "role": "assistant",
+          "label": -100,
+          "reference": 5517
+        },
+        {
+          "position": 432,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 433,
+          "id": 1995,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1995
+        },
+        {
+          "position": 434,
+          "id": 908,
+          "role": "assistant",
+          "label": -100,
+          "reference": 908
+        },
+        {
+          "position": 435,
+          "id": 1681,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1681
+        },
+        {
+          "position": 436,
+          "id": 3928,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3928
+        },
+        {
+          "position": 437,
+          "id": 2513,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2513
+        },
+        {
+          "position": 438,
+          "id": 3283,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3283
+        },
+        {
+          "position": 439,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 440,
+          "id": 760,
+          "role": "assistant",
+          "label": -100,
+          "reference": 760
+        },
+        {
+          "position": 441,
+          "id": 720,
+          "role": "assistant",
+          "label": -100,
+          "reference": 720
+        },
+        {
+          "position": 442,
+          "id": 420,
+          "role": "assistant",
+          "label": -100,
+          "reference": 420
+        },
+        {
+          "position": 443,
+          "id": 1764,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1764
+        },
+        {
+          "position": 444,
+          "id": 2457,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2457
+        },
+        {
+          "position": 445,
+          "id": 746,
+          "role": "assistant",
+          "label": -100,
+          "reference": 746
+        },
+        {
+          "position": 446,
+          "id": 334,
+          "role": "assistant",
+          "label": -100,
+          "reference": 334
+        },
+        {
+          "position": 447,
+          "id": 1629,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1629
+        },
+        {
+          "position": 448,
+          "id": 296,
+          "role": "assistant",
+          "label": -100,
+          "reference": 296
+        },
+        {
+          "position": 449,
+          "id": 2530,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2530
+        },
+        {
+          "position": 450,
+          "id": 1558,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1558
+        },
+        {
+          "position": 451,
+          "id": 746,
+          "role": "assistant",
+          "label": -100,
+          "reference": 746
+        },
+        {
+          "position": 452,
+          "id": 302,
+          "role": "assistant",
+          "label": -100,
+          "reference": 302
+        },
+        {
+          "position": 453,
+          "id": 2,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2
+        },
+        {
+          "position": 454,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        }
+      ]
+    },
+    {
+      "index": 1010,
+      "record_sha256": "1faedf4866632940ed76d51322d10cd5e405af01b6b1dad8aed72c8143c8a4a1",
+      "leading_whitespace_assistant": true,
+      "stats": {
+        "index": 1010,
+        "assistant_body_truncated": 1,
+        "truncated": 1,
+        "assistant_truncated": 1,
+        "eos_total": 2,
+        "eos_retained": 1,
+        "supervised": 411,
+        "nonpad": 511,
+        "pad_supervised": 0,
+        "user_system_supervised": 0,
+        "zero_supervision": 0,
+        "mask_mismatch": 49,
+        "assistant_turns": 2,
+        "assistant_turns_retained": 1,
+        "full_tokens": 577,
+        "effective_labels": 411,
+        "eos_newline_matches": 2
+      },
+      "differences": [
+        {
+          "position": 463,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 464,
+          "id": 52,
+          "role": "assistant",
+          "label": -100,
+          "reference": 52
+        },
+        {
+          "position": 465,
+          "id": 49,
+          "role": "assistant",
+          "label": -100,
+          "reference": 49
+        },
+        {
+          "position": 466,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 467,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 468,
+          "id": 742,
+          "role": "assistant",
+          "label": -100,
+          "reference": 742
+        },
+        {
+          "position": 469,
+          "id": 623,
+          "role": "assistant",
+          "label": -100,
+          "reference": 623
+        },
+        {
+          "position": 470,
+          "id": 739,
+          "role": "assistant",
+          "label": -100,
+          "reference": 739
+        },
+        {
+          "position": 471,
+          "id": 773,
+          "role": "assistant",
+          "label": -100,
+          "reference": 773
+        },
+        {
+          "position": 472,
+          "id": 517,
+          "role": "assistant",
+          "label": -100,
+          "reference": 517
+        },
+        {
+          "position": 473,
+          "id": 1674,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1674
+        },
+        {
+          "position": 474,
+          "id": 3153,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3153
+        },
+        {
+          "position": 475,
+          "id": 1659,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1659
+        },
+        {
+          "position": 476,
+          "id": 4550,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4550
+        },
+        {
+          "position": 477,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 478,
+          "id": 4809,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4809
+        },
+        {
+          "position": 479,
+          "id": 2268,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2268
+        },
+        {
+          "position": 480,
+          "id": 3417,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3417
+        },
+        {
+          "position": 481,
+          "id": 2697,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2697
+        },
+        {
+          "position": 482,
+          "id": 302,
+          "role": "assistant",
+          "label": -100,
+          "reference": 302
+        },
+        {
+          "position": 483,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 484,
+          "id": 53,
+          "role": "assistant",
+          "label": -100,
+          "reference": 53
+        },
+        {
+          "position": 485,
+          "id": 49,
+          "role": "assistant",
+          "label": -100,
+          "reference": 49
+        },
+        {
+          "position": 486,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 487,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 488,
+          "id": 742,
+          "role": "assistant",
+          "label": -100,
+          "reference": 742
+        },
+        {
+          "position": 489,
+          "id": 720,
+          "role": "assistant",
+          "label": -100,
+          "reference": 720
+        },
+        {
+          "position": 490,
+          "id": 623,
+          "role": "assistant",
+          "label": -100,
+          "reference": 623
+        },
+        {
+          "position": 491,
+          "id": 461,
+          "role": "assistant",
+          "label": -100,
+          "reference": 461
+        },
+        {
+          "position": 492,
+          "id": 4525,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4525
+        },
+        {
+          "position": 493,
+          "id": 6154,
+          "role": "assistant",
+          "label": -100,
+          "reference": 6154
+        },
+        {
+          "position": 494,
+          "id": 1314,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1314
+        },
+        {
+          "position": 495,
+          "id": 2183,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2183
+        },
+        {
+          "position": 496,
+          "id": 637,
+          "role": "assistant",
+          "label": -100,
+          "reference": 637
+        },
+        {
+          "position": 497,
+          "id": 565,
+          "role": "assistant",
+          "label": -100,
+          "reference": 565
+        },
+        {
+          "position": 498,
+          "id": 2214,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2214
+        },
+        {
+          "position": 499,
+          "id": 302,
+          "role": "assistant",
+          "label": -100,
+          "reference": 302
+        },
+        {
+          "position": 500,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 501,
+          "id": 54,
+          "role": "assistant",
+          "label": -100,
+          "reference": 54
+        },
+        {
+          "position": 502,
+          "id": 49,
+          "role": "assistant",
+          "label": -100,
+          "reference": 49
+        },
+        {
+          "position": 503,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 504,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 505,
+          "id": 742,
+          "role": "assistant",
+          "label": -100,
+          "reference": 742
+        },
+        {
+          "position": 506,
+          "id": 623,
+          "role": "assistant",
+          "label": -100,
+          "reference": 623
+        },
+        {
+          "position": 507,
+          "id": 508,
+          "role": "assistant",
+          "label": -100,
+          "reference": 508
+        },
+        {
+          "position": 508,
+          "id": 4532,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4532
+        },
+        {
+          "position": 509,
+          "id": 4343,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4343
+        },
+        {
+          "position": 510,
+          "id": 565,
+          "role": "assistant",
+          "label": -100,
+          "reference": 565
+        },
+        {
+          "position": 511,
+          "id": 2214,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2214
+        }
+      ]
+    },
+    {
+      "index": 1082,
+      "record_sha256": "cba218d6953dc6ce8c975de963fd771306dc3a7874684375674d16abbaa944f9",
+      "leading_whitespace_assistant": true,
+      "stats": {
+        "index": 1082,
+        "assistant_body_truncated": 0,
+        "truncated": 0,
+        "assistant_truncated": 0,
+        "eos_total": 2,
+        "eos_retained": 1,
+        "supervised": 342,
+        "nonpad": 499,
+        "pad_supervised": 0,
+        "user_system_supervised": 0,
+        "zero_supervision": 0,
+        "mask_mismatch": 107,
+        "assistant_turns": 2,
+        "assistant_turns_retained": 1,
+        "full_tokens": 500,
+        "effective_labels": 342,
+        "eos_newline_matches": 2
+      },
+      "differences": [
+        {
+          "position": 393,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 394,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 395,
+          "id": 296,
+          "role": "assistant",
+          "label": -100,
+          "reference": 296
+        },
+        {
+          "position": 396,
+          "id": 971,
+          "role": "assistant",
+          "label": -100,
+          "reference": 971
+        },
+        {
+          "position": 397,
+          "id": 337,
+          "role": "assistant",
+          "label": -100,
+          "reference": 337
+        },
+        {
+          "position": 398,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 399,
+          "id": 52,
+          "role": "assistant",
+          "label": -100,
+          "reference": 52
+        },
+        {
+          "position": 400,
+          "id": 49,
+          "role": "assistant",
+          "label": -100,
+          "reference": 49
+        },
+        {
+          "position": 401,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 402,
+          "id": 2691,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2691
+        },
+        {
+          "position": 403,
+          "id": 423,
+          "role": "assistant",
+          "label": -100,
+          "reference": 423
+        },
+        {
+          "position": 404,
+          "id": 447,
+          "role": "assistant",
+          "label": -100,
+          "reference": 447
+        },
+        {
+          "position": 405,
+          "id": 594,
+          "role": "assistant",
+          "label": -100,
+          "reference": 594
+        },
+        {
+          "position": 406,
+          "id": 1878,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1878
+        },
+        {
+          "position": 407,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 408,
+          "id": 4615,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4615
+        },
+        {
+          "position": 409,
+          "id": 1440,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1440
+        },
+        {
+          "position": 410,
+          "id": 2494,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2494
+        },
+        {
+          "position": 411,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 412,
+          "id": 53,
+          "role": "assistant",
+          "label": -100,
+          "reference": 53
+        },
+        {
+          "position": 413,
+          "id": 49,
+          "role": "assistant",
+          "label": -100,
+          "reference": 49
+        },
+        {
+          "position": 414,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 415,
+          "id": 727,
+          "role": "assistant",
+          "label": -100,
+          "reference": 727
+        },
+        {
+          "position": 416,
+          "id": 6311,
+          "role": "assistant",
+          "label": -100,
+          "reference": 6311
+        },
+        {
+          "position": 417,
+          "id": 423,
+          "role": "assistant",
+          "label": -100,
+          "reference": 423
+        },
+        {
+          "position": 418,
+          "id": 1687,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1687
+        },
+        {
+          "position": 419,
+          "id": 2332,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2332
+        },
+        {
+          "position": 420,
+          "id": 1209,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1209
+        },
+        {
+          "position": 421,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 422,
+          "id": 2482,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2482
+        },
+        {
+          "position": 423,
+          "id": 423,
+          "role": "assistant",
+          "label": -100,
+          "reference": 423
+        },
+        {
+          "position": 424,
+          "id": 3417,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3417
+        },
+        {
+          "position": 425,
+          "id": 1716,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1716
+        },
+        {
+          "position": 426,
+          "id": 2042,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2042
+        },
+        {
+          "position": 427,
+          "id": 2494,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2494
+        },
+        {
+          "position": 428,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 429,
+          "id": 54,
+          "role": "assistant",
+          "label": -100,
+          "reference": 54
+        },
+        {
+          "position": 430,
+          "id": 49,
+          "role": "assistant",
+          "label": -100,
+          "reference": 49
+        },
+        {
+          "position": 431,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 432,
+          "id": 4615,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4615
+        },
+        {
+          "position": 433,
+          "id": 2226,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2226
+        },
+        {
+          "position": 434,
+          "id": 4601,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4601
+        },
+        {
+          "position": 435,
+          "id": 296,
+          "role": "assistant",
+          "label": -100,
+          "reference": 296
+        },
+        {
+          "position": 436,
+          "id": 1440,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1440
+        },
+        {
+          "position": 437,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 438,
+          "id": 3268,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3268
+        },
+        {
+          "position": 439,
+          "id": 2417,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2417
+        },
+        {
+          "position": 440,
+          "id": 423,
+          "role": "assistant",
+          "label": -100,
+          "reference": 423
+        },
+        {
+          "position": 441,
+          "id": 2226,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2226
+        },
+        {
+          "position": 442,
+          "id": 911,
+          "role": "assistant",
+          "label": -100,
+          "reference": 911
+        },
+        {
+          "position": 443,
+          "id": 302,
+          "role": "assistant",
+          "label": -100,
+          "reference": 302
+        },
+        {
+          "position": 444,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 445,
+          "id": 2225,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2225
+        },
+        {
+          "position": 446,
+          "id": 296,
+          "role": "assistant",
+          "label": -100,
+          "reference": 296
+        },
+        {
+          "position": 447,
+          "id": 400,
+          "role": "assistant",
+          "label": -100,
+          "reference": 400
+        },
+        {
+          "position": 448,
+          "id": 268,
+          "role": "assistant",
+          "label": -100,
+          "reference": 268
+        },
+        {
+          "position": 449,
+          "id": 337,
+          "role": "assistant",
+          "label": -100,
+          "reference": 337
+        },
+        {
+          "position": 450,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 451,
+          "id": 52,
+          "role": "assistant",
+          "label": -100,
+          "reference": 52
+        },
+        {
+          "position": 452,
+          "id": 49,
+          "role": "assistant",
+          "label": -100,
+          "reference": 49
+        },
+        {
+          "position": 453,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 454,
+          "id": 4247,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4247
+        },
+        {
+          "position": 455,
+          "id": 4122,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4122
+        },
+        {
+          "position": 456,
+          "id": 578,
+          "role": "assistant",
+          "label": -100,
+          "reference": 578
+        },
+        {
+          "position": 457,
+          "id": 5163,
+          "role": "assistant",
+          "label": -100,
+          "reference": 5163
+        },
+        {
+          "position": 458,
+          "id": 5229,
+          "role": "assistant",
+          "label": -100,
+          "reference": 5229
+        },
+        {
+          "position": 459,
+          "id": 863,
+          "role": "assistant",
+          "label": -100,
+          "reference": 863
+        },
+        {
+          "position": 460,
+          "id": 2457,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2457
+        },
+        {
+          "position": 461,
+          "id": 839,
+          "role": "assistant",
+          "label": -100,
+          "reference": 839
+        },
+        {
+          "position": 462,
+          "id": 2494,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2494
+        },
+        {
+          "position": 463,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 464,
+          "id": 53,
+          "role": "assistant",
+          "label": -100,
+          "reference": 53
+        },
+        {
+          "position": 465,
+          "id": 49,
+          "role": "assistant",
+          "label": -100,
+          "reference": 49
+        },
+        {
+          "position": 466,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 467,
+          "id": 578,
+          "role": "assistant",
+          "label": -100,
+          "reference": 578
+        },
+        {
+          "position": 468,
+          "id": 2268,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2268
+        },
+        {
+          "position": 469,
+          "id": 1855,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1855
+        },
+        {
+          "position": 470,
+          "id": 602,
+          "role": "assistant",
+          "label": -100,
+          "reference": 602
+        },
+        {
+          "position": 471,
+          "id": 903,
+          "role": "assistant",
+          "label": -100,
+          "reference": 903
+        },
+        {
+          "position": 472,
+          "id": 5172,
+          "role": "assistant",
+          "label": -100,
+          "reference": 5172
+        },
+        {
+          "position": 473,
+          "id": 564,
+          "role": "assistant",
+          "label": -100,
+          "reference": 564
+        },
+        {
+          "position": 474,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 475,
+          "id": 4895,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4895
+        },
+        {
+          "position": 476,
+          "id": 1281,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1281
+        },
+        {
+          "position": 477,
+          "id": 417,
+          "role": "assistant",
+          "label": -100,
+          "reference": 417
+        },
+        {
+          "position": 478,
+          "id": 2387,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2387
+        },
+        {
+          "position": 479,
+          "id": 2494,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2494
+        },
+        {
+          "position": 480,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 481,
+          "id": 54,
+          "role": "assistant",
+          "label": -100,
+          "reference": 54
+        },
+        {
+          "position": 482,
+          "id": 49,
+          "role": "assistant",
+          "label": -100,
+          "reference": 49
+        },
+        {
+          "position": 483,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 484,
+          "id": 2268,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2268
+        },
+        {
+          "position": 485,
+          "id": 4325,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4325
+        },
+        {
+          "position": 486,
+          "id": 1571,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1571
+        },
+        {
+          "position": 487,
+          "id": 461,
+          "role": "assistant",
+          "label": -100,
+          "reference": 461
+        },
+        {
+          "position": 488,
+          "id": 1876,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1876
+        },
+        {
+          "position": 489,
+          "id": 296,
+          "role": "assistant",
+          "label": -100,
+          "reference": 296
+        },
+        {
+          "position": 490,
+          "id": 3158,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3158
+        },
+        {
+          "position": 491,
+          "id": 334,
+          "role": "assistant",
+          "label": -100,
+          "reference": 334
+        },
+        {
+          "position": 492,
+          "id": 2311,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2311
+        },
+        {
+          "position": 493,
+          "id": 790,
+          "role": "assistant",
+          "label": -100,
+          "reference": 790
+        },
+        {
+          "position": 494,
+          "id": 878,
+          "role": "assistant",
+          "label": -100,
+          "reference": 878
+        },
+        {
+          "position": 495,
+          "id": 2183,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2183
+        },
+        {
+          "position": 496,
+          "id": 5540,
+          "role": "assistant",
+          "label": -100,
+          "reference": 5540
+        },
+        {
+          "position": 497,
+          "id": 302,
+          "role": "assistant",
+          "label": -100,
+          "reference": 302
+        },
+        {
+          "position": 498,
+          "id": 2,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2
+        },
+        {
+          "position": 499,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        }
+      ]
+    },
+    {
+      "index": 4007,
+      "record_sha256": "8294c9b8699c269c7598e9ea9499da419e241890dc3c5587517fa07d03c4fd80",
+      "leading_whitespace_assistant": true,
+      "stats": {
+        "index": 4007,
+        "assistant_body_truncated": 0,
+        "truncated": 0,
+        "assistant_truncated": 0,
+        "eos_total": 2,
+        "eos_retained": 1,
+        "supervised": 329,
+        "nonpad": 410,
+        "pad_supervised": 0,
+        "user_system_supervised": 0,
+        "zero_supervision": 0,
+        "mask_mismatch": 36,
+        "assistant_turns": 2,
+        "assistant_turns_retained": 1,
+        "full_tokens": 411,
+        "effective_labels": 329,
+        "eos_newline_matches": 2
+      },
+      "differences": [
+        {
+          "position": 375,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        },
+        {
+          "position": 376,
+          "id": 3512,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3512
+        },
+        {
+          "position": 377,
+          "id": 1042,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1042
+        },
+        {
+          "position": 378,
+          "id": 1783,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1783
+        },
+        {
+          "position": 379,
+          "id": 839,
+          "role": "assistant",
+          "label": -100,
+          "reference": 839
+        },
+        {
+          "position": 380,
+          "id": 398,
+          "role": "assistant",
+          "label": -100,
+          "reference": 398
+        },
+        {
+          "position": 381,
+          "id": 337,
+          "role": "assistant",
+          "label": -100,
+          "reference": 337
+        },
+        {
+          "position": 382,
+          "id": 1659,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1659
+        },
+        {
+          "position": 383,
+          "id": 1624,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1624
+        },
+        {
+          "position": 384,
+          "id": 2636,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2636
+        },
+        {
+          "position": 385,
+          "id": 2869,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2869
+        },
+        {
+          "position": 386,
+          "id": 2494,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2494
+        },
+        {
+          "position": 387,
+          "id": 742,
+          "role": "assistant",
+          "label": -100,
+          "reference": 742
+        },
+        {
+          "position": 388,
+          "id": 369,
+          "role": "assistant",
+          "label": -100,
+          "reference": 369
+        },
+        {
+          "position": 389,
+          "id": 1624,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1624
+        },
+        {
+          "position": 390,
+          "id": 1042,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1042
+        },
+        {
+          "position": 391,
+          "id": 908,
+          "role": "assistant",
+          "label": -100,
+          "reference": 908
+        },
+        {
+          "position": 392,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 393,
+          "id": 898,
+          "role": "assistant",
+          "label": -100,
+          "reference": 898
+        },
+        {
+          "position": 394,
+          "id": 2796,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2796
+        },
+        {
+          "position": 395,
+          "id": 3342,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3342
+        },
+        {
+          "position": 396,
+          "id": 742,
+          "role": "assistant",
+          "label": -100,
+          "reference": 742
+        },
+        {
+          "position": 397,
+          "id": 345,
+          "role": "assistant",
+          "label": -100,
+          "reference": 345
+        },
+        {
+          "position": 398,
+          "id": 1230,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1230
+        },
+        {
+          "position": 399,
+          "id": 1624,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1624
+        },
+        {
+          "position": 400,
+          "id": 4925,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4925
+        },
+        {
+          "position": 401,
+          "id": 907,
+          "role": "assistant",
+          "label": -100,
+          "reference": 907
+        },
+        {
+          "position": 402,
+          "id": 1344,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1344
+        },
+        {
+          "position": 403,
+          "id": 2411,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2411
+        },
+        {
+          "position": 404,
+          "id": 3085,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3085
+        },
+        {
+          "position": 405,
+          "id": 3055,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3055
+        },
+        {
+          "position": 406,
+          "id": 142,
+          "role": "assistant",
+          "label": -100,
+          "reference": 142
+        },
+        {
+          "position": 407,
+          "id": 867,
+          "role": "assistant",
+          "label": -100,
+          "reference": 867
+        },
+        {
+          "position": 408,
+          "id": 302,
+          "role": "assistant",
+          "label": -100,
+          "reference": 302
+        },
+        {
+          "position": 409,
+          "id": 2,
+          "role": "assistant",
+          "label": -100,
+          "reference": 2
+        },
+        {
+          "position": 410,
+          "id": 234,
+          "role": "assistant",
+          "label": -100,
+          "reference": 234
+        }
+      ]
+    },
+    {
+      "index": 4358,
+      "record_sha256": "e628ef4636e0de227278198060a1533bde3edcd496865a6fdebe003f53962802",
+      "leading_whitespace_assistant": true,
+      "stats": {
+        "index": 4358,
+        "assistant_body_truncated": 1,
+        "truncated": 1,
+        "assistant_truncated": 1,
+        "eos_total": 2,
+        "eos_retained": 1,
+        "supervised": 430,
+        "nonpad": 511,
+        "pad_supervised": 0,
+        "user_system_supervised": 0,
+        "zero_supervision": 0,
+        "mask_mismatch": 20,
+        "assistant_turns": 2,
+        "assistant_turns_retained": 1,
+        "full_tokens": 581,
+        "effective_labels": 430,
+        "eos_newline_matches": 2
+      },
+      "differences": [
+        {
+          "position": 492,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 493,
+          "id": 1873,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1873
+        },
+        {
+          "position": 494,
+          "id": 294,
+          "role": "assistant",
+          "label": -100,
+          "reference": 294
+        },
+        {
+          "position": 495,
+          "id": 1339,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1339
+        },
+        {
+          "position": 496,
+          "id": 256,
+          "role": "assistant",
+          "label": -100,
+          "reference": 256
+        },
+        {
+          "position": 497,
+          "id": 742,
+          "role": "assistant",
+          "label": -100,
+          "reference": 742
+        },
+        {
+          "position": 498,
+          "id": 369,
+          "role": "assistant",
+          "label": -100,
+          "reference": 369
+        },
+        {
+          "position": 499,
+          "id": 6344,
+          "role": "assistant",
+          "label": -100,
+          "reference": 6344
+        },
+        {
+          "position": 500,
+          "id": 4601,
+          "role": "assistant",
+          "label": -100,
+          "reference": 4601
+        },
+        {
+          "position": 501,
+          "id": 1042,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1042
+        },
+        {
+          "position": 502,
+          "id": 908,
+          "role": "assistant",
+          "label": -100,
+          "reference": 908
+        },
+        {
+          "position": 503,
+          "id": 357,
+          "role": "assistant",
+          "label": -100,
+          "reference": 357
+        },
+        {
+          "position": 504,
+          "id": 739,
+          "role": "assistant",
+          "label": -100,
+          "reference": 739
+        },
+        {
+          "position": 505,
+          "id": 3435,
+          "role": "assistant",
+          "label": -100,
+          "reference": 3435
+        },
+        {
+          "position": 506,
+          "id": 815,
+          "role": "assistant",
+          "label": -100,
+          "reference": 815
+        },
+        {
+          "position": 507,
+          "id": 1756,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1756
+        },
+        {
+          "position": 508,
+          "id": 856,
+          "role": "assistant",
+          "label": -100,
+          "reference": 856
+        },
+        {
+          "position": 509,
+          "id": 514,
+          "role": "assistant",
+          "label": -100,
+          "reference": 514
+        },
+        {
+          "position": 510,
+          "id": 137,
+          "role": "assistant",
+          "label": -100,
+          "reference": 137
+        },
+        {
+          "position": 511,
+          "id": 1065,
+          "role": "assistant",
+          "label": -100,
+          "reference": 1065
+        }
+      ]
+    }
+  ]
+}

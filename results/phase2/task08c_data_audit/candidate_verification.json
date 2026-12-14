@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "case": "normal",
+      "changed": 0,
+      "old_loss": 1.8700727224349976,
+      "old_loss_nonfinite": false,
+      "manual_old_loss": 1.8700727224349976,
+      "candidate_loss": 1.8700727224349976,
+      "finite": true,
+      "same_normal_labels": true
+    },
+    {
+      "case": "missing_eos",
+      "changed": 44,
+      "old_loss": 6.652279376983643,
+      "old_loss_nonfinite": false,
+      "manual_old_loss": 6.652279376983643,
+      "candidate_loss": 1.203446388244629,
+      "finite": true,
+      "same_normal_labels": false
+    },
+    {
+      "case": "leading_whitespace",
+      "changed": 4,
+      "old_loss": null,
+      "old_loss_nonfinite": true,
+      "manual_old_loss": null,
+      "candidate_loss": 4.984134197235107,
+      "finite": true,
+      "same_normal_labels": false
+    },
+    {
+      "case": "all_ignore",
+      "native_loss_nan": true,
+      "candidate_returns_none": true
+    }
+  ],
+  "source_sha256": "887b53b268e1355bb81284277ec8b92aec1dd314d88ee4fc7a8fdf0a1d9b6f19",
+  "parameters_updated": false
+}

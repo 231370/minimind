@@ -1,0 +1,41 @@
+{
+  "notes": [
+    {
+      "issue": "venv缺datasets",
+      "resolution": "安装历史datasets3.6.0，保存新lock，未修改阶段一环境文件"
+    },
+    {
+      "issue": "布尔数组numpy分位数在聚合时报错",
+      "resolution": "转换为int聚合；重新运行语料审计，未丢弃样本"
+    },
+    {
+      "issue": "独立参考角色定位初版把重复User问题在Assistant reasoning中的出现误标User",
+      "resolution": "限定查找实际角色header后原始content；修正后真实User/System误监督0，不报告初版假阳性"
+    },
+    {
+      "issue": "新诊断JSON结构聚合初版只计可parse分母",
+      "resolution": "保留per-run metrics，最终aggregate_v2采用所有JSON题作分母；生成文本与v1不变"
+    },
+    {
+      "issue": "候选前导空白样本原loss无有效label，序列化尝试float(None)报错",
+      "resolution": "显式记录原loss非有限为null和nonfinite标志；候选loss有限，无更新forward重验"
+    },
+    {
+      "issue": "MPS沙箱probe不可用",
+      "resolution": "CPU FP32完成所有质量推理；不宣称MPS实测"
+    },
+    {
+      "issue": "真实EOS语料身份缺历史hash",
+      "resolution": "公开版本固定commit、分散字节窗口抽样，限制单独报告"
+    },
+    {
+      "issue": "最终验收脚本新增权重hash字段时变量未定义",
+      "resolution": "补齐固定权重hash定义，并重新通过完整artifact校验"
+    },
+    {
+      "issue": "CSV默认CRLF被git diff --check标记",
+      "resolution": "使用LF与JSON转义文本字段；原始JSONL未改"
+    }
+  ],
+  "meaning": "Development/diagnostic failures and corrections. Final formal free-generation failures are zero; no v1 outputs overwritten. Final audit rerun after reference correction."
+}

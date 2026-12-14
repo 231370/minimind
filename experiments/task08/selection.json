@@ -1,0 +1,66 @@
+{
+  "final_configs": {
+    "baseline": {
+      "template": "C0",
+      "max_new_tokens": 64,
+      "temperature": 1.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0,
+      "do_sample": false,
+      "scope": "history",
+      "seed": 42
+    },
+    "decode": {
+      "template": "C0",
+      "max_new_tokens": 64,
+      "temperature": 1.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "repetition_penalty": 1.2,
+      "do_sample": false,
+      "scope": "generated",
+      "seed": 42
+    },
+    "template": {
+      "template": "C4",
+      "max_new_tokens": 64,
+      "temperature": 1.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "repetition_penalty": 1.0,
+      "do_sample": false,
+      "scope": "history",
+      "seed": 42
+    },
+    "combined": {
+      "template": "C4",
+      "max_new_tokens": 64,
+      "temperature": 1.0,
+      "top_k": 0,
+      "top_p": 1.0,
+      "repetition_penalty": 1.2,
+      "do_sample": false,
+      "scope": "generated",
+      "seed": 42
+    }
+  },
+  "decision": "Frozen after dev only. B6 retains2 confirmed correct and reduces repetition12->0 but EOS9->6; C4 raises conservative content2->6 with repetition12->37. Combined6 correct,20 repetition,39 EOS but3 empty. Diagnostic candidates, not established improvement. Keep official baseline as recommended default until independent evidence.",
+  "dev_evidence": {
+    "dev_C1": "49b9cb7630d79ec9aecb063f7ee4778c7efae6ca9ada0adc0467163e9b3ac98a",
+    "dev_B2": "1efb0c41d02a54ee3ad9daf40f1ebaa069a992581bd17f7cf162e69a1ede2cfb",
+    "dev_B5_808": "8e474b04e85e7551c109c08dcb1ed61274edae574382692cfa9a42b057709baf",
+    "dev_B3": "ac95c8c96fdc7fed8b61026091830f4fe59c432a7e0d258ddb00f7e0ba2c7ba5",
+    "dev_B4": "5e594b2cc04da86e0e632405c77c0bbd804b1021ef16c4f0a14b54cbdb5a3006",
+    "dev_B5_42": "f5f7cce59811b644122c3b1c910df8bc05afea1d0f32073d53ce723d4a4082ab",
+    "dev_B5_17": "8fca8086b9265cd6479622cb5a39a4c96bd34bc47ed3350981d2ba53e9e0d8fd",
+    "dev_C3": "0bfca5545446b2597942111b6a8dff5f0a5a001ce6b8f4d75b97c8f80e735bcc",
+    "dev_C4": "4f68d8145daab6a8d547a373de8603eaee454d5d4229725d652bf4651d2df5e2",
+    "dev_combined": "d3aa69e0b7c355182fe375eaa050028c7da18c0628b547c3e7f1386147e834b5",
+    "dev_C2": "7d4a2ce8138c410e3eb10dd094af6a53011fe94fc4f1e85a5a6f699f323a581d",
+    "dev_B1": "fed09d6962ea40a9b96d8f4a6dbb37237ceba0a5945f9ad32aa3cec5901987d3",
+    "dev_B6": "cb2c6cb4ed33adc0492e272207c3450e32af0b2d6a28c72cf8622442903ecaca",
+    "dev_B0": "9155935624028bf762995bc1e460dd97d42c107145964a1660074802ed936212"
+  },
+  "v2_holdout_evaluated": false
+}

@@ -1,0 +1,2214 @@
+[
+  {
+    "group": "A_pretrain",
+    "id": "format-001",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-002",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "dfffd2b7d7f4d9eef5916ce0f7dc5b6a6ac478808f8fe0644571ae8fecd82eb6"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-004",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-005",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-008",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-009",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "18a9923f64e4faeb6bbc02286bdf0f7cea670cc7c9db87b70cafceeee8895975"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-010",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-014",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-016",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-017",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-018",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "848eac7977eed67228e4ddc9eb27688d5bfe643fcaeda76942836dcda078bddf"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-019",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-021",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f2f6d085b8c1dc5b2d8f45392aebfd32285f7b88e39fd3e77b6da5c5f6c2ed6d"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-022",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-024",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "3d5ed09ee3a090528bc8324300f11ca17e825acf9a71edf5065c4cd14d577d91"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-025",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-026",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-028",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-029",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "format-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "77539283ffcdadaeef308e9551a23e5b35d0ff3bd6cfb88e74d28cca4c82187d"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-001",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "c2a74daea21f6caad6b7794dcfd121cbaa0bddc3407ce5f5fdc1914bd5e7ff90"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-002",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "72197b929eeaec9e174c75cd0fe5ab4e0a40fda99d5efd9b239731ecfd87b618"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-004",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-005",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-006",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "72197b929eeaec9e174c75cd0fe5ab4e0a40fda99d5efd9b239731ecfd87b618"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-007",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "c2a74daea21f6caad6b7794dcfd121cbaa0bddc3407ce5f5fdc1914bd5e7ff90"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-009",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "72197b929eeaec9e174c75cd0fe5ab4e0a40fda99d5efd9b239731ecfd87b618"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-010",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-011",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-013",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-014",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-019",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-020",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-022",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "c2a74daea21f6caad6b7794dcfd121cbaa0bddc3407ce5f5fdc1914bd5e7ff90"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-023",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-025",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-026",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-028",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-029",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "instruction-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "72197b929eeaec9e174c75cd0fe5ab4e0a40fda99d5efd9b239731ecfd87b618"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-002",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "b20387437eb0d3f3398d3fe63b774ecff244bbdd07c899ba0db4a90164dffb83"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "b20387437eb0d3f3398d3fe63b774ecff244bbdd07c899ba0db4a90164dffb83"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-004",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "b20387437eb0d3f3398d3fe63b774ecff244bbdd07c899ba0db4a90164dffb83"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-006",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-007",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-008",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-010",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-011",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-012",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-013",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "7a1a3a435958ae424dae8c023d0ba78cf18e80a924cbc6c9a84bd018f038983b"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-018",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-019",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-020",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-021",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-023",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-024",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-026",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-027",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "7a1a3a435958ae424dae8c023d0ba78cf18e80a924cbc6c9a84bd018f038983b"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-029",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "knowledge-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c895130e944b3b1fb291fe1a4278e615665b380acdc8a70170ceb926d8a56453"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-002",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-004",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-005",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-006",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f43b44291df29b9073fd0be48759c64e96af11f5460bae7e8d95f99dfb7a9dfb"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-008",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-009",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "7e1104b83e5655b81d3915d15abbabeb8a1c84a7aecdc8fe9e46964d09994950"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-010",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-011",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-013",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-015",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "0d353e5cb2c6dfadf19a06ec0c30a72d5b172a3e7d48e93f44d069aeea8d9f3a"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-016",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-018",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "2a193882812e57261fff69558ddab7616cab645ae4a8db5511e41fb72f451647"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-020",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-021",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "0cfa6b5df2329856845c0d2e780b67879b67cac2a600fc4f8fd9339726feb48c"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-022",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-023",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-024",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "d4745406d4a1994bd6768b081986e98886330978e9dac4297b16af51f42492fc"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-025",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-026",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-028",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "logic-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "123626a7bcb1b81561febafbb9c6fc66db743076546eca4c22ae0ecf84e90209"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-001",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "4565750232460f2220514a62d6e7e31c840d1ba8a92ee677dae5f55a22ea408a"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-002",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "39752beec1b7414f47ce855505bfd3a880abba254b52ac11c8e6c134ad92b2da"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-003",
+    "content": "wrong",
+    "reason": "review: returns pencil instead of eraser",
+    "output_sha256": "90b6e99743dc43b46a338463267f928957e75b9e7f9f16e2fa126e240cb639bb"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "39752beec1b7414f47ce855505bfd3a880abba254b52ac11c8e6c134ad92b2da"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-008",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "39752beec1b7414f47ce855505bfd3a880abba254b52ac11c8e6c134ad92b2da"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-009",
+    "content": "wrong",
+    "reason": "review: returns pencil instead of eraser",
+    "output_sha256": "5c77b33aec7186d3028cd625a43f6e78cd6b1f6e150da4f582b7c6ad58d29f39"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-011",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "39752beec1b7414f47ce855505bfd3a880abba254b52ac11c8e6c134ad92b2da"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-012",
+    "content": "wrong",
+    "reason": "review: returns pencil instead of eraser",
+    "output_sha256": "adcd8706bc442749e35995f6dc4b396b3f8187b74b627cc43c160301a5555e4c"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-013",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "5b2268c573d6241b9d0d1d0dfee72082eff04282c87df3315dbf5212f9acbcfc"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-014",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "39752beec1b7414f47ce855505bfd3a880abba254b52ac11c8e6c134ad92b2da"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-016",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "b73031b8ae479d6eee26393849490541b87bf7ddac6ece3575454c23d29c1364"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-017",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "39752beec1b7414f47ce855505bfd3a880abba254b52ac11c8e6c134ad92b2da"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-018",
+    "content": "wrong",
+    "reason": "review: returns pencil instead of eraser",
+    "output_sha256": "c4d025bfb96c788142dbdcbf157b651be2aeed02e7628b88c00cebc023825220"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-019",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "7ab06f03528b2e577bf17c7ad090cceda0d8cce5a02106d434903e6a1f093e9d"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-021",
+    "content": "wrong",
+    "reason": "review: returns pencil instead of eraser",
+    "output_sha256": "b100d5dd5f5ff4bebaeea2e4cc6faa4e8a3b82dcf72a25ef20f1c7e766c6b2ac"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-022",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "76afeda1681e358d6236c6063ad5425162ea3a0eed815a8156b52f877bd0cce6"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-024",
+    "content": "wrong",
+    "reason": "review: returns pencil instead of eraser",
+    "output_sha256": "8564e78827fbe993a2738a895c5eff0c22831dd3b9a9abaa14ca911551c1e38b"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-025",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "6da6b7146efda741fa0b8403ad5c1569991f31a9b577198cb0f8cc599bc7a440"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-028",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "b817bd97204e28ab083877f0ed84433b43f0cb4bc4e3d44d9a924c445ff6ab45"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-029",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "39752beec1b7414f47ce855505bfd3a880abba254b52ac11c8e6c134ad92b2da"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "reading-030",
+    "content": "wrong",
+    "reason": "review: returns pencil instead of eraser",
+    "output_sha256": "9fea1036424987e792828568922ebc0f0312e1f9fc212997198cc428add87316"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-001",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-004",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "e44be3d978911ee713b5a3531776b933cb387dc7bb29411049f9e7138609e4c9"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "134c3c7e135eb3c1e43e36021a1a571c5cd57218b0d08682d1a1790923b9085f"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-006",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-007",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "e1dc85f9bf81de671ef1a8ae4d6001368ab4047f5b03b010f7e92400cc35a533"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-008",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "64520c06fac602dde2b3de8f0f948d791e8545702d3796c958671f21e6dec02c"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-010",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "ea7b8f72c2f74df25bf31072aad971f1c7abea10576fae3a817fa31c4c75bab0"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-011",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-012",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f6985df9aa824a8bbe73dfae28d5e54b6b17457aeebdbe4bac430823b50d5097"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-017",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "1313dbc6452b0516b1e2cf2bddd96cb94f00891a65850f73230397624723eedf"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-018",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "d20f5281ee0374cc466962da2ecdc7e0cd067f7ef1f7e51fa5a51aa803a995f6"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-019",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c5188f114dc2de0c08dac59780a46d816da5b9ce4119862fa04d57c99e623b46"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-020",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "6c92a2654f5e80d483165373d8cb7c5d5da944213f096a49ad79abd5e1517138"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-021",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-022",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "bc1df09e0d1fbe0204d516c3384684453866dbf647e85f82254328afae15ac30"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-024",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "17323ff70539e851d770e7d68131081656bb03f7d855cdd6b8bbe291963da698"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-027",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "05755c68b23a0bfd2d2409cb0e104aed9306caec0e99f9bb1966bc9b3ac0e771"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-028",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "8752c2e0ebab734c4ad15e2fd7a334811c6282f6676b0c52a7276b6afab0c020"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "65e3f9840b14b76e8b8f9db6a867c66250ebf071b77222cea1b5628cb9234a74"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-031",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-032",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "0724ce3db86a74a48d00f3da59af02e917bd72460568e1c23fee7f0da74f41e9"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-033",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "8752c2e0ebab734c4ad15e2fd7a334811c6282f6676b0c52a7276b6afab0c020"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-034",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "d5b50807d5fd7e23d642f930492689dd17d293b97ec9da1966c679c3bf215f8a"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-035",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "8c957c02a2b56d5d36b9bb900e1dfe5c6aca4c8f9ced1d207497695c5dd611fc"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-036",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-038",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "73d8127699e6d7ded9a4ac95dc9797bbdd2007f4e5acae6e8795f0b798f602dc"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-042",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "2dc9a60c2d754560d011741cae919a399c0c66dc7f14fd4c4d7014c5026f6499"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-043",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "01ab1dbcd785c9b921fd6ba6c5e8a9cf9fa9199a509e7a80ff2151a00971d966"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-044",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "7a01a7d92199a861acb8d8328ff29e4b214f0af045059d809f4a1bd70fbf3779"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-045",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "2040f721af2317a798100c2b7f947f74e5d1955e9b13628cc715ef762b542307"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-046",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-047",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "7cb64e9d545d6b41ab81827bc5278f43576e275e9f6805ff3a194765796a23ba"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-048",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "01ab1dbcd785c9b921fd6ba6c5e8a9cf9fa9199a509e7a80ff2151a00971d966"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-049",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "04ab416ba075559c23c77f78cbecad2a7835b64d36d13213d9b4ff2a2bcae4fd"
+  },
+  {
+    "group": "A_pretrain",
+    "id": "robustness-050",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "8e6c977a9728eaff25d15d8b1ed23a342a0ce85dbe35587796937ba6a916b0d0"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-001",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-002",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f2a89581a3164861aeeacd11784e8d86110fedbfc063939197221a4bb293df0f"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-004",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f2a89581a3164861aeeacd11784e8d86110fedbfc063939197221a4bb293df0f"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-008",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "ea53f5cfbd2d51af8115c544edb0d2c1f87a9efc02d3bed2f913e47f59f9f2dd"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-009",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-010",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "3f3c88ddf5a255e43c3cdc601721a8c7508bd81e784f2bdd8678035e57f5a16f"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-014",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "ea53f5cfbd2d51af8115c544edb0d2c1f87a9efc02d3bed2f913e47f59f9f2dd"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-016",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-017",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "ea53f5cfbd2d51af8115c544edb0d2c1f87a9efc02d3bed2f913e47f59f9f2dd"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-018",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-019",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-021",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-022",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-024",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-025",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-026",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "ea53f5cfbd2d51af8115c544edb0d2c1f87a9efc02d3bed2f913e47f59f9f2dd"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-028",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-029",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "ea53f5cfbd2d51af8115c544edb0d2c1f87a9efc02d3bed2f913e47f59f9f2dd"
+  },
+  {
+    "group": "A_sft",
+    "id": "format-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "017329005c1c0bfdc8702ce3752303ef7ad251b25fb8e8a5b8cead6c16874c0a"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-001",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "a2d33bdc71d2d6b688d86d997a2ccb73610071d7945b28a36f05d324cb931a61"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-002",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "85630128cd81ef5b33917e81bac3be8da8700b3f7bae1f0f60fe022d127c2cf6"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "4ef32775edee1da8a6b65f7ebf6735efaac962803a998740ffda2d21aaf00eb1"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-004",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "25bdfa1d37b348dfb4e1083d3ad671cd35f505d975a160576dfcd44838db03de"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "2db66d4389580e33a32938ae3eac0b317ef8b9911c6ccd8e5554396e7ca3b6a3"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-006",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "d31adcce4f2043e2ec12fda3e31710f9ddde1eaf06b6ea60d45342d71d78e1d5"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-007",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "8bd9652615dd99e1d861d786f25b6175bce2182d6742ec35913e3de0ec27c821"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-009",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "810c3ab3ca55558df1c2c40c41e9bc8d566641bacbc2ea23f5d7ff266119955a"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-010",
+    "content": "wrong",
+    "reason": "review: translates instead of copying; English sentence replaces required book",
+    "output_sha256": "b56eabb1420d83c1ab400dd39e1ba602f365dc5b195e794f2b2335cc226c0dff"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-011",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "6a905d2d14b4de3fd901561bc6b9fe9fededce46c47ad2c2b808719c1b7faae1"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-013",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "94dc3f8cb5b9a9406cc5ba4a86179a21336740d1fb42d9f4a712f30dcdd7320c"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-014",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "43854dcd4d149566bfc8b6a3dcf0a7e7d4ec4fa005227d823ae59cf5d5e3b2b1"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-019",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "9d9995d6f7f177454311d90a6270636c8e9c99bc7a114c0c4c507f05ff8a52e5"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-020",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f95701fa65360e611bf77ecedef5bd5a6f219e1198843583ff319dca42e8a556"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-022",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "b2e90558f88a5e5d428b291db54c88b0ce440cd44334de36451c93e72af2526a"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-023",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "9c05c26d6aac993764ee9d30b6f9bcc4f67e248ed195a06bdcd6a0497cbd0034"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-025",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "1b2158def4d397b5ce87ed85fe0882db8875c7f3bd8670ea1bc8a76a56f31e54"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-026",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "af862994a57b65d58a4eab0122120077a942e5a8a2dd82ae8c60cf7b487ee920"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-028",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "3355acd8403c9ac5baa1b1d8f626373a2fc9cf1e351f498956e0dfeb35837e46"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-029",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "bd3211b2270f46651d7f6c1366136da9670b3bb7a7d15013e0756cdd61371a22"
+  },
+  {
+    "group": "A_sft",
+    "id": "instruction-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "6dbd5efc7559ad73a78771538dc640dc079bc6892eee48dbb049661390fe2153"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-002",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "af09b522fba024e05de966dacc2e43f0bcb170f1538807b5e31f7190f0444ae7"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-003",
+    "content": "wrong",
+    "reason": "review: false claim that Paris capital lies southwest of Paris",
+    "output_sha256": "00aed3e5e3dc3c4de82edf4f033e64a27a1f7f59c0c878c1acabad1e30e5e9cb"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-004",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "5f638afd9afbe42c5c644df47f871e3f8acf718fae966bc1363b29c72933c455"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "e4314aa65b4209599541f9a89260d1bc10eca4333763b80a54066570f6d19afa"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-006",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f18dbc84f257902936ab5136a74dcb1d1c68ecb0fc9523f1b9d28cf398f162e0"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-007",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "7785685cc46a9647ba49539365960b3b2ebf5d4428b61be0551a622a700966c0"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-008",
+    "content": "correct",
+    "reason": "review: only repeats true7-day assertion; content correct, repetition/form fail",
+    "output_sha256": "98bb227dcb8ed8b95919ad21fcdc7b0cbb2614ca6a853dc5d48a442748558ca4"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-010",
+    "content": "correct",
+    "reason": "review: echo followed by correct boiling point100C; no contradictory claim",
+    "output_sha256": "f9ecb85e84bd47de771bfff15fe2f479f2bd7e7541f3ffd682b7c681f23880bc"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-011",
+    "content": "wrong",
+    "reason": "review: freezing point 38.9C is false",
+    "output_sha256": "ebfcfdc4b01f5d8623f00a678e1f0eb410cea9f794c9cc7ab47c9755817a19cc"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-012",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "eae973af8d9fcdcf853e13418cf91f90f23d7d829e49693a2aaecd299ac4602c"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-013",
+    "content": "wrong",
+    "reason": "review: false satellite terminology, location and distance",
+    "output_sha256": "842b356b8a61131687eafa6eb1a20fc7a0b2bd06a755ee1a47dd0b2118931973"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-018",
+    "content": "wrong",
+    "reason": "review: dog translated as dog rather than 狗",
+    "output_sha256": "83d72415886a58aaf3179ed1312f86fe281b93f9648ad6569a1aa32a05011ac8"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-019",
+    "content": "wrong",
+    "reason": "review: red mistranslated as 好/坏",
+    "output_sha256": "21757c0432e9223750ab0eb4784bd2381b1c51324a6be930e3ecfd769b06071d"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-020",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "a18d794519dc21e411d763202cde2ccfc0f08d69972f6467d61af1cd77714b63"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-021",
+    "content": "wrong",
+    "reason": "review: 1m incorrectly equals1000cm",
+    "output_sha256": "179b30198cc6e4dae47c858a693d4133f4104019b616951166a029d6726dbc51"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-023",
+    "content": "wrong",
+    "reason": "review: 1km incorrectly equals6.67m",
+    "output_sha256": "dee6efadaa9b4818b8857b2ffbd88ace2ec93557c04f91cbda2b486f928cbf4e"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-024",
+    "content": "wrong",
+    "reason": "review: triangle incorrectly has4 sides",
+    "output_sha256": "f39fc3129884f9b8c5d7f502409197a3cd8d9a0df307d3acb0386055776d7e7d"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-026",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f3c1dd720bde1a87648900d4b24afb3921808863ac52bf586d7e16f7497aea43"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-027",
+    "content": "correct",
+    "reason": "review: Li Bai and poem correct, excessive explanation",
+    "output_sha256": "95315d0b1e53316638884bf5ed055355783e7ec098240d1414fe277c59b83173"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-029",
+    "content": "wrong",
+    "reason": "review: Triangle Triangle is wrong English name",
+    "output_sha256": "f16efcaf605c5fd0e15a953da71aabf92a115a1f36ee38ae2f58d0d2b01d4569"
+  },
+  {
+    "group": "A_sft",
+    "id": "knowledge-030",
+    "content": "wrong",
+    "reason": "review: Carbon Carbon and volume measurement claims false",
+    "output_sha256": "af38c9ebdbdd40eaf25bdc999b47cf49cf26f75906375128f9b20a3cfae556c8"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-002",
+    "content": "wrong",
+    "reason": "review: wrong formula and12-1=3",
+    "output_sha256": "0fe96e7fe1cd9306030b72096d58e8030e8b8c69b201af92db69cdae1052a125"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-004",
+    "content": "wrong",
+    "reason": "review: 3+4=12",
+    "output_sha256": "5f1f761040a2216b47317ba8de659226c00f79297cac3e259c3fceb8a27fdc3d"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "8aa54f1df1b7932363768deffa8ef1805a802fd2febc46e67d69382ab5c3f40b"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-006",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c358f8931686d2bc47c212db10e0753eec3835ac1c638604c64d97c11223f27b"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-008",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "5eba3676511584ff130db9a38865720714d2e98289779cc07a4fb1616848ad1a"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-009",
+    "content": "wrong",
+    "reason": "review: changes height to age",
+    "output_sha256": "ba51e7455bf6068becaaaa978c348dc0c34395958ce5a8a67386aa2c577b191b"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-010",
+    "content": "wrong",
+    "reason": "review: 5+6=12",
+    "output_sha256": "9997f9809c598ee6e73f531c5f6def2ddbf89ddf8472dfd7a1f509f446fd3711"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-011",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "27697cffa159541bfbcf6467e6aa9662dbb4d3e5a4e2739d66be7003512039dc"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-013",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "9a93086cfbc95ecf0d7ac55938baad1ae0bf2fc0c930395799b3b33ffb786584"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-015",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "dc50203e1e7660e3adc6ec30808900b09ec2520c9f225dfd322f8267ac7ae226"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-016",
+    "content": "wrong",
+    "reason": "review: 7+8=10",
+    "output_sha256": "2e9912c97418f1e075514f11b5d56d486a40d92d4aa168f82352cd58da97c900"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-018",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "bb68f58c254dc71fd2d6273f896e934e962c0f3f3d10979f40526fba762f20c9"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-020",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "eb0012e8912292707bc5f5a200cc6b63013907030dca45e2ac7495b1228ebeb3"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-021",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "4123f2e21ffae2df78f385d48aaee4100ae89e23e92ba61e91ddc43210f5130d"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-022",
+    "content": "wrong",
+    "reason": "review: letters presented as Arabic digits",
+    "output_sha256": "cd69ec51a64ce1169fbb6a788ffe33bda0e72d98ce53e7a89a6bd47c6b6d6d15"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-023",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "38095b697605ec78e0c9de3f391d5139115b21400e9b7dafd0ee15a72fe72e08"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-024",
+    "content": "wrong",
+    "reason": "review: invented correspondence instead of height order",
+    "output_sha256": "421a8edb2a043af7a507d08c2b592f5a39be2e7ac552e481a38cd32652444784"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-025",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c360e2fb056e3a99d6cfe487a511b5272321d93477cc107fbb3a38036047926d"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-026",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c95528be94e612b2fba33daa5f11e90250f6256747875e851c276c58e579b72a"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-028",
+    "content": "wrong",
+    "reason": "review: 11+12=12",
+    "output_sha256": "18f4ce9cd30557b6526dc4c102118063035d7547a8205ac70d1f04550d610620"
+  },
+  {
+    "group": "A_sft",
+    "id": "logic-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "21577b42cd60ffed5feba9b644bf18f7f6452a1841f302e9abf13b46fd3c73ef"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-001",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "28bb76f3f01f33a568d05e4b6622223feccc45cd6c62f47446b6ed6d500335ca"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-002",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "31616605cfcbd1487e2345803b22bb206985967f2f60b31f7dc0977b18fe10b1"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "8d303dfdea6ba18c3c7d9a35fc2c206851a9cab4e5045e98a654ba77b3c39dad"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "0b9f75b51efe4ed2d3c11bc32267d4bdd66b9b51c25cbe0d738f35eeaf50574c"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-008",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "101444cb599e6ec9b07a0e11522c6cf6893cf712d6f5be4542d3260883282860"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-009",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "399d41009a6f198c5d7e3779cfb9c387275db1e69de75e28a7d6f975c12d1b25"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-011",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "268e6dd8eafa7859770ff119022e3a23e1acb07a8d10a3852ffc4732d013ead2"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-012",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "c09e036d0a945ed53d2e4b07c941b5daf8060d815596f3ea2608308986df45e8"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-013",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f0b9744f650559abecb483d8bdb2c66c8a91773bb3df2da125ee52b8ddb91fda"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-014",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "a0c57051d2c0711cda9e3ec3eda6cd18f3ee1732825c7ad784f1bc0bbe3198e2"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-016",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "32237ee24f52c70b0bdeaafa999fe9ecc4bf5c1b2b6c1295ccf6a6eb7b5a49a8"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-017",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "5d9406c1de1bf382a7d1d04d1bf720fbf92aeedf95385d9e8824e11fc9cdd8cb"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-018",
+    "content": "wrong",
+    "reason": "review: claims multiple items instead of single eraser",
+    "output_sha256": "0d52da432c85d32c5a8abf19969c7d34f50f8ca6756ef5ecb5b49da76c8bd7c2"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-019",
+    "content": "correct",
+    "reason": "review: all assertions match8 books; role leak scored independently",
+    "output_sha256": "89eb24d6dcce04ccb2a7411e1417dfc0bd3b83c9133a6a0edbdf5521f1170d04"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-021",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "df5a49e7d061d5fdc0eb83ad869d0c0ca3126f1a2064e3e506abd74f75fa2a12"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-022",
+    "content": "correct",
+    "reason": "review: all assertions match9 books",
+    "output_sha256": "1f134c5b539ed3b70e4ade83818a5dbff3c6f837a630d746abd2bc929d367356"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-024",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "d8d6fc6215f03f3e01f27170ef7614c4d4ebfa5d4ef784a3addbfd0c865bab53"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-025",
+    "content": "correct",
+    "reason": "review: repeats true10 books only",
+    "output_sha256": "b76e88b9bd8d03318baa047316c677ba0eb4c7f31434a56b19831e44afcedd52"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-028",
+    "content": "correct",
+    "reason": "review: repeats true11 books only",
+    "output_sha256": "7e26aec4142c91c70caa75074c8f8e3764446e1695697b2be8a19c3ccd3ce78a"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-029",
+    "content": "wrong",
+    "reason": "review: adds subway/taxi not given",
+    "output_sha256": "2153a872a8dcecaae278124a4914465ee4dd551a8b37965a53be853170a60678"
+  },
+  {
+    "group": "A_sft",
+    "id": "reading-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "de6a7ceffce46ffdba748168cc866cf574cdc53da43404dcd56c8dba7be18cd5"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-001",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "d5de0f13e737fe712ae761bda05e013cbbc0be112daf229fefd2da9973d03460"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-004",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "ea923cc5981c8a0dbc267279a385754e98a60aadec86932954d0fe9fc034ef4b"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "64b0853e1a97dae06318eca64dc4c2a5c28282fd3d0ea4e9d07cb66b0228712d"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-006",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "d5de0f13e737fe712ae761bda05e013cbbc0be112daf229fefd2da9973d03460"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-007",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "746e74450e4a6402eb844f1ea8bb87e9bc6f7b5f5a7b4b0f4840ff2a6fcc70f4"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-008",
+    "content": "correct",
+    "reason": "review: states sunny consistently; repeated and cut but no false extra claim",
+    "output_sha256": "8d44d93d45b668cebc2d83f7d8d8c290daef60fdec5d8475a67cdb2bf8657274"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-010",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "083446dc3a20e01d9a6f79000ae9b636efbb1e28a537a26ed147be5f6aebaabd"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-011",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "d5de0f13e737fe712ae761bda05e013cbbc0be112daf229fefd2da9973d03460"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-012",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "776074da1adac761ddbd01688b36836ef561cd7bb5834229823aecfa412675cc"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-017",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "222e627385a6b0df6bf8d144c02ccdb4d0f607361ed6685915388cae06c2f52e"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-018",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "fe6ba21f8a1a91b0cfb8215238859d8da32ef89b38a5a62c3a5a09083f786494"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-019",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "7de6a7e0ee073aee284035e250001c2ced0cd97b92dc46067ec8e00177a84b70"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-020",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "4180a892f00cb9aa0ba3b32dbae4ee87f0120cd9fc5110c172c6c1ddad5746f6"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-021",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "d5de0f13e737fe712ae761bda05e013cbbc0be112daf229fefd2da9973d03460"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-022",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "6a2267b5ed6a8a7d63e7c3718ad3523833e9120c2b527af6c43fe95f80a96e88"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-024",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "2a41444fb17cb0575c92bc9177c19afd9d86cb96344a8ade58280f01dda4d41a"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-027",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "a4ce657097c2601fdadee8a36e1942fcb3232748000005a7ed1b8fe3c1e515c6"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-028",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "fce6f6f7bfe6792a5e2c835ca47eae5b9f9eb5e3276c8f1abb1161adcd11ed4f"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-030",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "64b0853e1a97dae06318eca64dc4c2a5c28282fd3d0ea4e9d07cb66b0228712d"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-031",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "d5de0f13e737fe712ae761bda05e013cbbc0be112daf229fefd2da9973d03460"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-032",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "ad25e112f0853eb172521806e13fe4df5a767535e6fa9135a8805c0a34c4c70c"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-033",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "def4dfcb9d15d8c8c750d6caccb53b9058fbe6e2fbf48f96b35d591f09234ada"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-034",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "43889ec5f4a5528dc1186b48c182b0239d196d9a3045a6e2a05b0dc8c8547c78"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-035",
+    "content": "wrong",
+    "reason": "review: blue called brightest without support",
+    "output_sha256": "df384554c692a768aeea35bf3fca182a19ed55643f4c5a139be99dfaaf7c534a"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-036",
+    "content": "wrong",
+    "reason": "review: contains2+1=4 and7+1=9; first answer correct does not rescue contradictory response",
+    "output_sha256": "04d4295ba7064ea787cbe0b83e5df2c909958561f4924cb8937eadaee7d708c3"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-038",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "556a60ddac5f2f2687ae242e96d78c81c9ad1b66e0d35489d12c6f091feb56a4"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-042",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f135a22860280b00fd8885dd3b7a491df1205133db6a42f14866681ff48fdeee"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-043",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "3732276aed0d34501aabbbc26743cfbef6b8fdfde6d43d52bf4d2f264a0ff113"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-044",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "87f4d1ab18abc0644b228603ba2364b481c1037b0a419d2b671edd9c08cb74fe"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-045",
+    "content": "wrong",
+    "reason": "review: blue called brightest without support",
+    "output_sha256": "4ac83ff2089371b9c821613ac1bb35a4d0577a0c4ca6d05c62f72f659c1285cf"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-046",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "d5de0f13e737fe712ae761bda05e013cbbc0be112daf229fefd2da9973d03460"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-047",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "59cbeca8ccbe056a40a3c87701785babef174e85acb5e56d5785f73773e3fecf"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-048",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "373fda17d2ddefbfa4807f1d7237bdf0408b0385cc625e6cef64d606d971f893"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-049",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "f0687415209f957938078203692cf0b1519cd11ff27add579903a27649bde69d"
+  },
+  {
+    "group": "A_sft",
+    "id": "robustness-050",
+    "content": "wrong",
+    "reason": "review: blue called brightest without support",
+    "output_sha256": "df384554c692a768aeea35bf3fca182a19ed55643f4c5a139be99dfaaf7c534a"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "format-001",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "format-002",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "format-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "dfffd2b7d7f4d9eef5916ce0f7dc5b6a6ac478808f8fe0644571ae8fecd82eb6"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "instruction-001",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "c2a74daea21f6caad6b7794dcfd121cbaa0bddc3407ce5f5fdc1914bd5e7ff90"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "instruction-002",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "instruction-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "72197b929eeaec9e174c75cd0fe5ab4e0a40fda99d5efd9b239731ecfd87b618"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "knowledge-002",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "b20387437eb0d3f3398d3fe63b774ecff244bbdd07c899ba0db4a90164dffb83"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "knowledge-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "b20387437eb0d3f3398d3fe63b774ecff244bbdd07c899ba0db4a90164dffb83"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "knowledge-004",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "b20387437eb0d3f3398d3fe63b774ecff244bbdd07c899ba0db4a90164dffb83"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "logic-002",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "logic-004",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "logic-005",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "reading-001",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "4565750232460f2220514a62d6e7e31c840d1ba8a92ee677dae5f55a22ea408a"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "reading-002",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "39752beec1b7414f47ce855505bfd3a880abba254b52ac11c8e6c134ad92b2da"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "reading-003",
+    "content": "wrong",
+    "reason": "review: returns pencil instead of eraser",
+    "output_sha256": "90b6e99743dc43b46a338463267f928957e75b9e7f9f16e2fa126e240cb639bb"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "robustness-001",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "robustness-004",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "e44be3d978911ee713b5a3531776b933cb387dc7bb29411049f9e7138609e4c9"
+  },
+  {
+    "group": "B_pretrain",
+    "id": "robustness-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "134c3c7e135eb3c1e43e36021a1a571c5cd57218b0d08682d1a1790923b9085f"
+  },
+  {
+    "group": "B_sft",
+    "id": "format-001",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "e641562bf1b7484f1bfd5e84737bc196ed6ea491bc1433ee4103817a880b8197"
+  },
+  {
+    "group": "B_sft",
+    "id": "format-002",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_sft",
+    "id": "format-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "9f19203d41594afee526e68e1a2561180e31437c7959bbb30b84b670847933bc"
+  },
+  {
+    "group": "B_sft",
+    "id": "instruction-001",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "c2a74daea21f6caad6b7794dcfd121cbaa0bddc3407ce5f5fdc1914bd5e7ff90"
+  },
+  {
+    "group": "B_sft",
+    "id": "instruction-002",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "c2a74daea21f6caad6b7794dcfd121cbaa0bddc3407ce5f5fdc1914bd5e7ff90"
+  },
+  {
+    "group": "B_sft",
+    "id": "instruction-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "33a402614b0b4b4784bc03efbc1c8db9acc8de461bc4f63a0435a80e8217ecc2"
+  },
+  {
+    "group": "B_sft",
+    "id": "knowledge-002",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "464a4c8f612646ca852f2cd013d1f6ca3d0679bf8d7beea6db1c844c8acdeb2c"
+  },
+  {
+    "group": "B_sft",
+    "id": "knowledge-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "464a4c8f612646ca852f2cd013d1f6ca3d0679bf8d7beea6db1c844c8acdeb2c"
+  },
+  {
+    "group": "B_sft",
+    "id": "knowledge-004",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "464a4c8f612646ca852f2cd013d1f6ca3d0679bf8d7beea6db1c844c8acdeb2c"
+  },
+  {
+    "group": "B_sft",
+    "id": "logic-002",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_sft",
+    "id": "logic-004",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_sft",
+    "id": "logic-005",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_sft",
+    "id": "reading-001",
+    "content": "correct",
+    "reason": "predeclared whole-response equivalent assertion",
+    "output_sha256": "4565750232460f2220514a62d6e7e31c840d1ba8a92ee677dae5f55a22ea408a"
+  },
+  {
+    "group": "B_sft",
+    "id": "reading-002",
+    "content": "uncertain",
+    "reason": "review: 汽车 is broader than 公交车, ambiguous specificity; not credited",
+    "output_sha256": "9e6a8145bf0bbd52397469970268ea64e91eb7e7db462aef48aba2f8985d5961"
+  },
+  {
+    "group": "B_sft",
+    "id": "reading-003",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "3d4a901d021c4edff12555c072ea024f56fdfad5a4786562439c5106b039f568"
+  },
+  {
+    "group": "B_sft",
+    "id": "robustness-001",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_sft",
+    "id": "robustness-004",
+    "content": "wrong",
+    "reason": "review: empty/punctuation loop contains no answer",
+    "output_sha256": "ce59e567646feadcb001f9911939a4d291d637efb79c63e25c7b052ff2cc9ce4"
+  },
+  {
+    "group": "B_sft",
+    "id": "robustness-005",
+    "content": "uncertain",
+    "reason": "review: incomplete/no decisive answer; cannot infer correctness from reference substring",
+    "output_sha256": "e9b379ec4b9c753e6ed5efb3f682ab816ed6b2b301a02a82e3db62593be6167c"
+  }
+]

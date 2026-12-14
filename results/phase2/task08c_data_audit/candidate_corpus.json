@@ -1,0 +1,40 @@
+{
+  "n": 10000,
+  "length": 512,
+  "changed_samples": 5,
+  "changes": [
+    {
+      "index": 844,
+      "changed_labels": 93,
+      "old_supervised": 316,
+      "new_supervised": 409
+    },
+    {
+      "index": 1010,
+      "changed_labels": 49,
+      "old_supervised": 411,
+      "new_supervised": 460
+    },
+    {
+      "index": 1082,
+      "changed_labels": 107,
+      "old_supervised": 342,
+      "new_supervised": 449
+    },
+    {
+      "index": 4007,
+      "changed_labels": 36,
+      "old_supervised": 329,
+      "new_supervised": 365
+    },
+    {
+      "index": 4358,
+      "changed_labels": 20,
+      "old_supervised": 430,
+      "new_supervised": 450
+    }
+  ],
+  "new_supervised": 3718081,
+  "sample_sha256": "9bad1d58e258cc54e9ea5b0ba566b419255947a3498abbf9045594bc0caf2948",
+  "candidate_sha256": "887b53b268e1355bb81284277ec8b92aec1dd314d88ee4fc7a8fdf0a1d9b6f19"
+}

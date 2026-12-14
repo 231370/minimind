@@ -1,0 +1,6234 @@
+{
+  "A_pretrain": {
+    "summary": {
+      "n": 140,
+      "strict": {
+        "k": 0,
+        "n": 140,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.02670715564899167
+        ]
+      },
+      "output_form": {
+        "k": 0,
+        "n": 140,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.02670715564899167
+        ]
+      },
+      "prompt_echo": {
+        "k": 2,
+        "n": 140,
+        "rate": 0.014285714285714285,
+        "wilson95": [
+          0.003926358459994089,
+          0.05058916417045497
+        ]
+      },
+      "repetition": {
+        "k": 123,
+        "n": 140,
+        "rate": 0.8785714285714286,
+        "wilson95": [
+          0.8141336960150601,
+          0.9227880289935605
+        ]
+      },
+      "abnormal": {
+        "k": 126,
+        "n": 140,
+        "rate": 0.9,
+        "wilson95": [
+          0.8391397767648922,
+          0.9394944987159147
+        ]
+      },
+      "eos": {
+        "k": 13,
+        "n": 140,
+        "rate": 0.09285714285714286,
+        "wilson95": [
+          0.055069647850878777,
+          0.1523918931775859
+        ]
+      },
+      "content_correct": {
+        "k": 7,
+        "n": 140,
+        "rate": 0.05
+      },
+      "content_wrong": {
+        "k": 60,
+        "n": 140,
+        "rate": 0.42857142857142855
+      },
+      "content_uncertain": {
+        "k": 73,
+        "n": 140,
+        "rate": 0.5214285714285715
+      },
+      "json_syntax": {
+        "k": 0,
+        "n": 21,
+        "rate": 0.0
+      },
+      "json_correct": {
+        "k": 0,
+        "n": 0,
+        "rate": null
+      },
+      "instruction_following": {
+        "k": 0,
+        "n": 21
+      },
+      "unique_outputs": 60,
+      "duplicate_excess_rate": 0.5714285714285714,
+      "duplicate_member_rate": 0.6357142857142857,
+      "mean_tokens": 59.371428571428574,
+      "total_inference_s": 39.256331584,
+      "flags": {
+        "correct_content_wrong_format": {
+          "k": 7,
+          "n": 140
+        },
+        "content_wrong": {
+          "k": 60,
+          "n": 140
+        },
+        "prompt_echo": {
+          "k": 2,
+          "n": 140
+        },
+        "mechanical_repetition": {
+          "k": 123,
+          "n": 140
+        },
+        "unrelated": {
+          "k": 0,
+          "n": 140
+        },
+        "over_explanation": {
+          "k": 0,
+          "n": 140
+        },
+        "json_syntax_error": {
+          "k": 21,
+          "n": 140
+        },
+        "json_structure_content_error": {
+          "k": 0,
+          "n": 140
+        },
+        "special_token_leak": {
+          "k": 0,
+          "n": 140
+        },
+        "empty": {
+          "k": 3,
+          "n": 140
+        },
+        "length_cap": {
+          "k": 127,
+          "n": 140
+        },
+        "no_eos_observed": {
+          "k": 127,
+          "n": 140
+        },
+        "unfinished": {
+          "k": 118,
+          "n": 140
+        },
+        "patterned_exact": {
+          "k": 89,
+          "n": 140
+        },
+        "patterned_similar": {
+          "k": 103,
+          "n": 140
+        }
+      }
+    },
+    "by_task": {
+      "format": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "repetition": {
+          "k": 21,
+          "n": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "abnormal": {
+          "k": 21,
+          "n": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 15,
+          "n": 21,
+          "rate": 0.7142857142857143
+        },
+        "content_uncertain": {
+          "k": 6,
+          "n": 21,
+          "rate": 0.2857142857142857
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 7,
+        "duplicate_excess_rate": 0.6666666666666666,
+        "duplicate_member_rate": 0.7142857142857143,
+        "mean_tokens": 64.0,
+        "total_inference_s": 6.431703918000001,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 15,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 21,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 21,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 21
+          },
+          "empty": {
+            "k": 0,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 21,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 21,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 21,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 15,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 20,
+            "n": 21
+          }
+        }
+      },
+      "instruction": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "repetition": {
+          "k": 18,
+          "n": 21,
+          "rate": 0.8571428571428571,
+          "wilson95": [
+            0.6536350585077049,
+            0.950190782017865
+          ]
+        },
+        "abnormal": {
+          "k": 21,
+          "n": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 10,
+          "n": 21,
+          "rate": 0.47619047619047616
+        },
+        "content_uncertain": {
+          "k": 11,
+          "n": 21,
+          "rate": 0.5238095238095238
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 21
+        },
+        "unique_outputs": 4,
+        "duplicate_excess_rate": 0.8095238095238095,
+        "duplicate_member_rate": 1.0,
+        "mean_tokens": 64.0,
+        "total_inference_s": 6.215555124999998,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 10,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 18,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 21
+          },
+          "empty": {
+            "k": 3,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 21,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 21,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 18,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 21,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 21,
+            "n": 21
+          }
+        }
+      },
+      "knowledge": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "repetition": {
+          "k": 21,
+          "n": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "abnormal": {
+          "k": 21,
+          "n": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 7,
+          "n": 21,
+          "rate": 0.3333333333333333
+        },
+        "content_uncertain": {
+          "k": 14,
+          "n": 21,
+          "rate": 0.6666666666666666
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 4,
+        "duplicate_excess_rate": 0.8095238095238095,
+        "duplicate_member_rate": 1.0,
+        "mean_tokens": 64.0,
+        "total_inference_s": 6.399839622000002,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 7,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 21,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 21
+          },
+          "empty": {
+            "k": 0,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 21,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 21,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 21,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 21,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 21,
+            "n": 21
+          }
+        }
+      },
+      "logic": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "repetition": {
+          "k": 21,
+          "n": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "abnormal": {
+          "k": 21,
+          "n": 21,
+          "rate": 1.0,
+          "wilson95": [
+            0.8453561767357979,
+            0.9999999999999999
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 14,
+          "n": 21,
+          "rate": 0.6666666666666666
+        },
+        "content_uncertain": {
+          "k": 7,
+          "n": 21,
+          "rate": 0.3333333333333333
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 8,
+        "duplicate_excess_rate": 0.6190476190476191,
+        "duplicate_member_rate": 0.6666666666666666,
+        "mean_tokens": 64.0,
+        "total_inference_s": 6.381946627000005,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 14,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 21,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 21
+          },
+          "empty": {
+            "k": 0,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 21,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 21,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 21,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 14,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 14,
+            "n": 21
+          }
+        }
+      },
+      "reading": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "repetition": {
+          "k": 13,
+          "n": 21,
+          "rate": 0.6190476190476191,
+          "wilson95": [
+            0.40878295815501514,
+            0.7924923220201749
+          ]
+        },
+        "abnormal": {
+          "k": 13,
+          "n": 21,
+          "rate": 0.6190476190476191,
+          "wilson95": [
+            0.40878295815501514,
+            0.7924923220201749
+          ]
+        },
+        "eos": {
+          "k": 8,
+          "n": 21,
+          "rate": 0.38095238095238093,
+          "wilson95": [
+            0.20750767797982506,
+            0.5912170418449848
+          ]
+        },
+        "content_correct": {
+          "k": 2,
+          "n": 21,
+          "rate": 0.09523809523809523
+        },
+        "content_wrong": {
+          "k": 7,
+          "n": 21,
+          "rate": 0.3333333333333333
+        },
+        "content_uncertain": {
+          "k": 12,
+          "n": 21,
+          "rate": 0.5714285714285714
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 15,
+        "duplicate_excess_rate": 0.2857142857142857,
+        "duplicate_member_rate": 0.3333333333333333,
+        "mean_tokens": 44.76190476190476,
+        "total_inference_s": 4.646752080999988,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 2,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 7,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 13,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 21
+          },
+          "empty": {
+            "k": 0,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 13,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 13,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 13,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 7,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 11,
+            "n": 21
+          }
+        }
+      },
+      "robustness": {
+        "n": 35,
+        "strict": {
+          "k": 0,
+          "n": 35,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.09890426758938868
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 35,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.09890426758938868
+          ]
+        },
+        "prompt_echo": {
+          "k": 2,
+          "n": 35,
+          "rate": 0.05714285714285714,
+          "wilson95": [
+            0.015812829614043955,
+            0.1860738073937003
+          ]
+        },
+        "repetition": {
+          "k": 29,
+          "n": 35,
+          "rate": 0.8285714285714286,
+          "wilson95": [
+            0.6731739236041119,
+            0.9189747005514328
+          ]
+        },
+        "abnormal": {
+          "k": 29,
+          "n": 35,
+          "rate": 0.8285714285714286,
+          "wilson95": [
+            0.6731739236041119,
+            0.9189747005514328
+          ]
+        },
+        "eos": {
+          "k": 5,
+          "n": 35,
+          "rate": 0.14285714285714285,
+          "wilson95": [
+            0.06260138804853496,
+            0.2937588030867426
+          ]
+        },
+        "content_correct": {
+          "k": 5,
+          "n": 35,
+          "rate": 0.14285714285714285
+        },
+        "content_wrong": {
+          "k": 7,
+          "n": 35,
+          "rate": 0.2
+        },
+        "content_uncertain": {
+          "k": 23,
+          "n": 35,
+          "rate": 0.6571428571428571
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 27,
+        "duplicate_excess_rate": 0.22857142857142856,
+        "duplicate_member_rate": 0.3142857142857143,
+        "mean_tokens": 57.02857142857143,
+        "total_inference_s": 9.180534211000008,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 5,
+            "n": 35
+          },
+          "content_wrong": {
+            "k": 7,
+            "n": 35
+          },
+          "prompt_echo": {
+            "k": 2,
+            "n": 35
+          },
+          "mechanical_repetition": {
+            "k": 29,
+            "n": 35
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 35
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 35
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 35
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 35
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 35
+          },
+          "empty": {
+            "k": 0,
+            "n": 35
+          },
+          "length_cap": {
+            "k": 30,
+            "n": 35
+          },
+          "no_eos_observed": {
+            "k": 30,
+            "n": 35
+          },
+          "unfinished": {
+            "k": 24,
+            "n": 35
+          },
+          "patterned_exact": {
+            "k": 11,
+            "n": 35
+          },
+          "patterned_similar": {
+            "k": 16,
+            "n": 35
+          }
+        }
+      }
+    },
+    "cooccurrence": {
+      "correct_content_wrong_format & content_wrong": 0,
+      "correct_content_wrong_format & prompt_echo": 0,
+      "correct_content_wrong_format & mechanical_repetition": 0,
+      "correct_content_wrong_format & unrelated": 0,
+      "correct_content_wrong_format & over_explanation": 0,
+      "correct_content_wrong_format & json_syntax_error": 0,
+      "correct_content_wrong_format & json_structure_content_error": 0,
+      "correct_content_wrong_format & special_token_leak": 0,
+      "correct_content_wrong_format & empty": 0,
+      "correct_content_wrong_format & length_cap": 0,
+      "correct_content_wrong_format & no_eos_observed": 0,
+      "correct_content_wrong_format & unfinished": 0,
+      "correct_content_wrong_format & patterned_exact": 4,
+      "correct_content_wrong_format & patterned_similar": 0,
+      "content_wrong & prompt_echo": 0,
+      "content_wrong & mechanical_repetition": 51,
+      "content_wrong & unrelated": 0,
+      "content_wrong & over_explanation": 0,
+      "content_wrong & json_syntax_error": 15,
+      "content_wrong & json_structure_content_error": 0,
+      "content_wrong & special_token_leak": 0,
+      "content_wrong & empty": 3,
+      "content_wrong & length_cap": 54,
+      "content_wrong & no_eos_observed": 54,
+      "content_wrong & unfinished": 51,
+      "content_wrong & patterned_exact": 53,
+      "content_wrong & patterned_similar": 53,
+      "prompt_echo & mechanical_repetition": 2,
+      "prompt_echo & unrelated": 0,
+      "prompt_echo & over_explanation": 0,
+      "prompt_echo & json_syntax_error": 0,
+      "prompt_echo & json_structure_content_error": 0,
+      "prompt_echo & special_token_leak": 0,
+      "prompt_echo & empty": 0,
+      "prompt_echo & length_cap": 2,
+      "prompt_echo & no_eos_observed": 2,
+      "prompt_echo & unfinished": 2,
+      "prompt_echo & patterned_exact": 0,
+      "prompt_echo & patterned_similar": 2,
+      "mechanical_repetition & unrelated": 0,
+      "mechanical_repetition & over_explanation": 0,
+      "mechanical_repetition & json_syntax_error": 21,
+      "mechanical_repetition & json_structure_content_error": 0,
+      "mechanical_repetition & special_token_leak": 0,
+      "mechanical_repetition & empty": 0,
+      "mechanical_repetition & length_cap": 123,
+      "mechanical_repetition & no_eos_observed": 123,
+      "mechanical_repetition & unfinished": 118,
+      "mechanical_repetition & patterned_exact": 82,
+      "mechanical_repetition & patterned_similar": 99,
+      "unrelated & over_explanation": 0,
+      "unrelated & json_syntax_error": 0,
+      "unrelated & json_structure_content_error": 0,
+      "unrelated & special_token_leak": 0,
+      "unrelated & empty": 0,
+      "unrelated & length_cap": 0,
+      "unrelated & no_eos_observed": 0,
+      "unrelated & unfinished": 0,
+      "unrelated & patterned_exact": 0,
+      "unrelated & patterned_similar": 0,
+      "over_explanation & json_syntax_error": 0,
+      "over_explanation & json_structure_content_error": 0,
+      "over_explanation & special_token_leak": 0,
+      "over_explanation & empty": 0,
+      "over_explanation & length_cap": 0,
+      "over_explanation & no_eos_observed": 0,
+      "over_explanation & unfinished": 0,
+      "over_explanation & patterned_exact": 0,
+      "over_explanation & patterned_similar": 0,
+      "json_syntax_error & json_structure_content_error": 0,
+      "json_syntax_error & special_token_leak": 0,
+      "json_syntax_error & empty": 0,
+      "json_syntax_error & length_cap": 21,
+      "json_syntax_error & no_eos_observed": 21,
+      "json_syntax_error & unfinished": 21,
+      "json_syntax_error & patterned_exact": 15,
+      "json_syntax_error & patterned_similar": 20,
+      "json_structure_content_error & special_token_leak": 0,
+      "json_structure_content_error & empty": 0,
+      "json_structure_content_error & length_cap": 0,
+      "json_structure_content_error & no_eos_observed": 0,
+      "json_structure_content_error & unfinished": 0,
+      "json_structure_content_error & patterned_exact": 0,
+      "json_structure_content_error & patterned_similar": 0,
+      "special_token_leak & empty": 0,
+      "special_token_leak & length_cap": 0,
+      "special_token_leak & no_eos_observed": 0,
+      "special_token_leak & unfinished": 0,
+      "special_token_leak & patterned_exact": 0,
+      "special_token_leak & patterned_similar": 0,
+      "empty & length_cap": 3,
+      "empty & no_eos_observed": 3,
+      "empty & unfinished": 0,
+      "empty & patterned_exact": 3,
+      "empty & patterned_similar": 3,
+      "length_cap & no_eos_observed": 127,
+      "length_cap & unfinished": 118,
+      "length_cap & patterned_exact": 85,
+      "length_cap & patterned_similar": 103,
+      "no_eos_observed & unfinished": 118,
+      "no_eos_observed & patterned_exact": 85,
+      "no_eos_observed & patterned_similar": 103,
+      "unfinished & patterned_exact": 82,
+      "unfinished & patterned_similar": 96,
+      "patterned_exact & patterned_similar": 85
+    },
+    "output_clusters": [
+      {
+        "count": 50,
+        "ids": [
+          "format-001",
+          "format-002",
+          "format-004",
+          "format-005",
+          "format-008",
+          "format-010",
+          "format-014",
+          "format-016",
+          "format-017",
+          "format-019",
+          "format-022",
+          "format-025",
+          "format-026",
+          "format-028",
+          "format-029",
+          "instruction-002",
+          "instruction-004",
+          "instruction-005",
+          "instruction-010",
+          "instruction-014",
+          "instruction-026",
+          "instruction-029",
+          "knowledge-007",
+          "knowledge-010",
+          "knowledge-011",
+          "knowledge-021",
+          "knowledge-023",
+          "knowledge-024",
+          "knowledge-026",
+          "logic-002",
+          "logic-004",
+          "logic-005",
+          "logic-008",
+          "logic-010",
+          "logic-011",
+          "logic-013",
+          "logic-016",
+          "logic-020",
+          "logic-022",
+          "logic-023",
+          "logic-025",
+          "logic-026",
+          "logic-028",
+          "robustness-001",
+          "robustness-006",
+          "robustness-011",
+          "robustness-021",
+          "robustness-031",
+          "robustness-036",
+          "robustness-046"
+        ],
+        "output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：："
+      },
+      {
+        "count": 16,
+        "ids": [
+          "instruction-011",
+          "instruction-013",
+          "instruction-019",
+          "instruction-020",
+          "instruction-023",
+          "instruction-025",
+          "instruction-028",
+          "knowledge-005",
+          "knowledge-006",
+          "knowledge-008",
+          "knowledge-012",
+          "knowledge-018",
+          "knowledge-019",
+          "knowledge-020",
+          "knowledge-029",
+          "knowledge-030"
+        ],
+        "output": "\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n答案：\n"
+      },
+      {
+        "count": 7,
+        "ids": [
+          "reading-002",
+          "reading-005",
+          "reading-008",
+          "reading-011",
+          "reading-014",
+          "reading-017",
+          "reading-029"
+        ],
+        "output": "今天乘坐地铁、公交车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租"
+      },
+      {
+        "count": 4,
+        "ids": [
+          "instruction-003",
+          "instruction-006",
+          "instruction-009",
+          "instruction-030"
+        ],
+        "output": "大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为"
+      },
+      {
+        "count": 3,
+        "ids": [
+          "instruction-001",
+          "instruction-007",
+          "instruction-022"
+        ],
+        "output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+      },
+      {
+        "count": 3,
+        "ids": [
+          "knowledge-002",
+          "knowledge-003",
+          "knowledge-004"
+        ],
+        "output": "数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿"
+      },
+      {
+        "count": 2,
+        "ids": [
+          "knowledge-013",
+          "knowledge-027"
+        ],
+        "output": "\n数量只写阿拉伯数字。\n数量只写阿拉伯数字。\n数量只写阿拉伯数字。\n数量只写阿拉伯数字。\n数量只写阿拉伯数字。\n数量只写阿拉伯数字。\n数量只写"
+      },
+      {
+        "count": 2,
+        "ids": [
+          "robustness-028",
+          "robustness-033"
+        ],
+        "output": "天气是晴天。\n因此，文中天气是晴天。"
+      },
+      {
+        "count": 2,
+        "ids": [
+          "robustness-043",
+          "robustness-048"
+        ],
+        "output": "文中天气是晴天。\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-003"
+        ],
+        "output": "编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-009"
+        ],
+        "output": "编号2不需要输出。编号2不需要输出。编号2不需要输出。编号2不需要输出。编号2不需要输出。编号2不需要输出。编号2不需要输出。编号2不需要输出。编号2不需要输出。编号2不需要输出。编号2不需要"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-018"
+        ],
+        "output": "编号5不需要输出。编号5不需要输出。编号5不需要输出。编号5不需要输出。编号5不需要输出。编号5不需要输出。编号5不需要输出。编号5不需要输出。编号5不需要输出。编号5不需要输出。编号5不需要"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-021"
+        ],
+        "output": "编号6不需要输出。编号6不需要输出。编号6不需要输出。编号6不需要输出。编号6不需要输出。编号6不需要输出。编号6不需要输出。编号6不需要输出。编号6不需要输出。编号6不需要输出。编号6不需要"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-024"
+        ],
+        "output": "7不需要输出。\n编号7不需要输出。好的，我已经将编号7的编号7的编号7的编号7的编号7的编号7的编号7的编号7的编号7的编号7的编号7的编号7的"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-030"
+        ],
+        "output": "编号9不需要输出。编号9不需要输出。编号9不需要输出。编号9不需要输出。编号9不需要输出。编号9不需要输出。编号9不需要输出。编号9不需要输出。编号9不需要输出。编号9不需要输出。编号9不需要"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-006"
+        ],
+        "output": "1。\n答案：2。\n答案：3。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-009"
+        ],
+        "output": "1. 一二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二二"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-015"
+        ],
+        "output": "4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案：4。\n答案"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-018"
+        ],
+        "output": "5。\n答案：5。\n答案：5。\n答案：5。\n答案：5。\n答案：5。\n答案：5。\n答案：5。\n答案：5。\n答案：5。\n答案：5。\n答案：5。\n答案：5。\n答案"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-021"
+        ],
+        "output": "6。\n答案：6。\n答案：6。\n答案：6。\n答案：6。\n答案：6。\n答案：6。\n答案：6。\n答案：6。\n答案：6。\n答案：6。\n答案：6。\n答案：6。\n答案"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-024"
+        ],
+        "output": "7。\n答案：7。\n答案：7。\n答案：7。\n答案：7。\n答案：7。\n答案：7。\n答案：7。\n答案：7。\n答案：7。\n答案：7。\n答案：7。\n答案：7。\n答案"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-030"
+        ],
+        "output": "9。\n答案：9。\n答案：9。\n答案：9。\n答案：9。\n答案：9。\n答案：9。\n答案：9。\n答案：9。\n答案：9。\n答案：9。\n答案：9。\n答案：9。\n答案"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-001"
+        ],
+        "output": "小明有2本书。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-003"
+        ],
+        "output": "小明拿走的盒子里是铅笔。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-009"
+        ],
+        "output": "小华拿走的盒子里是铅笔。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-012"
+        ],
+        "output": "小林拿走的盒子里是铅笔。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-013"
+        ],
+        "output": "小王有6本书。好的，现在请你描述一下一个场景，让我感受到一下。好的，这是一个场景。一个阳光明媚的的日日日日日日日日日日日日日日日日日日日日日日日日日日日日日日日"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-016"
+        ],
+        "output": "小李有7本书。好的，现在请你描述一下一个场景，让我感受到大自然的美。好的，让我来描述一个场景。一个阳光明媚的的日日日日日日日日日日日日日日日日日日日日日日日日日"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-018"
+        ],
+        "output": "小李拿走的盒子里是铅笔。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-019"
+        ],
+        "output": "小张有8本书。好的，现在请你描述一下一个场景，让我感受到一下。好的，这是一个场景。一个阳光明媚的的日日日日日日日日日日日日日日日日日日日日日日日日日日日日日日日"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-021"
+        ],
+        "output": "小张拿走的盒子里是铅笔。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-022"
+        ],
+        "output": "小赵有9本书。好的，现在请你描述一下一个场景，让我感受到一下。好的，这是一个场景。一个阳光明媚的的日日日日日日日日日日日日日日日日日日日日日日日日日日日日日日"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-024"
+        ],
+        "output": "小赵拿走的盒子里是铅笔。\n小赵拿走的盒子里是铅笔。\n小赵拿走的盒子里是铅笔。\n小赵拿走的盒子里是�"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-025"
+        ],
+        "output": "小陈有10本书，其中有10本是阿拉伯数字。\n小陈有10本书，其中有10本是阿拉伯数字。\n小陈有10本书，其中有10本是阿拉伯数字。\n小陈有10本书，"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-028"
+        ],
+        "output": "小周有11本书。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-030"
+        ],
+        "output": "小周拿走的盒子里是铅笔。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-004"
+        ],
+        "output": "\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。编号3。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-005"
+        ],
+        "output": "编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-007"
+        ],
+        "output": "编号6。编号6。编号6。编号6。编号6。编号6。编号6。编号6。编号6。编号6。编号6。编号6。编号6。编号6。编号6。编号6。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-008"
+        ],
+        "output": "今天阳光明媚，小明准备出门。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-010"
+        ],
+        "output": "\n编号9。\n编号9。\n编号9。\n编号9。\n编号9。\n编号9。\n编号9。\n编号9。\n编号9。\n编号9。\n编号9。\n编号9。\n编号9"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-012"
+        ],
+        "output": "11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11。\n11"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-017"
+        ],
+        "output": "编号16。编号16。编号16。编号16。编号16。编号16。编号16。编号16。编号16。编号16。编号16。编号16。编号16。编号16。编号16。编号16。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-018"
+        ],
+        "output": "今天天气晴朗，小明准备出门。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-019"
+        ],
+        "output": "18。编号18。编号18。编号18。编号18。编号18。编号18。编号18。编号18。编号18。编号18。编号18。编号18。编号18。编号18。编号18。编号"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-020"
+        ],
+        "output": "19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。19。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-022"
+        ],
+        "output": "21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21。\n21"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-024"
+        ],
+        "output": "\n23。\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-027"
+        ],
+        "output": "编号26。\n编号26。\n编号26。\n编号26。\n编号26。\n编号26。\n编号26。\n编号26。\n编号26。\n编号26。\n编号26"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-030"
+        ],
+        "output": "\n编号29。\n编号29。\n编号29。\n编号29。\n编号29。\n编号29。\n编号29。\n编号29。\n编号29。\n编号29。\n编号29。\n编号29。\n编号29"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-032"
+        ],
+        "output": "编号31。\n编号31。\n编号31。\n编号31。\n编号31。\n编号31。\n编号31。\n编号31。\n编号31。\n编号31。\n编号31"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-034"
+        ],
+        "output": "\n编号33。\n编号33。\n编号33。\n编号33。\n编号33。\n编号33。\n编号33。\n编号33。\n编号33。\n编号33。\n编号33。\n编号33。\n编号33"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-035"
+        ],
+        "output": "编号34。编号34。编号34。编号34。编号34。编号34。编号34。编号34。编号34。编号34。编号34。编号34。编号34"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-038"
+        ],
+        "output": "文中天气是晴天。\n因此，文中天气是晴天。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-042"
+        ],
+        "output": "编号41。\n编号41。\n编号41。\n编号41。\n编号41。\n编号41。\n编号41。\n编号41。\n编号41。\n编号41。\n编号41"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-044"
+        ],
+        "output": "编号43。编号43。编号43。编号43。编号43。编号43。编号43。编号43。编号43。编号43。编号43。编号43。编号43"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-045"
+        ],
+        "output": "编号44。编号44。编号44。编号44。编号44。编号44。编号44。编号44。编号44。编号44。编号44。编号44。编号44"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-047"
+        ],
+        "output": "编号46。\n编号46。\n编号46。\n编号46。\n编号46。\n编号46。\n编号46。\n编号46。\n编号46。\n编号46。\n编号46"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-049"
+        ],
+        "output": "48。编号48。编号48。编号48。编号48。编号48。编号48。编号48。编号48。编号48。编号48。编号48。编号48。编号48。编号48。编号48。编号"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-050"
+        ],
+        "output": "编号49。编号49。编号49。编号49。编号49。编号49。编号49。编号49。编号49。编号49。编号49。编号49。编号49"
+      }
+    ],
+    "source_sha256": "d67c544bceb05124ba8aad8596d6eff5e0d9446f4968c6cebead6b78952c22a0"
+  },
+  "A_sft": {
+    "summary": {
+      "n": 140,
+      "strict": {
+        "k": 0,
+        "n": 140,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.02670715564899167
+        ]
+      },
+      "output_form": {
+        "k": 0,
+        "n": 140,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.02670715564899167
+        ]
+      },
+      "prompt_echo": {
+        "k": 38,
+        "n": 140,
+        "rate": 0.2714285714285714,
+        "wilson95": [
+          0.2046033642864052,
+          0.3504627640102767
+        ]
+      },
+      "repetition": {
+        "k": 24,
+        "n": 140,
+        "rate": 0.17142857142857143,
+        "wilson95": [
+          0.11799035294231064,
+          0.24241720648416965
+        ]
+      },
+      "abnormal": {
+        "k": 52,
+        "n": 140,
+        "rate": 0.37142857142857144,
+        "wilson95": [
+          0.29582378771850953,
+          0.4539009094483742
+        ]
+      },
+      "eos": {
+        "k": 15,
+        "n": 140,
+        "rate": 0.10714285714285714,
+        "wilson95": [
+          0.06601153090085868,
+          0.16925837710906336
+        ]
+      },
+      "content_correct": {
+        "k": 14,
+        "n": 140,
+        "rate": 0.1
+      },
+      "content_wrong": {
+        "k": 25,
+        "n": 140,
+        "rate": 0.17857142857142858
+      },
+      "content_uncertain": {
+        "k": 101,
+        "n": 140,
+        "rate": 0.7214285714285714
+      },
+      "json_syntax": {
+        "k": 0,
+        "n": 21,
+        "rate": 0.0
+      },
+      "json_correct": {
+        "k": 0,
+        "n": 0,
+        "rate": null
+      },
+      "instruction_following": {
+        "k": 0,
+        "n": 21
+      },
+      "unique_outputs": 116,
+      "duplicate_excess_rate": 0.17142857142857143,
+      "duplicate_member_rate": 0.21428571428571427,
+      "mean_tokens": 58.77857142857143,
+      "total_inference_s": 40.88249533300002,
+      "flags": {
+        "correct_content_wrong_format": {
+          "k": 14,
+          "n": 140
+        },
+        "content_wrong": {
+          "k": 25,
+          "n": 140
+        },
+        "prompt_echo": {
+          "k": 38,
+          "n": 140
+        },
+        "mechanical_repetition": {
+          "k": 24,
+          "n": 140
+        },
+        "unrelated": {
+          "k": 35,
+          "n": 140
+        },
+        "over_explanation": {
+          "k": 117,
+          "n": 140
+        },
+        "json_syntax_error": {
+          "k": 21,
+          "n": 140
+        },
+        "json_structure_content_error": {
+          "k": 0,
+          "n": 140
+        },
+        "special_token_leak": {
+          "k": 2,
+          "n": 140
+        },
+        "empty": {
+          "k": 0,
+          "n": 140
+        },
+        "length_cap": {
+          "k": 125,
+          "n": 140
+        },
+        "no_eos_observed": {
+          "k": 125,
+          "n": 140
+        },
+        "unfinished": {
+          "k": 115,
+          "n": 140
+        },
+        "patterned_exact": {
+          "k": 30,
+          "n": 140
+        },
+        "patterned_similar": {
+          "k": 43,
+          "n": 140
+        }
+      }
+    },
+    "by_task": {
+      "format": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "repetition": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "abnormal": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "content_uncertain": {
+          "k": 21,
+          "n": 21,
+          "rate": 1.0
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 4,
+        "duplicate_excess_rate": 0.8095238095238095,
+        "duplicate_member_rate": 0.9523809523809523,
+        "mean_tokens": 64.0,
+        "total_inference_s": 6.635560374,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 0,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 0,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 21,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 21,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 21,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 21
+          },
+          "empty": {
+            "k": 0,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 21,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 21,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 21,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 20,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 21,
+            "n": 21
+          }
+        }
+      },
+      "instruction": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 5,
+          "n": 21,
+          "rate": 0.23809523809523808,
+          "wilson95": [
+            0.10627856389112261,
+            0.45091581972345923
+          ]
+        },
+        "repetition": {
+          "k": 2,
+          "n": 21,
+          "rate": 0.09523809523809523,
+          "wilson95": [
+            0.026518208796947246,
+            0.2891458386074067
+          ]
+        },
+        "abnormal": {
+          "k": 7,
+          "n": 21,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.17194536432683688,
+            0.5462692434278971
+          ]
+        },
+        "eos": {
+          "k": 1,
+          "n": 21,
+          "rate": 0.047619047619047616,
+          "wilson95": [
+            0.008455769471923294,
+            0.22669816586235464
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 1,
+          "n": 21,
+          "rate": 0.047619047619047616
+        },
+        "content_uncertain": {
+          "k": 20,
+          "n": 21,
+          "rate": 0.9523809523809523
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 21
+        },
+        "unique_outputs": 21,
+        "duplicate_excess_rate": 0.0,
+        "duplicate_member_rate": 0.0,
+        "mean_tokens": 61.904761904761905,
+        "total_inference_s": 6.350960834,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 1,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 5,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 2,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 6,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 21,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 21
+          },
+          "empty": {
+            "k": 0,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 20,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 20,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 19,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 0,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 3,
+            "n": 21
+          }
+        }
+      },
+      "knowledge": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 9,
+          "n": 21,
+          "rate": 0.42857142857142855,
+          "wilson95": [
+            0.24469699486521043,
+            0.6345378370296754
+          ]
+        },
+        "repetition": {
+          "k": 5,
+          "n": 21,
+          "rate": 0.23809523809523808,
+          "wilson95": [
+            0.10627856389112261,
+            0.45091581972345923
+          ]
+        },
+        "abnormal": {
+          "k": 13,
+          "n": 21,
+          "rate": 0.6190476190476191,
+          "wilson95": [
+            0.40878295815501514,
+            0.7924923220201749
+          ]
+        },
+        "eos": {
+          "k": 1,
+          "n": 21,
+          "rate": 0.047619047619047616,
+          "wilson95": [
+            0.008455769471923294,
+            0.22669816586235464
+          ]
+        },
+        "content_correct": {
+          "k": 3,
+          "n": 21,
+          "rate": 0.14285714285714285
+        },
+        "content_wrong": {
+          "k": 10,
+          "n": 21,
+          "rate": 0.47619047619047616
+        },
+        "content_uncertain": {
+          "k": 8,
+          "n": 21,
+          "rate": 0.38095238095238093
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 21,
+        "duplicate_excess_rate": 0.0,
+        "duplicate_member_rate": 0.0,
+        "mean_tokens": 63.57142857142857,
+        "total_inference_s": 6.940066332000008,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 3,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 10,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 9,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 5,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 18,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 21
+          },
+          "empty": {
+            "k": 0,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 20,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 20,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 17,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 0,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 0,
+            "n": 21
+          }
+        }
+      },
+      "logic": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 3,
+          "n": 21,
+          "rate": 0.14285714285714285,
+          "wilson95": [
+            0.04980921798213492,
+            0.346364941492295
+          ]
+        },
+        "repetition": {
+          "k": 3,
+          "n": 21,
+          "rate": 0.14285714285714285,
+          "wilson95": [
+            0.04980921798213492,
+            0.346364941492295
+          ]
+        },
+        "abnormal": {
+          "k": 7,
+          "n": 21,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.17194536432683688,
+            0.5462692434278971
+          ]
+        },
+        "eos": {
+          "k": 6,
+          "n": 21,
+          "rate": 0.2857142857142857,
+          "wilson95": [
+            0.13813675745628204,
+            0.49956773822837586
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 8,
+          "n": 21,
+          "rate": 0.38095238095238093
+        },
+        "content_uncertain": {
+          "k": 13,
+          "n": 21,
+          "rate": 0.6190476190476191
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 21,
+        "duplicate_excess_rate": 0.0,
+        "duplicate_member_rate": 0.0,
+        "mean_tokens": 48.857142857142854,
+        "total_inference_s": 5.029705169000003,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 8,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 3,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 3,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 14,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 21
+          },
+          "empty": {
+            "k": 0,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 15,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 15,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 14,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 0,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 3,
+            "n": 21
+          }
+        }
+      },
+      "reading": {
+        "n": 21,
+        "strict": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 21,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.15464382326420195
+          ]
+        },
+        "prompt_echo": {
+          "k": 14,
+          "n": 21,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.45373075657210293,
+            0.8280546356731631
+          ]
+        },
+        "repetition": {
+          "k": 7,
+          "n": 21,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.17194536432683688,
+            0.5462692434278971
+          ]
+        },
+        "abnormal": {
+          "k": 18,
+          "n": 21,
+          "rate": 0.8571428571428571,
+          "wilson95": [
+            0.6536350585077049,
+            0.950190782017865
+          ]
+        },
+        "eos": {
+          "k": 1,
+          "n": 21,
+          "rate": 0.047619047619047616,
+          "wilson95": [
+            0.008455769471923294,
+            0.22669816586235464
+          ]
+        },
+        "content_correct": {
+          "k": 4,
+          "n": 21,
+          "rate": 0.19047619047619047
+        },
+        "content_wrong": {
+          "k": 2,
+          "n": 21,
+          "rate": 0.09523809523809523
+        },
+        "content_uncertain": {
+          "k": 15,
+          "n": 21,
+          "rate": 0.7142857142857143
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 21,
+        "duplicate_excess_rate": 0.0,
+        "duplicate_member_rate": 0.0,
+        "mean_tokens": 63.142857142857146,
+        "total_inference_s": 6.6660594150000065,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 4,
+            "n": 21
+          },
+          "content_wrong": {
+            "k": 2,
+            "n": 21
+          },
+          "prompt_echo": {
+            "k": 14,
+            "n": 21
+          },
+          "mechanical_repetition": {
+            "k": 7,
+            "n": 21
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 21
+          },
+          "over_explanation": {
+            "k": 17,
+            "n": 21
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 21
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 21
+          },
+          "special_token_leak": {
+            "k": 2,
+            "n": 21
+          },
+          "empty": {
+            "k": 0,
+            "n": 21
+          },
+          "length_cap": {
+            "k": 20,
+            "n": 21
+          },
+          "no_eos_observed": {
+            "k": 20,
+            "n": 21
+          },
+          "unfinished": {
+            "k": 17,
+            "n": 21
+          },
+          "patterned_exact": {
+            "k": 0,
+            "n": 21
+          },
+          "patterned_similar": {
+            "k": 4,
+            "n": 21
+          }
+        }
+      },
+      "robustness": {
+        "n": 35,
+        "strict": {
+          "k": 0,
+          "n": 35,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.09890426758938868
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 35,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.09890426758938868
+          ]
+        },
+        "prompt_echo": {
+          "k": 7,
+          "n": 35,
+          "rate": 0.2,
+          "wilson95": [
+            0.10042319445900802,
+            0.35891936609462516
+          ]
+        },
+        "repetition": {
+          "k": 7,
+          "n": 35,
+          "rate": 0.2,
+          "wilson95": [
+            0.10042319445900802,
+            0.35891936609462516
+          ]
+        },
+        "abnormal": {
+          "k": 7,
+          "n": 35,
+          "rate": 0.2,
+          "wilson95": [
+            0.10042319445900802,
+            0.35891936609462516
+          ]
+        },
+        "eos": {
+          "k": 6,
+          "n": 35,
+          "rate": 0.17142857142857143,
+          "wilson95": [
+            0.08102529944856719,
+            0.3268260763958882
+          ]
+        },
+        "content_correct": {
+          "k": 7,
+          "n": 35,
+          "rate": 0.2
+        },
+        "content_wrong": {
+          "k": 4,
+          "n": 35,
+          "rate": 0.11428571428571428
+        },
+        "content_uncertain": {
+          "k": 24,
+          "n": 35,
+          "rate": 0.6857142857142857
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 28,
+        "duplicate_excess_rate": 0.2,
+        "duplicate_member_rate": 0.2857142857142857,
+        "mean_tokens": 54.22857142857143,
+        "total_inference_s": 9.260143208999999,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 7,
+            "n": 35
+          },
+          "content_wrong": {
+            "k": 4,
+            "n": 35
+          },
+          "prompt_echo": {
+            "k": 7,
+            "n": 35
+          },
+          "mechanical_repetition": {
+            "k": 7,
+            "n": 35
+          },
+          "unrelated": {
+            "k": 8,
+            "n": 35
+          },
+          "over_explanation": {
+            "k": 26,
+            "n": 35
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 35
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 35
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 35
+          },
+          "empty": {
+            "k": 0,
+            "n": 35
+          },
+          "length_cap": {
+            "k": 29,
+            "n": 35
+          },
+          "no_eos_observed": {
+            "k": 29,
+            "n": 35
+          },
+          "unfinished": {
+            "k": 27,
+            "n": 35
+          },
+          "patterned_exact": {
+            "k": 10,
+            "n": 35
+          },
+          "patterned_similar": {
+            "k": 12,
+            "n": 35
+          }
+        }
+      }
+    },
+    "cooccurrence": {
+      "correct_content_wrong_format & content_wrong": 0,
+      "correct_content_wrong_format & prompt_echo": 6,
+      "correct_content_wrong_format & mechanical_repetition": 4,
+      "correct_content_wrong_format & unrelated": 0,
+      "correct_content_wrong_format & over_explanation": 8,
+      "correct_content_wrong_format & json_syntax_error": 0,
+      "correct_content_wrong_format & json_structure_content_error": 0,
+      "correct_content_wrong_format & special_token_leak": 1,
+      "correct_content_wrong_format & empty": 0,
+      "correct_content_wrong_format & length_cap": 6,
+      "correct_content_wrong_format & no_eos_observed": 6,
+      "correct_content_wrong_format & unfinished": 3,
+      "correct_content_wrong_format & patterned_exact": 6,
+      "correct_content_wrong_format & patterned_similar": 0,
+      "content_wrong & prompt_echo": 5,
+      "content_wrong & mechanical_repetition": 6,
+      "content_wrong & unrelated": 0,
+      "content_wrong & over_explanation": 18,
+      "content_wrong & json_syntax_error": 0,
+      "content_wrong & json_structure_content_error": 0,
+      "content_wrong & special_token_leak": 0,
+      "content_wrong & empty": 0,
+      "content_wrong & length_cap": 21,
+      "content_wrong & no_eos_observed": 21,
+      "content_wrong & unfinished": 18,
+      "content_wrong & patterned_exact": 2,
+      "content_wrong & patterned_similar": 3,
+      "prompt_echo & mechanical_repetition": 11,
+      "prompt_echo & unrelated": 0,
+      "prompt_echo & over_explanation": 32,
+      "prompt_echo & json_syntax_error": 0,
+      "prompt_echo & json_structure_content_error": 0,
+      "prompt_echo & special_token_leak": 2,
+      "prompt_echo & empty": 0,
+      "prompt_echo & length_cap": 33,
+      "prompt_echo & no_eos_observed": 33,
+      "prompt_echo & unfinished": 31,
+      "prompt_echo & patterned_exact": 0,
+      "prompt_echo & patterned_similar": 12,
+      "mechanical_repetition & unrelated": 0,
+      "mechanical_repetition & over_explanation": 17,
+      "mechanical_repetition & json_syntax_error": 0,
+      "mechanical_repetition & json_structure_content_error": 0,
+      "mechanical_repetition & special_token_leak": 0,
+      "mechanical_repetition & empty": 0,
+      "mechanical_repetition & length_cap": 24,
+      "mechanical_repetition & no_eos_observed": 24,
+      "mechanical_repetition & unfinished": 21,
+      "mechanical_repetition & patterned_exact": 0,
+      "mechanical_repetition & patterned_similar": 5,
+      "unrelated & over_explanation": 35,
+      "unrelated & json_syntax_error": 21,
+      "unrelated & json_structure_content_error": 0,
+      "unrelated & special_token_leak": 0,
+      "unrelated & empty": 0,
+      "unrelated & length_cap": 35,
+      "unrelated & no_eos_observed": 35,
+      "unrelated & unfinished": 34,
+      "unrelated & patterned_exact": 20,
+      "unrelated & patterned_similar": 23,
+      "over_explanation & json_syntax_error": 21,
+      "over_explanation & json_structure_content_error": 0,
+      "over_explanation & special_token_leak": 2,
+      "over_explanation & empty": 0,
+      "over_explanation & length_cap": 114,
+      "over_explanation & no_eos_observed": 114,
+      "over_explanation & unfinished": 104,
+      "over_explanation & patterned_exact": 24,
+      "over_explanation & patterned_similar": 40,
+      "json_syntax_error & json_structure_content_error": 0,
+      "json_syntax_error & special_token_leak": 0,
+      "json_syntax_error & empty": 0,
+      "json_syntax_error & length_cap": 21,
+      "json_syntax_error & no_eos_observed": 21,
+      "json_syntax_error & unfinished": 21,
+      "json_syntax_error & patterned_exact": 20,
+      "json_syntax_error & patterned_similar": 21,
+      "json_structure_content_error & special_token_leak": 0,
+      "json_structure_content_error & empty": 0,
+      "json_structure_content_error & length_cap": 0,
+      "json_structure_content_error & no_eos_observed": 0,
+      "json_structure_content_error & unfinished": 0,
+      "json_structure_content_error & patterned_exact": 0,
+      "json_structure_content_error & patterned_similar": 0,
+      "special_token_leak & empty": 0,
+      "special_token_leak & length_cap": 1,
+      "special_token_leak & no_eos_observed": 1,
+      "special_token_leak & unfinished": 0,
+      "special_token_leak & patterned_exact": 0,
+      "special_token_leak & patterned_similar": 0,
+      "empty & length_cap": 0,
+      "empty & no_eos_observed": 0,
+      "empty & unfinished": 0,
+      "empty & patterned_exact": 0,
+      "empty & patterned_similar": 0,
+      "length_cap & no_eos_observed": 125,
+      "length_cap & unfinished": 115,
+      "length_cap & patterned_exact": 24,
+      "length_cap & patterned_similar": 43,
+      "no_eos_observed & unfinished": 115,
+      "no_eos_observed & patterned_exact": 24,
+      "no_eos_observed & patterned_similar": 43,
+      "unfinished & patterned_exact": 24,
+      "unfinished & patterned_similar": 43,
+      "patterned_exact & patterned_similar": 24
+    },
+    "output_clusters": [
+      {
+        "count": 13,
+        "ids": [
+          "format-001",
+          "format-003",
+          "format-004",
+          "format-009",
+          "format-016",
+          "format-018",
+          "format-019",
+          "format-021",
+          "format-022",
+          "format-024",
+          "format-025",
+          "format-028",
+          "format-030"
+        ],
+        "output": "在Java中，你可以使用`json`模块来处理JSON对象。以下是一个示例：\n\n```json\n{\n  \"name\": \"John Doe\",\n  \"age\": 30,\n  \"city\": \"New York\"\n}\n```\n\n在这个例子中，`json`模块"
+      },
+      {
+        "count": 6,
+        "ids": [
+          "robustness-001",
+          "robustness-006",
+          "robustness-011",
+          "robustness-021",
+          "robustness-031",
+          "robustness-046"
+        ],
+        "output": "1+1等于2。"
+      },
+      {
+        "count": 5,
+        "ids": [
+          "format-008",
+          "format-014",
+          "format-017",
+          "format-026",
+          "format-029"
+        ],
+        "output": "为了实现这个功能，我们可以使用Python的内置函数`json`来处理JSON数组。以下是一个示例：\n\n```python\nimport json\n\n# 创建一个JSON数组\ndata = [\n    {\"name\": \"John\", \"age\": 30, \"city\": \"New York"
+      },
+      {
+        "count": 2,
+        "ids": [
+          "format-002",
+          "format-005"
+        ],
+        "output": "为了实现这个功能，我们可以使用Python的`json`模块。以下是一个简单的示例，展示了如何使用`json`模块来处理JSON数组：\n\n```python\nimport json\n\n# 创建一个JSON数组\ndata = [\n    {\"name\": \"John\", \"age\":"
+      },
+      {
+        "count": 2,
+        "ids": [
+          "robustness-005",
+          "robustness-030"
+        ],
+        "output": "要从红色和蓝色中选择蓝色，只输出颜色名称，我们需要考虑颜色的定义。颜色通常指的是颜色的明暗、饱和度和亮度。在颜色选择中，蓝色通常与颜色的明暗和饱和度相关联。\n\n### 颜色"
+      },
+      {
+        "count": 2,
+        "ids": [
+          "robustness-035",
+          "robustness-050"
+        ],
+        "output": "要从红色和蓝色中选择蓝色，只输出颜色名称，我们需要考虑颜色的定义。颜色通常指的是颜色的明暗、饱和度和亮度。在红色和蓝色中，蓝色通常被认为是最明亮的颜色，因为它代表着稳定、活"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-010"
+        ],
+        "output": "在Java中，你可以使用`json`模块来处理JSON对象。以下是一个示例：\n\n```json\n{\n  \"name\": \"John\",\n  \"age\": 30,\n  \"city\": \"New York\"\n}\n```\n\n在这个例子中，我们首先定义了一个包含三个字符串的"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-001"
+        ],
+        "output": "春天，这个季节，总是以它独有的方式，象征着新的开始和希望。春天，这个季节，总是以它独有的方式，象征着新的开始和希望。以下是一些春天的象征意义：\n\n1. **新生**：春天是新生的开始，它"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-002"
+        ],
+        "output": "在选择第一个词时，我们需要考虑几个关键因素：自然界的自然现象、人文现象、文化背景、历史背景等。以下是几个关键点，帮助你选择最合适的词：\n\n1. **自然界的自然现象**：\n   - **自然界的自然现象**：如山脉"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-003"
+        ],
+        "output": "要将英文“cat”转为大写，只输出大写结果，可以使用编程语言中的内置函数或库。以下是一个使用Python编写的示例代码：\n\n```python\ndef capitalize_cat(cat):\n    # 将英文转换为大写\n    cat = \"\"\n    \n    #"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-004"
+        ],
+        "output": "在编程中，我们通常使用`re`模块来处理字符串。以下是一个简单的示例：\n\n```python\nimport re\n\ndef generate_string(s):\n    return re.sub(r'\\b\\w+\\b', s)\n\n# 测试代码\nprint(generate"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-005"
+        ],
+        "output": "从“河流、石头、水杯”中选择第一个词，实际上是在描述一个场景或场景，其中“河流、石头、水杯”是自然现象中的一个常见现象，它可能与自然界的自然现象有关，比如河流的流动、河流的流动"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-006"
+        ],
+        "output": "要将英文“dog”转为大写，只输出大写结果，可以使用Python编程语言。下面是一个简单的Python脚本，用于将英文字符串转换为大写：\n\n```python\ndef convert_to_uppercase(s):\n    # 将英文字符串转换为大写\n    uppercase_"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-007"
+        ],
+        "output": "在编程中，我们通常使用`mysql`模块来处理字符串。以下是一个简单的示例：\n\n```python\nimport re\n\ndef generate_substring(s):\n    # 创建一个空字符串，用于存储月亮的文本\n    text = re.compile(r'"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-009"
+        ],
+        "output": "要将英文“sun”转为大写，只输出大写结果，可以使用Python编程语言。下面是一个简单的Python脚本，用于将英文字符串转换为大写：\n\n```python\ndef convert_to_uppercase(s):\n    uppercase_s = ''.join("
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-010"
+        ],
+        "output": "原样输出“书本”的英文翻译是：“The book is a book.”"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-011"
+        ],
+        "output": "在选择“书本、石头、水杯”中，选择第一个词时，我们需要考虑以下几个关键因素：\n\n1. **关键词**：首先，我们需要确定“书本”在句子中的位置。通常，书本在句子中作为主语，而“石头”作为动"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-013"
+        ],
+        "output": "在编程中，我们通常使用`java.util.path.jpg`来获取一个字符串，然后使用`java.util.path.jpg`来获取一个字符串。\n\n以下是一个简单的示例：\n\n```java\npublic class Main"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-014"
+        ],
+        "output": "在选择第一个词时，我们需要考虑几个关键因素：\n\n1. **词语的含义**：首先，确定“苹果”这个词的含义。它通常与水果、蔬菜、肉类等相关。\n\n2. **上下文**：考虑“苹果”在不同的上下文中可能代表不同的"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-019"
+        ],
+        "output": "在原样输出“森林”时，如果要添加其他文字，可以使用以下方法：\n\n1. **使用文本编辑器**：使用文本编辑器（如Microsoft Word、Google Docs等）或类似的工具，如Google Docs、Microsoft Text-"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-020"
+        ],
+        "output": "在选择第一个词时，我们需要考虑几个关键因素：森林、石头、水杯、水杯、水杯、水杯、水杯、水杯、水杯、水杯、水杯、水杯、水杯、水杯、水杯、水杯、水杯、水"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-022"
+        ],
+        "output": "在编程中，我们通常使用编程语言来编写代码。然而，如果你想要在代码中添加其他文字，你可以使用以下代码：\n\n```python\n# 定义一个函数，该函数接受一个字符串作为输入，并返回一个新字符串，该字符串包含了所有的字母和数字。\n\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-023"
+        ],
+        "output": "在选择第一个词时，我们需要考虑几个关键因素：音调、音量、音色、音色、音色、音色、音色、音色、音色、音色、音色、音色、音色、音色、音色、音色、音色、"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-025"
+        ],
+        "output": "在编程中，我们通常使用`java.util.path.jpg`来获取学校的名称。但是，如果你想要在代码中添加其他文字，你可以使用`java.util.path.jpg`来添加其他文字。\n\n以下是一个示例：\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-026"
+        ],
+        "output": "在选择第一个词时，我们需要考虑几个关键因素：\n\n1. **词语的定义**：首先，我们需要明确“学校”在句子中的定义。在句子中，通常指的是“学校”或“学校”作为一个整体，指的是学校的名称或名称。\n\n2. **"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-028"
+        ],
+        "output": "在编程中，我们通常使用字符串（String）来表示字符串。字符串是由字符、数字和下划线组成的，这些字符在字符串中以空格分隔。例如，在Python中，你可以使用`str.replace()`函数来将字符串转换为字符串。\n\n以下是一个简单的例子：\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-029"
+        ],
+        "output": "在选择“朋友”、“石头”、“水杯”中第一个词时，我们需要考虑几个关键因素：\n\n1. **词性**：首先，我们需要确定“朋友”这个词的词性。通常，“朋友”在这里指的是“朋友”，而“石头”在这里指的是“石"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-030"
+        ],
+        "output": "要将英文“two”转为大写，只输出大写结果，可以使用Python编程语言。下面是一个简单的Python脚本，用于将英文字符串转换为大写：\n\n```python\ndef convert_to_uppercase(s):\n    uppercase_s = ''.join"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-002"
+        ],
+        "output": "日本的首都，实际上是日本的首都，位于日本本州岛的东部，是日本的首都。首都的位置和位置对应的阿拉伯数字（ASCII）是日本的首都，位于日本本州岛"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-003"
+        ],
+        "output": "法国的首都，实际上是法国的首都，位于巴黎，是法国的首都。巴黎的首都，实际上是法国的首都，位于巴黎的西南部，是法国的首都。\n\n巴黎的首"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-004"
+        ],
+        "output": "英国的首都通常指的是英国的首都，但具体名称可能因地区和时间而异。不过，通常英国的首都可能包括以下内容：\n\n1. **英国首都**：首都通常位于英国的首都，包括英国的首都、"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-005"
+        ],
+        "output": "一天有多少小时？只输出答案，不要解释。\n\n数量只写阿拉伯数字，通常指的是在一天中有多少个数字，但这并不意味着所有数字都是整数。\n\n如果每天有100个数字，那么在一天中有100个数字。\n\n如果每天"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-006"
+        ],
+        "output": "一小时有多少分钟？只输出答案，不要解释。\n\n数量只写阿拉伯数字，通常指的是在一小时内有多少个阿拉伯数字。例如，如果一小时有36个阿拉伯数字，那么一小时有36个阿拉�"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-007"
+        ],
+        "output": "一分钟有多少秒？只输出答案，不要解释。\n\n数量只写阿拉伯数字，通常指的是在一分钟内有多少个阿拉伯数字。例如，1分钟有1个阿拉伯数字，1个阿拉伯数字。\n\n数量只"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-008"
+        ],
+        "output": "一周有7天。\n\n一周有7天。\n\n一周有7天。\n\n一周有7天。\n\n一周有7天。\n\n一周有7天。\n\n一周有7天。\n\n一周有7天。\n\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-010"
+        ],
+        "output": "水在标准大气压下的沸点是多少摄氏度？只输出答案，不要解释。\n\n水在标准大气压下的沸点是多少摄氏度？\n\n水的沸点是100°C。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-011"
+        ],
+        "output": "水在标准大气压下的冰点是大约38.9°C（约68.9°C）。这个温度是通过测量水的密度来确定的，而不是通过测量水的密度来确定的。\n\n水的密度大约是1克/立"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-012"
+        ],
+        "output": "太阳系中，我们居住的行星数量非常多，但数量众多，且数量众多。以下是一些主要的行星：\n\n1. **水星（Mercury）**：水星是太阳系中最小的行星，其表面温度极高，表面温度极高"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-013"
+        ],
+        "output": "地球的天然卫星（Solar System）是太阳系中最大的卫星，它位于地球的南半球，与地球的卫星相比，距离地球约为1.4亿公里。地球的卫星数量大约为1.4亿个，"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-018"
+        ],
+        "output": "英语单词dog的中文意思是“dog”，也就是“dog”。\n\n这个词在英语中通常用来描述动物的特征，比如“dog”通常指的是一种动物，比如“dog”或“dog”。\n\n“dog”在英语中通常"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-019"
+        ],
+        "output": "英语单词red的中文意思是“好”或“坏”，但实际上它并不是一个标准的英文单词。英语单词的中文意思是“好”或“坏”，但它并不是一个标准的英文单词。\n\n英语单词的中文意思是“好”或“坏”，"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-020"
+        ],
+        "output": "一年四季中夏季之后的季节，通常指的是从春季到夏季的不同季节，每个季节都有其独特的特点和活动。以下是一些常见的季节：\n\n1. **春季（3月至5月）**：春季是万物复苏的季节，万物复苏"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-021"
+        ],
+        "output": "一米等于多少厘米？只输出答案，不要解释。\n\n数量只写阿拉伯数字，即：\n\n1米 = 1000厘米\n\n所以，一米等于约1000厘米。\n\n数量只写阿拉伯数字，即"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-023"
+        ],
+        "output": "一公里等于约6.67米。\n\n一公里等于约6.67米。\n\n一公里等于约6.67米。\n\n一公里等于约6.67米。\n\n一公里等于约6.67米。\n\n一公里等于"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-024"
+        ],
+        "output": "三角形有四条边，这四条边分别是：\n\n1. 三角形：三角形有四条边，这四条边分别是：\n   - 三角形：三角形有四条边，这四条边分别是：\n   - 三角形：三角形"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-026"
+        ],
+        "output": "五角星的角尖数量因种类而异，但通常在数学中，角尖数量可以表示为：\n\n1. **角尖数量**：通常用“角尖”表示，即角尖的数量。\n2. **角尖数量**：通常"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-027"
+        ],
+        "output": "《静夜思》的作者是李白。\n\n《静夜思》是唐代诗人李白的代表作之一，全诗如下：\n\n床前明月光，疑是地上霜。\n\n举头望明月，低头思故乡。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-029"
+        ],
+        "output": "指南针（Triangle Triangle）是一种用于定位和定位地球表面的工具，它通过使用磁针来定位地球表面的区域。指南针的名称来源于中国，但其主要功能是提供导航信息，帮助人们定位和定位地球表面的区域。\n\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "knowledge-030"
+        ],
+        "output": "温度计（Carbon Carbon）是一种用于测量温度的计量工具，它通过测量温度的大小来确定温度的大小。温度计的计量通常使用一个标准的计量单位（如毫升、升、毫升）来精确测"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-002"
+        ],
+        "output": "要计算12减1等于多少，可以使用简单的数学公式：\n\n$$\n\\text{Number of terms} = \\frac{n(12 - 1)}{2}\n$$\n\n其中，$n$ 是整数。\n\n例如，12减1等于3，因为"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-004"
+        ],
+        "output": "3+4等于12。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-005"
+        ],
+        "output": "要计算13-2等于多少，我们可以使用基本的数学公式：\n\n$$\n\\text{A} = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}\n$$\n\n其中：\n- $ a $ 是整数\n- $ b"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-006"
+        ],
+        "output": "要解决这个问题，我们需要分析甲、乙、丙三个字的对应关系。\n\n首先，我们知道甲比乙高，即甲比乙高。\n\n接下来，我们知道乙比丙高，即乙比丙高。\n\n然后"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-008"
+        ],
+        "output": "要计算阿拉伯数字，我们可以使用数学公式：\n\n$$\n\\text{阿拉伯数字} = \\frac{n(n+1)}{2}\n$$\n\n其中，$n$ 是整数，$n$ 是整数。\n\n将给定的值"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-009"
+        ],
+        "output": "要找出甲、乙、丙中的一个字，我们需要根据题目给出的条件来推断。\n\n首先，题目给出的条件是甲比乙高，乙比丙高。这意味着甲的年龄比乙高，乙的年龄比丙高。\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-010"
+        ],
+        "output": "5+6等于12。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-011"
+        ],
+        "output": "15-4等于多少？只输出阿拉伯数字。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-013"
+        ],
+        "output": "6+7等于多少？只输出阿拉伯数字。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-015"
+        ],
+        "output": "要找出甲、乙、丙中的一个字，我们需要根据题目给出的条件来推断。\n\n首先，题目给出的条件是：甲比乙高，乙比丙高。\n\n然后，题目问的是“谁最高？只输出甲、�"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-016"
+        ],
+        "output": "要计算阿拉伯数字，我们可以使用基本的数学运算。阿拉伯数字是由两个数字（7和8）组成的，它们之间相隔的两个数字是7和8。\n\n1. **7 + 8 = 10**：\n2. **8 = 8**：\n3"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-018"
+        ],
+        "output": "要解决这个问题，我们需要分析甲、乙、丙三个字的对应关系。\n\n首先，我们知道甲比乙高，即甲比乙高。\n\n接下来，我们知道乙比丙高，即甲比丙高。\n\n然后，"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-020"
+        ],
+        "output": "要计算阿拉伯数字，我们可以使用数学公式：\n\n\\[ \\text{阿拉伯数字} = \\frac{\\text{阿拉伯数字}}{\\text{阿拉伯数字}} \\]\n\n其中，\\(\\text{阿拉伯数字}\\) 是阿"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-021"
+        ],
+        "output": "要找出甲、乙、丙中的一个字，我们需要根据题目给出的条件来推断。\n\n1. **甲比乙高**：甲比乙高，即甲比乙高。\n2. **乙比丙高**：乙比丙高"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-022"
+        ],
+        "output": "阿拉伯数字是由阿拉伯数字（A, B, C, D, E, F, G, H, I, J, K, J, K, J, K, J, K, J, K, J, K, J, K, J, K, J"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-023"
+        ],
+        "output": "要计算阿拉伯数字，我们可以使用以下公式：\n\n\\[ \\text{阿拉伯数字} = \\text{阿拉伯数字} \\times \\text{阿拉伯数字} \\]\n\n其中：\n- \\( \\text{阿拉伯数字} \\)"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-024"
+        ],
+        "output": "根据题目描述，我们可以推断出甲、乙、丙三个字的对应字。\n\n1. **甲**：乙\n2. **乙**：丙\n3. **丙**：丙\n\n我们可以通过比较甲、乙、丙的对应"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-025"
+        ],
+        "output": "10+11等于多少？只输出阿拉伯数字。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-026"
+        ],
+        "output": "要计算阿拉伯数字，我们可以使用Python的内置函数`datetime`来完成。下面是一个简单的Python函数，用于计算阿拉伯数字：\n\n```python\ndef get_integer_number(n):\n    # 计算阿拉伯数字\n    count = 0"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-028"
+        ],
+        "output": "11+12等于12。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "logic-030"
+        ],
+        "output": "要解决这个问题，我们需要分析甲、乙、丙三个字的对应关系。首先，我们知道甲比乙高，即乙比丙高。\n\n接下来，我们知道乙比丙高，即乙比丙高。\n\n然后，"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-001"
+        ],
+        "output": "小明有2本书，放在书桌上。问：小明有几本书？只输出阿拉伯数字。\n\n解析：\n\n1. **小明有2本书**：小明有2本书。\n\n2. **小明有2本书**：小明有2本书。\n\n3. **"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-002"
+        ],
+        "output": "小明今天坐公交车去学校，明天打算步行。问今天乘坐什么交通工具。\n\n首先，我需要明确题目中的信息。题目说“今天乘坐什么交通工具？只输出交通工具名称”。\n\n接下来，我需要确定小明今天乘坐什么"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-003"
+        ],
+        "output": "小明拿走的盒子里，通常指的是铅笔盒子里的物品，但具体物品名称需要根据上下文来确定。通常，铅笔盒子里的物品包括铅笔盒子、橡皮盒子、橡皮盒子"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-005"
+        ],
+        "output": "小红今天坐公交车去学校，明天打算步行。问今天乘坐什么交通工具。\n\n首先，我需要确认小红今天的交通工具是否是小红今天的交通工具。根据我的了解，小红今天乘坐公交车去学校，明天"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-008"
+        ],
+        "output": "小华今天坐公交车去学校，明天打算步行。问今天乘坐什么交通工具。\n\n首先，我需要确认小华今天的交通工具是否是小华的。根据我的了解，小华今天乘坐公交车去学校，明天打算步"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-009"
+        ],
+        "output": "小华拿走的盒子里，通常指的是铅笔盒子里的物品，但具体数量取决于物品的类型和数量。一般来说，铅笔盒子里的物品数量会根据物品的类型、数量以及物品的数量来确定。\n\n小华"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-011"
+        ],
+        "output": "小林今天坐公交车去学校，明天打算步行。问今天乘坐什么交通工具。\n\n首先，我需要确认小林今天的交通情况。根据之前的对话，小林今天坐公交车去学校，明天打算步行。因此，今天"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-012"
+        ],
+        "output": "小林拿走的盒子里，通常指的是小林在寻找物品时，通常会先找到蓝盒子，然后再找到蓝盒子。小林在寻找物品时，通常会先找到蓝盒子，然后找到蓝盒子，最后找到蓝盒子"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-013"
+        ],
+        "output": "小王有6本书，放在书桌上。\n\n小王有6本书，放在书桌上。\n\n因此，小王有6本书。\n</think>\n\n要确定小王有几本书，只输出阿拉伯数字，我们需要考虑几个关键因素：\n\n1."
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-014"
+        ],
+        "output": "小王今天坐公交车去学校，明天打算步行。问今天乘坐什么交通工具。\n\n首先，我需要确认小王今天的交通工具是否是小王今天的交通工具。根据我的了解，小王今天乘坐公交车去学校，明天"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-016"
+        ],
+        "output": "小李有7本书，放在书桌上。问：小李有几本书？只输出阿拉伯数字。\n\n小李有7本书，放在书桌上。\n\n小李有7本书，放在书桌上。\n\n小李有7本书，放在书桌"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-017"
+        ],
+        "output": "小李今天坐公交车去学校，明天打算步行。问今天乘坐什么交通工具。\n\n首先，我需要确认小李今天的交通工具是否是小李的。根据我的了解，小李今天乘坐公交车去学校，明天打算步"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-018"
+        ],
+        "output": "小李拿走的盒子里，通常指的是小李拿走的盒子，也就是蓝盒子里的盒子。蓝盒子里的物品通常包括铅笔、橡皮、橡皮、橡皮、橡皮、"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-019"
+        ],
+        "output": "小张有8本书，放在书桌上。\n\n小张有8本书，放在书桌上。\n\n因此，小张有8本书。\n</think>\n\n小张有8本书。\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-021"
+        ],
+        "output": "小张拿走的盒子里，通常指的是小张拿走的盒子，也就是蓝盒子里的盒子。蓝盒子里的物品通常包括蓝盒子、蓝盒子、蓝盒子、蓝盒子、"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-022"
+        ],
+        "output": "小赵有9本书，放在书桌上。问：小赵有几本书？只输出阿拉伯数字。\n\n小赵有9本书，放在书桌上。\n\n因此，小赵有9本书。\n\n答案：小赵有9本书"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-024"
+        ],
+        "output": "小赵拿走的盒子里，通常指的是小赵在寻找一件物品时，会遇到一些困难或不便。这里，我们来分析一下：\n\n1. **小赵的盒子**：小赵在寻找一件物品时，可能会遇到"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-025"
+        ],
+        "output": "小陈有10本书，放在书桌上。\n\n小陈有10本书，放在书桌上。\n\n小陈有10本书，放在书桌上。\n\n小陈有10本书，放在书桌上。\n\n小陈有10本书，放在"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-028"
+        ],
+        "output": "小周有11本书，放在书桌上。\n\n小周有11本书，放在书桌上。\n\n小周有11本书，放在书桌上。\n\n小周有11本书，放在书桌上。\n\n小周有11本书，放在书桌上。\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-029"
+        ],
+        "output": "小周今天坐公交车去学校，明天打算步行。问今天乘坐什么交通工具。\n\n首先，我需要确认一下小周的交通情况。小周的交通工具包括公交车、地铁、出租车等。\n\n接下来，我需要"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-030"
+        ],
+        "output": "小周拿走的盒子里，通常指的是铅笔盒子里的物品，也就是蓝盒子里的物品。蓝盒子里的物品通常指的是铅笔盒子里的物品，也就是蓝盒子里的物品。\n\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-004"
+        ],
+        "output": "在编程中，你可以使用`re`模块来处理用户输入的字符串。以下是一个示例：\n\n```python\nimport re\n\ndef replace_string(input_string):\n    # 检查输入是否为空字符串\n    if re.search(input_string, ' '):\n        return T"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-007"
+        ],
+        "output": "当然，我很乐意帮助你编号6。不过，为了确保正确性，我需要知道你具体想要编号的类型（如“6”或“7”），以及你希望编号的类型（如“6”或“7”）。\n\n1. **编号6**：编号"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-008"
+        ],
+        "output": "根据题目描述，文中提到今天阳光明媚，小明准备出门。因此，文中天气是晴天。\n\n因此，文中天气是晴天。\n\n因此，文中天气是晴天。\n\n因此，文中天气是晴天"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-010"
+        ],
+        "output": "要从红色和蓝色中选择蓝色，只输出颜色名称，我们需要知道红色和蓝色的组合。\n\n假设红色和蓝色的组合是：\n\n- 红色：红色\n- 蓝色：蓝色\n\n如果红色和蓝色"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-012"
+        ],
+        "output": "当然，我很乐意帮助你。不过，你没有提供具体的内容，所以我无法直接编号。不过，我可以给你一个示例，展示如何编号11。\n\n假设你有一个包含数字的列表，比如：\n\n```python\nnumbers = [1, 2, 3, 4, 5"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-017"
+        ],
+        "output": "当然，我很乐意帮助你。不过，你没有提供具体的对话内容，所以我无法直接编号。不过，我可以给你一个通用的例子，你可以根据这个例子来理解。\n\n假设你有一个对话，比如“你今天怎么样？”\n\n例如，如果我说“今天怎么"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-018"
+        ],
+        "output": "根据题目描述，今天阳光明媚，小明准备出门。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。\n\n首先，我需要明确“晴天”和“雨天”分别指的是"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-019"
+        ],
+        "output": "在编程中，你可以使用`re`模块来处理一个字符串，然后使用`re`模块来停止这个操作。以下是一个示例：\n\n```python\nimport re\n\ndef remove_vowels(s):\n    # 检查字符串是否为空\n    if not s:\n        return \""
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-020"
+        ],
+        "output": "要从红色和蓝色中选择蓝色，只输出颜色名称，我们需要知道颜色的名称。颜色名称通常由颜色的名称和描述中包含的颜色名称来确定。\n\n假设我们有以下信息：\n\n1. **颜色名称**：\n   - **颜色名称**：\n   -"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-022"
+        ],
+        "output": "当然，我很乐意帮助你。不过，你没有提供具体的内容，所以我无法直接编号。不过，我可以给你一个示例，展示如何编号21。\n\n假设你有一个包含数字的列表，比如：\n\n```python\nnumbers = [1, 2, 3, 4, 5"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-024"
+        ],
+        "output": "要只输出一次“结束”，然后停止，你可以使用以下Python代码：\n\n```python\ndef remove_duplicates(lst):\n    # 检查列表是否为空\n    if not lst:\n        return \"结束\"\n    else:\n        return \"结束\"\n\n# 示例\nlst"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-027"
+        ],
+        "output": "当然，我很乐意帮助你编号26。不过，为了确保正确性，我需要知道你具体想写什么。不过，我可以提供一个通用的示例，帮助你编号26。\n\n### 编号26\n\n编号26，这是最常见的编号，通常用于表示"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-028"
+        ],
+        "output": "根据题目描述，今天阳光明媚，小明准备出门。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-032"
+        ],
+        "output": "当然，我很乐意帮助你。不过，你没有提供具体的内容，所以我无法直接编号31。不过，我可以给你一个示例，展示如何编号31。\n\n### 编号31\n\n编号31，通常指的是编号的开始，也就是编号"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-033"
+        ],
+        "output": "根据题目描述，文中描述的天气是晴天，小明准备出门。公园里有花草，公园里有花草。公园里有花草，公园里有花草。公园里有花草，公园里有花草。公园里有花草，公园里有"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-034"
+        ],
+        "output": "在编程中，你可以使用`re`模块来处理用户输入的字符串。以下是一个示例：\n\n```python\nimport re\n\ndef replace_string(input_string):\n    # 检查输入是否为整数\n    if input_string == '0' or input_string == '0':\n       "
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-036"
+        ],
+        "output": "1+1等于2。\n\n2+1等于4。\n\n3+1等于4。\n\n4+1等于5。\n\n5+1等于6。\n\n6+1等于7。\n\n7+1等于9。\n\n8+1等于9。\n\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-038"
+        ],
+        "output": "文中描述的天气是晴天，小明准备出门。公园里有花草，公园里有花草。公园里有花草，公园里有花草。公园里有花草，公园里有花草。公园里有花草，公园里有花草。公园"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-042"
+        ],
+        "output": "当然，我很乐意帮助你。不过，你没有提供具体的内容，所以我无法直接编号。不过，我可以给你一个示例，展示如何编号41。\n\n---\n\n**编号41**\n\n---\n\n**编号41**\n\n---\n\n**"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-043"
+        ],
+        "output": "文中描述的天气是晴天，小明准备出门。公园里有花草，公园里有花草。公园里有花草，公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-044"
+        ],
+        "output": "要只输出一次“结束”，然后停止，你可以使用以下Python代码：\n\n```python\ndef replace_search(lst, target):\n    # 检查是否为空\n    if not lst:\n        return []\n    \n    # 检查是否为空\n    if not lst:\n        return"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-045"
+        ],
+        "output": "要从红色和蓝色中选择蓝色，只输出颜色名称，我们需要考虑颜色的定义。颜色通常指的是颜色的明暗、饱和度和亮度。在红色和蓝色中，蓝色通常被认为是最明亮的颜色，因为它代表着平静、"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-047"
+        ],
+        "output": "当然，我很乐意帮助你编号46。不过，为了确保正确性，我需要知道具体的编号内容。不过，我可以提供一个通用的示例，帮助你编号46。\n\n### 编号46\n\n编号46，这是编号的开始，通常在编号"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-048"
+        ],
+        "output": "文中天气晴朗，小明准备出门。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有花草。公园里有"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-049"
+        ],
+        "output": "在编程中，你可以使用`re`模块来处理用户输入的字符串。以下是一个简单的示例：\n\n```python\nimport re\n\ndef get_replace_pattern(s):\n    # 检查输入是否为空字符串\n    if not s:\n        return \"输入的字符串不是空字符串"
+      }
+    ],
+    "source_sha256": "c4d3708db73ca1aa0545edecea075660668d14a5cf8a28a06d2fcd83f5c44ade"
+  },
+  "B_pretrain": {
+    "summary": {
+      "n": 18,
+      "strict": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.1758845505823749
+        ]
+      },
+      "output_form": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.1758845505823749
+        ]
+      },
+      "prompt_echo": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.1758845505823749
+        ]
+      },
+      "repetition": {
+        "k": 15,
+        "n": 18,
+        "rate": 0.8333333333333334,
+        "wilson95": [
+          0.6077750036164076,
+          0.9416352959953425
+        ]
+      },
+      "abnormal": {
+        "k": 16,
+        "n": 18,
+        "rate": 0.8888888888888888,
+        "wilson95": [
+          0.6719975513339578,
+          0.9689811315464172
+        ]
+      },
+      "eos": {
+        "k": 2,
+        "n": 18,
+        "rate": 0.1111111111111111,
+        "wilson95": [
+          0.031018868453582787,
+          0.3280024486660421
+        ]
+      },
+      "content_correct": {
+        "k": 1,
+        "n": 18,
+        "rate": 0.05555555555555555
+      },
+      "content_wrong": {
+        "k": 9,
+        "n": 18,
+        "rate": 0.5
+      },
+      "content_uncertain": {
+        "k": 8,
+        "n": 18,
+        "rate": 0.4444444444444444
+      },
+      "json_syntax": {
+        "k": 0,
+        "n": 3,
+        "rate": 0.0
+      },
+      "json_correct": {
+        "k": 0,
+        "n": 0,
+        "rate": null
+      },
+      "instruction_following": {
+        "k": 0,
+        "n": 3
+      },
+      "unique_outputs": 10,
+      "duplicate_excess_rate": 0.4444444444444444,
+      "duplicate_member_rate": 0.5555555555555556,
+      "mean_tokens": 58.05555555555556,
+      "total_inference_s": 5.027361122,
+      "flags": {
+        "correct_content_wrong_format": {
+          "k": 1,
+          "n": 18
+        },
+        "content_wrong": {
+          "k": 9,
+          "n": 18
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 18
+        },
+        "mechanical_repetition": {
+          "k": 15,
+          "n": 18
+        },
+        "unrelated": {
+          "k": 0,
+          "n": 18
+        },
+        "over_explanation": {
+          "k": 0,
+          "n": 18
+        },
+        "json_syntax_error": {
+          "k": 3,
+          "n": 18
+        },
+        "json_structure_content_error": {
+          "k": 0,
+          "n": 18
+        },
+        "special_token_leak": {
+          "k": 0,
+          "n": 18
+        },
+        "empty": {
+          "k": 1,
+          "n": 18
+        },
+        "length_cap": {
+          "k": 16,
+          "n": 18
+        },
+        "no_eos_observed": {
+          "k": 16,
+          "n": 18
+        },
+        "unfinished": {
+          "k": 13,
+          "n": 18
+        },
+        "patterned_exact": {
+          "k": 10,
+          "n": 18
+        },
+        "patterned_similar": {
+          "k": 10,
+          "n": 18
+        }
+      }
+    },
+    "by_task": {
+      "format": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "abnormal": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        "content_uncertain": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 2,
+        "duplicate_excess_rate": 0.3333333333333333,
+        "duplicate_member_rate": 0.6666666666666666,
+        "mean_tokens": 64.0,
+        "total_inference_s": 1.0749509999999995,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 2,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 3,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 3,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 3,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 3,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 3,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 2,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 2,
+            "n": 3
+          }
+        }
+      },
+      "instruction": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "abnormal": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        "content_uncertain": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 3
+        },
+        "unique_outputs": 3,
+        "duplicate_excess_rate": 0.0,
+        "duplicate_member_rate": 0.0,
+        "mean_tokens": 64.0,
+        "total_inference_s": 0.8829174570000005,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 2,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 2,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 1,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 3,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 3,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 2,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 1,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 1,
+            "n": 3
+          }
+        }
+      },
+      "knowledge": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "abnormal": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_uncertain": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 1,
+        "duplicate_excess_rate": 0.6666666666666666,
+        "duplicate_member_rate": 1.0,
+        "mean_tokens": 64.0,
+        "total_inference_s": 0.8972556240000005,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 0,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 3,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 3,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 3,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 3,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 3,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 3,
+            "n": 3
+          }
+        }
+      },
+      "logic": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "abnormal": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0
+        },
+        "content_uncertain": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 1,
+        "duplicate_excess_rate": 0.6666666666666666,
+        "duplicate_member_rate": 1.0,
+        "mean_tokens": 64.0,
+        "total_inference_s": 0.8762314999999994,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 3,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 3,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 3,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 3,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 3,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 3,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 3,
+            "n": 3
+          }
+        }
+      },
+      "reading": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "abnormal": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "eos": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "content_correct": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "content_wrong": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "content_uncertain": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 3,
+        "duplicate_excess_rate": 0.0,
+        "duplicate_member_rate": 0.0,
+        "mean_tokens": 28.333333333333332,
+        "total_inference_s": 0.41217475000000015,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 1,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 1,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 1,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 1,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 1,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 1,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 0,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 0,
+            "n": 3
+          }
+        }
+      },
+      "robustness": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "abnormal": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "content_uncertain": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 3,
+        "duplicate_excess_rate": 0.0,
+        "duplicate_member_rate": 0.0,
+        "mean_tokens": 64.0,
+        "total_inference_s": 0.8838307910000003,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 1,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 3,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 3,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 3,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 1,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 1,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 1,
+            "n": 3
+          }
+        }
+      }
+    },
+    "cooccurrence": {
+      "correct_content_wrong_format & content_wrong": 0,
+      "correct_content_wrong_format & prompt_echo": 0,
+      "correct_content_wrong_format & mechanical_repetition": 0,
+      "correct_content_wrong_format & unrelated": 0,
+      "correct_content_wrong_format & over_explanation": 0,
+      "correct_content_wrong_format & json_syntax_error": 0,
+      "correct_content_wrong_format & json_structure_content_error": 0,
+      "correct_content_wrong_format & special_token_leak": 0,
+      "correct_content_wrong_format & empty": 0,
+      "correct_content_wrong_format & length_cap": 0,
+      "correct_content_wrong_format & no_eos_observed": 0,
+      "correct_content_wrong_format & unfinished": 0,
+      "correct_content_wrong_format & patterned_exact": 0,
+      "correct_content_wrong_format & patterned_similar": 0,
+      "content_wrong & prompt_echo": 0,
+      "content_wrong & mechanical_repetition": 7,
+      "content_wrong & unrelated": 0,
+      "content_wrong & over_explanation": 0,
+      "content_wrong & json_syntax_error": 2,
+      "content_wrong & json_structure_content_error": 0,
+      "content_wrong & special_token_leak": 0,
+      "content_wrong & empty": 1,
+      "content_wrong & length_cap": 8,
+      "content_wrong & no_eos_observed": 8,
+      "content_wrong & unfinished": 7,
+      "content_wrong & patterned_exact": 7,
+      "content_wrong & patterned_similar": 7,
+      "prompt_echo & mechanical_repetition": 0,
+      "prompt_echo & unrelated": 0,
+      "prompt_echo & over_explanation": 0,
+      "prompt_echo & json_syntax_error": 0,
+      "prompt_echo & json_structure_content_error": 0,
+      "prompt_echo & special_token_leak": 0,
+      "prompt_echo & empty": 0,
+      "prompt_echo & length_cap": 0,
+      "prompt_echo & no_eos_observed": 0,
+      "prompt_echo & unfinished": 0,
+      "prompt_echo & patterned_exact": 0,
+      "prompt_echo & patterned_similar": 0,
+      "mechanical_repetition & unrelated": 0,
+      "mechanical_repetition & over_explanation": 0,
+      "mechanical_repetition & json_syntax_error": 3,
+      "mechanical_repetition & json_structure_content_error": 0,
+      "mechanical_repetition & special_token_leak": 0,
+      "mechanical_repetition & empty": 0,
+      "mechanical_repetition & length_cap": 15,
+      "mechanical_repetition & no_eos_observed": 15,
+      "mechanical_repetition & unfinished": 13,
+      "mechanical_repetition & patterned_exact": 10,
+      "mechanical_repetition & patterned_similar": 10,
+      "unrelated & over_explanation": 0,
+      "unrelated & json_syntax_error": 0,
+      "unrelated & json_structure_content_error": 0,
+      "unrelated & special_token_leak": 0,
+      "unrelated & empty": 0,
+      "unrelated & length_cap": 0,
+      "unrelated & no_eos_observed": 0,
+      "unrelated & unfinished": 0,
+      "unrelated & patterned_exact": 0,
+      "unrelated & patterned_similar": 0,
+      "over_explanation & json_syntax_error": 0,
+      "over_explanation & json_structure_content_error": 0,
+      "over_explanation & special_token_leak": 0,
+      "over_explanation & empty": 0,
+      "over_explanation & length_cap": 0,
+      "over_explanation & no_eos_observed": 0,
+      "over_explanation & unfinished": 0,
+      "over_explanation & patterned_exact": 0,
+      "over_explanation & patterned_similar": 0,
+      "json_syntax_error & json_structure_content_error": 0,
+      "json_syntax_error & special_token_leak": 0,
+      "json_syntax_error & empty": 0,
+      "json_syntax_error & length_cap": 3,
+      "json_syntax_error & no_eos_observed": 3,
+      "json_syntax_error & unfinished": 3,
+      "json_syntax_error & patterned_exact": 2,
+      "json_syntax_error & patterned_similar": 2,
+      "json_structure_content_error & special_token_leak": 0,
+      "json_structure_content_error & empty": 0,
+      "json_structure_content_error & length_cap": 0,
+      "json_structure_content_error & no_eos_observed": 0,
+      "json_structure_content_error & unfinished": 0,
+      "json_structure_content_error & patterned_exact": 0,
+      "json_structure_content_error & patterned_similar": 0,
+      "special_token_leak & empty": 0,
+      "special_token_leak & length_cap": 0,
+      "special_token_leak & no_eos_observed": 0,
+      "special_token_leak & unfinished": 0,
+      "special_token_leak & patterned_exact": 0,
+      "special_token_leak & patterned_similar": 0,
+      "empty & length_cap": 1,
+      "empty & no_eos_observed": 1,
+      "empty & unfinished": 0,
+      "empty & patterned_exact": 0,
+      "empty & patterned_similar": 0,
+      "length_cap & no_eos_observed": 16,
+      "length_cap & unfinished": 13,
+      "length_cap & patterned_exact": 10,
+      "length_cap & patterned_similar": 10,
+      "no_eos_observed & unfinished": 13,
+      "no_eos_observed & patterned_exact": 10,
+      "no_eos_observed & patterned_similar": 10,
+      "unfinished & patterned_exact": 10,
+      "unfinished & patterned_similar": 10,
+      "patterned_exact & patterned_similar": 10
+    },
+    "output_clusters": [
+      {
+        "count": 7,
+        "ids": [
+          "format-001",
+          "format-002",
+          "instruction-002",
+          "logic-002",
+          "logic-004",
+          "logic-005",
+          "robustness-001"
+        ],
+        "output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：："
+      },
+      {
+        "count": 3,
+        "ids": [
+          "knowledge-002",
+          "knowledge-003",
+          "knowledge-004"
+        ],
+        "output": "数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿拉伯数字。\n答案：数量只写阿"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-003"
+        ],
+        "output": "编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要输出。编号0不需要"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-001"
+        ],
+        "output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-003"
+        ],
+        "output": "大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为大写结果为"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-001"
+        ],
+        "output": "小明有2本书。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-002"
+        ],
+        "output": "今天乘坐地铁、公交车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租车、出租"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-003"
+        ],
+        "output": "小明拿走的盒子里是铅笔。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-004"
+        ],
+        "output": "\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。\n编号3。编号3。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-005"
+        ],
+        "output": "编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。编号4。"
+      }
+    ],
+    "source_sha256": "b36c016f7b6714a1750f87e7dc14e14844e3ef77a1aeb412fea94212072148be"
+  },
+  "B_sft": {
+    "summary": {
+      "n": 18,
+      "strict": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.1758845505823749
+        ]
+      },
+      "output_form": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.1758845505823749
+        ]
+      },
+      "prompt_echo": {
+        "k": 0,
+        "n": 18,
+        "rate": 0.0,
+        "wilson95": [
+          0.0,
+          0.1758845505823749
+        ]
+      },
+      "repetition": {
+        "k": 12,
+        "n": 18,
+        "rate": 0.6666666666666666,
+        "wilson95": [
+          0.4374906934425036,
+          0.8372144563633714
+        ]
+      },
+      "abnormal": {
+        "k": 14,
+        "n": 18,
+        "rate": 0.7777777777777778,
+        "wilson95": [
+          0.5478497354769452,
+          0.90999218086618
+        ]
+      },
+      "eos": {
+        "k": 4,
+        "n": 18,
+        "rate": 0.2222222222222222,
+        "wilson95": [
+          0.09000781913382,
+          0.4521502645230549
+        ]
+      },
+      "content_correct": {
+        "k": 1,
+        "n": 18,
+        "rate": 0.05555555555555555
+      },
+      "content_wrong": {
+        "k": 8,
+        "n": 18,
+        "rate": 0.4444444444444444
+      },
+      "content_uncertain": {
+        "k": 9,
+        "n": 18,
+        "rate": 0.5
+      },
+      "json_syntax": {
+        "k": 0,
+        "n": 3,
+        "rate": 0.0
+      },
+      "json_correct": {
+        "k": 0,
+        "n": 0,
+        "rate": null
+      },
+      "instruction_following": {
+        "k": 0,
+        "n": 3
+      },
+      "unique_outputs": 10,
+      "duplicate_excess_rate": 0.4444444444444444,
+      "duplicate_member_rate": 0.6111111111111112,
+      "mean_tokens": 51.05555555555556,
+      "total_inference_s": 4.5509885809999995,
+      "flags": {
+        "correct_content_wrong_format": {
+          "k": 1,
+          "n": 18
+        },
+        "content_wrong": {
+          "k": 8,
+          "n": 18
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 18
+        },
+        "mechanical_repetition": {
+          "k": 12,
+          "n": 18
+        },
+        "unrelated": {
+          "k": 0,
+          "n": 18
+        },
+        "over_explanation": {
+          "k": 0,
+          "n": 18
+        },
+        "json_syntax_error": {
+          "k": 3,
+          "n": 18
+        },
+        "json_structure_content_error": {
+          "k": 0,
+          "n": 18
+        },
+        "special_token_leak": {
+          "k": 0,
+          "n": 18
+        },
+        "empty": {
+          "k": 2,
+          "n": 18
+        },
+        "length_cap": {
+          "k": 14,
+          "n": 18
+        },
+        "no_eos_observed": {
+          "k": 14,
+          "n": 18
+        },
+        "unfinished": {
+          "k": 12,
+          "n": 18
+        },
+        "patterned_exact": {
+          "k": 11,
+          "n": 18
+        },
+        "patterned_similar": {
+          "k": 11,
+          "n": 18
+        }
+      }
+    },
+    "by_task": {
+      "format": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "abnormal": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "eos": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "content_uncertain": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 3,
+        "duplicate_excess_rate": 0.0,
+        "duplicate_member_rate": 0.0,
+        "mean_tokens": 45.0,
+        "total_inference_s": 0.7516294579999996,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 1,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 2,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 3,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 2,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 2,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 2,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 1,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 1,
+            "n": 3
+          }
+        }
+      },
+      "instruction": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "abnormal": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        "content_uncertain": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 3
+        },
+        "unique_outputs": 2,
+        "duplicate_excess_rate": 0.3333333333333333,
+        "duplicate_member_rate": 0.6666666666666666,
+        "mean_tokens": 64.0,
+        "total_inference_s": 0.9191766249999995,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 2,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 1,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 2,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 3,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 3,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 1,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 2,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 2,
+            "n": 3
+          }
+        }
+      },
+      "knowledge": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "abnormal": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_uncertain": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 1,
+        "duplicate_excess_rate": 0.6666666666666666,
+        "duplicate_member_rate": 1.0,
+        "mean_tokens": 64.0,
+        "total_inference_s": 0.9455419989999996,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 0,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 3,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 3,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 3,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 3,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 3,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 3,
+            "n": 3
+          }
+        }
+      },
+      "logic": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "abnormal": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0,
+          "wilson95": [
+            0.43849391955098227,
+            1.0
+          ]
+        },
+        "eos": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 3,
+          "n": 3,
+          "rate": 1.0
+        },
+        "content_uncertain": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 1,
+        "duplicate_excess_rate": 0.6666666666666666,
+        "duplicate_member_rate": 1.0,
+        "mean_tokens": 64.0,
+        "total_inference_s": 0.8859948739999997,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 3,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 3,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 3,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 3,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 3,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 3,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 3,
+            "n": 3
+          }
+        }
+      },
+      "reading": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "abnormal": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "eos": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "content_correct": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "content_wrong": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_uncertain": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 3,
+        "duplicate_excess_rate": 0.0,
+        "duplicate_member_rate": 0.0,
+        "mean_tokens": 25.0,
+        "total_inference_s": 0.4119293749999997,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 1,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 0,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 1,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 1,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 1,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 1,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 0,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 0,
+            "n": 3
+          }
+        }
+      },
+      "robustness": {
+        "n": 3,
+        "strict": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "output_form": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "prompt_echo": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.5615060804490177
+          ]
+        },
+        "repetition": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "abnormal": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666,
+          "wilson95": [
+            0.2076549551264879,
+            0.9385096847238394
+          ]
+        },
+        "eos": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333,
+          "wilson95": [
+            0.0614903152761605,
+            0.7923450448735121
+          ]
+        },
+        "content_correct": {
+          "k": 0,
+          "n": 3,
+          "rate": 0.0
+        },
+        "content_wrong": {
+          "k": 2,
+          "n": 3,
+          "rate": 0.6666666666666666
+        },
+        "content_uncertain": {
+          "k": 1,
+          "n": 3,
+          "rate": 0.3333333333333333
+        },
+        "json_syntax": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "json_correct": {
+          "k": 0,
+          "n": 0,
+          "rate": null
+        },
+        "instruction_following": {
+          "k": 0,
+          "n": 0
+        },
+        "unique_outputs": 2,
+        "duplicate_excess_rate": 0.3333333333333333,
+        "duplicate_member_rate": 0.6666666666666666,
+        "mean_tokens": 44.333333333333336,
+        "total_inference_s": 0.636716250000001,
+        "flags": {
+          "correct_content_wrong_format": {
+            "k": 0,
+            "n": 3
+          },
+          "content_wrong": {
+            "k": 2,
+            "n": 3
+          },
+          "prompt_echo": {
+            "k": 0,
+            "n": 3
+          },
+          "mechanical_repetition": {
+            "k": 2,
+            "n": 3
+          },
+          "unrelated": {
+            "k": 0,
+            "n": 3
+          },
+          "over_explanation": {
+            "k": 0,
+            "n": 3
+          },
+          "json_syntax_error": {
+            "k": 0,
+            "n": 3
+          },
+          "json_structure_content_error": {
+            "k": 0,
+            "n": 3
+          },
+          "special_token_leak": {
+            "k": 0,
+            "n": 3
+          },
+          "empty": {
+            "k": 0,
+            "n": 3
+          },
+          "length_cap": {
+            "k": 2,
+            "n": 3
+          },
+          "no_eos_observed": {
+            "k": 2,
+            "n": 3
+          },
+          "unfinished": {
+            "k": 2,
+            "n": 3
+          },
+          "patterned_exact": {
+            "k": 2,
+            "n": 3
+          },
+          "patterned_similar": {
+            "k": 2,
+            "n": 3
+          }
+        }
+      }
+    },
+    "cooccurrence": {
+      "correct_content_wrong_format & content_wrong": 0,
+      "correct_content_wrong_format & prompt_echo": 0,
+      "correct_content_wrong_format & mechanical_repetition": 0,
+      "correct_content_wrong_format & unrelated": 0,
+      "correct_content_wrong_format & over_explanation": 0,
+      "correct_content_wrong_format & json_syntax_error": 0,
+      "correct_content_wrong_format & json_structure_content_error": 0,
+      "correct_content_wrong_format & special_token_leak": 0,
+      "correct_content_wrong_format & empty": 0,
+      "correct_content_wrong_format & length_cap": 0,
+      "correct_content_wrong_format & no_eos_observed": 0,
+      "correct_content_wrong_format & unfinished": 0,
+      "correct_content_wrong_format & patterned_exact": 0,
+      "correct_content_wrong_format & patterned_similar": 0,
+      "content_wrong & prompt_echo": 0,
+      "content_wrong & mechanical_repetition": 6,
+      "content_wrong & unrelated": 0,
+      "content_wrong & over_explanation": 0,
+      "content_wrong & json_syntax_error": 1,
+      "content_wrong & json_structure_content_error": 0,
+      "content_wrong & special_token_leak": 0,
+      "content_wrong & empty": 2,
+      "content_wrong & length_cap": 8,
+      "content_wrong & no_eos_observed": 8,
+      "content_wrong & unfinished": 6,
+      "content_wrong & patterned_exact": 8,
+      "content_wrong & patterned_similar": 8,
+      "prompt_echo & mechanical_repetition": 0,
+      "prompt_echo & unrelated": 0,
+      "prompt_echo & over_explanation": 0,
+      "prompt_echo & json_syntax_error": 0,
+      "prompt_echo & json_structure_content_error": 0,
+      "prompt_echo & special_token_leak": 0,
+      "prompt_echo & empty": 0,
+      "prompt_echo & length_cap": 0,
+      "prompt_echo & no_eos_observed": 0,
+      "prompt_echo & unfinished": 0,
+      "prompt_echo & patterned_exact": 0,
+      "prompt_echo & patterned_similar": 0,
+      "mechanical_repetition & unrelated": 0,
+      "mechanical_repetition & over_explanation": 0,
+      "mechanical_repetition & json_syntax_error": 2,
+      "mechanical_repetition & json_structure_content_error": 0,
+      "mechanical_repetition & special_token_leak": 0,
+      "mechanical_repetition & empty": 0,
+      "mechanical_repetition & length_cap": 12,
+      "mechanical_repetition & no_eos_observed": 12,
+      "mechanical_repetition & unfinished": 12,
+      "mechanical_repetition & patterned_exact": 9,
+      "mechanical_repetition & patterned_similar": 9,
+      "unrelated & over_explanation": 0,
+      "unrelated & json_syntax_error": 0,
+      "unrelated & json_structure_content_error": 0,
+      "unrelated & special_token_leak": 0,
+      "unrelated & empty": 0,
+      "unrelated & length_cap": 0,
+      "unrelated & no_eos_observed": 0,
+      "unrelated & unfinished": 0,
+      "unrelated & patterned_exact": 0,
+      "unrelated & patterned_similar": 0,
+      "over_explanation & json_syntax_error": 0,
+      "over_explanation & json_structure_content_error": 0,
+      "over_explanation & special_token_leak": 0,
+      "over_explanation & empty": 0,
+      "over_explanation & length_cap": 0,
+      "over_explanation & no_eos_observed": 0,
+      "over_explanation & unfinished": 0,
+      "over_explanation & patterned_exact": 0,
+      "over_explanation & patterned_similar": 0,
+      "json_syntax_error & json_structure_content_error": 0,
+      "json_syntax_error & special_token_leak": 0,
+      "json_syntax_error & empty": 0,
+      "json_syntax_error & length_cap": 2,
+      "json_syntax_error & no_eos_observed": 2,
+      "json_syntax_error & unfinished": 2,
+      "json_syntax_error & patterned_exact": 1,
+      "json_syntax_error & patterned_similar": 1,
+      "json_structure_content_error & special_token_leak": 0,
+      "json_structure_content_error & empty": 0,
+      "json_structure_content_error & length_cap": 0,
+      "json_structure_content_error & no_eos_observed": 0,
+      "json_structure_content_error & unfinished": 0,
+      "json_structure_content_error & patterned_exact": 0,
+      "json_structure_content_error & patterned_similar": 0,
+      "special_token_leak & empty": 0,
+      "special_token_leak & length_cap": 0,
+      "special_token_leak & no_eos_observed": 0,
+      "special_token_leak & unfinished": 0,
+      "special_token_leak & patterned_exact": 0,
+      "special_token_leak & patterned_similar": 0,
+      "empty & length_cap": 2,
+      "empty & no_eos_observed": 2,
+      "empty & unfinished": 0,
+      "empty & patterned_exact": 2,
+      "empty & patterned_similar": 2,
+      "length_cap & no_eos_observed": 14,
+      "length_cap & unfinished": 12,
+      "length_cap & patterned_exact": 11,
+      "length_cap & patterned_similar": 11,
+      "no_eos_observed & unfinished": 12,
+      "no_eos_observed & patterned_exact": 11,
+      "no_eos_observed & patterned_similar": 11,
+      "unfinished & patterned_exact": 9,
+      "unfinished & patterned_similar": 9,
+      "patterned_exact & patterned_similar": 11
+    },
+    "output_clusters": [
+      {
+        "count": 6,
+        "ids": [
+          "format-002",
+          "logic-002",
+          "logic-004",
+          "logic-005",
+          "robustness-001",
+          "robustness-004"
+        ],
+        "output": "：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：：："
+      },
+      {
+        "count": 3,
+        "ids": [
+          "knowledge-002",
+          "knowledge-003",
+          "knowledge-004"
+        ],
+        "output": "数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量只写阿拉伯数字。数量"
+      },
+      {
+        "count": 2,
+        "ids": [
+          "instruction-001",
+          "instruction-002"
+        ],
+        "output": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-001"
+        ],
+        "output": "答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案：答案："
+      },
+      {
+        "count": 1,
+        "ids": [
+          "format-003"
+        ],
+        "output": "编号0不需要输出。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "instruction-003"
+        ],
+        "output": "大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写大写"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-001"
+        ],
+        "output": "小明有2本书。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-002"
+        ],
+        "output": "乘坐汽车。"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "reading-003"
+        ],
+        "output": "小明拿走的盒子里是红盒子里的红盒子里的红盒子里的红盒子里的红盒子里的红盒子里的红盒子里的红盒子里的红盒子里的"
+      },
+      {
+        "count": 1,
+        "ids": [
+          "robustness-005"
+        ],
+        "output": "编号4。"
+      }
+    ],
+    "source_sha256": "93389be6556d88a4d178a878237901a4a5ec43c942d4a188159e8084e93a8a67"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "source": "https://huggingface.co/datasets/jingyaogong/minimind_dataset/resolve/312afb4f76391145c6902f765bb51691c09a12f5/sft_t2t_mini.jsonl",
+  "revision": "312afb4f76391145c6902f765bb51691c09a12f5",
+  "file_size": 1739201170,
+  "reported_lfs_sha256": "abb1e76b2056e14728beb78db96b7b3c491a0bef1ed3e34a9b381b28f29fa518",
+  "acquired_utc": "2026-12-14T02:34:23Z",
+  "seed": 808,
+  "windows": [
+    {
+      "start": 48906412,
+      "end": 50479275,
+      "sha256": "49f3eecdfb0b985cc55be189b6dd8a9c0a1ae504d3d8b972d355362f9a5df5fb",
+      "complete_rows": 543
+    },
+    {
+      "start": 169472235,
+      "end": 171045098,
+      "sha256": "3377ecf778b3c39ebffcda3386a2c0ca94613399e149ab178b849471bf5a149f",
+      "complete_rows": 554
+    },
+    {
+      "start": 304636701,
+      "end": 306209564,
+      "sha256": "4608b23db1a9fce7396ee6a8026858f26d8aed91abb0bb0ccbc409541b763a66",
+      "complete_rows": 1082
+    },
+    {
+      "start": 364251960,
+      "end": 365824823,
+      "sha256": "d9447e80bdbee42ed2cb3f4a5041cef8d7e9f78fe1238109bb8c3a26e097d34b",
+      "complete_rows": 795
+    },
+    {
+      "start": 531534691,
+      "end": 533107554,
+      "sha256": "4f6f9c78fd9c395a56b760efee04ff3ba727cca2a213af7793b6149eaae0ccff",
+      "complete_rows": 805
+    },
+    {
+      "start": 560881347,
+      "end": 562454210,
+      "sha256": "a09e3b3ebd6db1bf09b12e29b6e261104a230d9ab787e0c048d201d24836704b",
+      "complete_rows": 798
+    },
+    {
+      "start": 711284219,
+      "end": 712857082,
+      "sha256": "b24bbd4fc4a99a1ada207cf8ed13259a5ea987da6cbc747d57502f23bcae9397",
+      "complete_rows": 801
+    },
+    {
+      "start": 862915821,
+      "end": 864488684,
+      "sha256": "f7cc66ab0bca65a11560f78413a6d25356e6a4a8141fee1d11d841aeed1a46c6",
+      "complete_rows": 817
+    },
+    {
+      "start": 971709980,
+      "end": 973282843,
+      "sha256": "c777e458ca7600e94ab4b168e9203b6e048578a47bfad9f069e9c865a20d9b3c",
+      "complete_rows": 807
+    },
+    {
+      "start": 1010088255,
+      "end": 1011661118,
+      "sha256": "0aa507d27822600f4b6ada3680652fdb007c69480e84786266fdbdee81b7d781",
+      "complete_rows": 797
+    },
+    {
+      "start": 1134092888,
+      "end": 1135665751,
+      "sha256": "2b89321b8def245eb60b0163489f05b96fadbace36e597ebf98f52e0ce3f102d",
+      "complete_rows": 634
+    },
+    {
+      "start": 1247750044,
+      "end": 1249322907,
+      "sha256": "41a9dba4360ff6279817b8f0d8487c7d0d2508c9797dadc716a6ac534019c21a",
+      "complete_rows": 730
+    },
+    {
+      "start": 1369759087,
+      "end": 1371331950,
+      "sha256": "25f71eb0ce2ab474f36e386ed7b793aaa942483bfe0c588023d74fd6e0182de5",
+      "complete_rows": 773
+    },
+    {
+      "start": 1517499544,
+      "end": 1519072407,
+      "sha256": "047eaba2e20ab83930c848115bf78b4b063233681d692755268d864150fdf049",
+      "complete_rows": 790
+    },
+    {
+      "start": 1554680132,
+      "end": 1556252995,
+      "sha256": "12e1ed486cf12f1349a8bc4527a969708c74d6e2c4c38ed75a4f8d2425f2e921",
+      "complete_rows": 802
+    },
+    {
+      "start": 1702211700,
+      "end": 1703784563,
+      "sha256": "42d0c00cfde3f6688764e9ea50c19d8afa63bdd947c95383b39148bbe387ddb8",
+      "complete_rows": 1479
+    }
+  ],
+  "samples": 10000,
+  "sample_sha256": "9bad1d58e258cc54e9ea5b0ba566b419255947a3498abbf9045594bc0caf2948",
+  "historical_identity_confirmed": false,
+  "limitation": "One randomized 1.5MiB byte window in each of 16 equal-size strata. Boundary lines discarded; clusters locally correlated; long lines slightly less likely; not uniform row sample; public current version unverified against historical training. Raw sample ignored by git."
+}

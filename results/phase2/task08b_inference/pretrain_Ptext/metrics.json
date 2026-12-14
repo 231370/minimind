@@ -1,0 +1,145 @@
+{
+  "n": 6,
+  "strict": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.3903430336530645
+    ]
+  },
+  "output_form": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.3903430336530645
+    ]
+  },
+  "prompt_echo": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.3903430336530645
+    ]
+  },
+  "repetition": {
+    "k": 2,
+    "n": 6,
+    "rate": 0.3333333333333333,
+    "wilson95": [
+      0.09676933255921683,
+      0.7000116786584712
+    ]
+  },
+  "abnormal": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0,
+    "wilson95": [
+      0.6096569663469354,
+      0.9999999999999999
+    ]
+  },
+  "eos": {
+    "k": 4,
+    "n": 6,
+    "rate": 0.6666666666666666,
+    "wilson95": [
+      0.29998832134152864,
+      0.9032306674407831
+    ]
+  },
+  "content_correct": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0
+  },
+  "content_wrong": {
+    "k": 0,
+    "n": 6,
+    "rate": 0.0
+  },
+  "content_uncertain": {
+    "k": 6,
+    "n": 6,
+    "rate": 1.0
+  },
+  "json_syntax": {
+    "k": 0,
+    "n": 1,
+    "rate": 0.0
+  },
+  "json_correct": {
+    "k": 0,
+    "n": 0,
+    "rate": null
+  },
+  "instruction_following": {
+    "k": 0,
+    "n": 1
+  },
+  "unique_outputs": 3,
+  "duplicate_excess_rate": 0.5,
+  "duplicate_member_rate": 0.6666666666666666,
+  "mean_tokens": 22.0,
+  "total_inference_s": 1.0151582909999988,
+  "flags": {
+    "correct_content_wrong_format": {
+      "k": 0,
+      "n": 6
+    },
+    "content_wrong": {
+      "k": 0,
+      "n": 6
+    },
+    "prompt_echo": {
+      "k": 0,
+      "n": 6
+    },
+    "mechanical_repetition": {
+      "k": 2,
+      "n": 6
+    },
+    "unrelated": {
+      "k": 0,
+      "n": 6
+    },
+    "over_explanation": {
+      "k": 0,
+      "n": 6
+    },
+    "json_syntax_error": {
+      "k": 1,
+      "n": 6
+    },
+    "json_structure_content_error": {
+      "k": 0,
+      "n": 6
+    },
+    "special_token_leak": {
+      "k": 0,
+      "n": 6
+    },
+    "empty": {
+      "k": 4,
+      "n": 6
+    },
+    "length_cap": {
+      "k": 2,
+      "n": 6
+    },
+    "no_eos_observed": {
+      "k": 2,
+      "n": 6
+    },
+    "unfinished": {
+      "k": 1,
+      "n": 6
+    }
+  }
+}

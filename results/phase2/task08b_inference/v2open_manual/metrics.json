@@ -1,0 +1,145 @@
+{
+  "n": 4,
+  "strict": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.48990002040399916
+    ]
+  },
+  "output_form": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.48990002040399916
+    ]
+  },
+  "prompt_echo": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.48990002040399916
+    ]
+  },
+  "repetition": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.48990002040399916
+    ]
+  },
+  "abnormal": {
+    "k": 1,
+    "n": 4,
+    "rate": 0.25,
+    "wilson95": [
+      0.045586062644636216,
+      0.6993639475573634
+    ]
+  },
+  "eos": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0,
+    "wilson95": [
+      0.0,
+      0.48990002040399916
+    ]
+  },
+  "content_correct": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0
+  },
+  "content_wrong": {
+    "k": 0,
+    "n": 4,
+    "rate": 0.0
+  },
+  "content_uncertain": {
+    "k": 4,
+    "n": 4,
+    "rate": 1.0
+  },
+  "json_syntax": {
+    "k": 0,
+    "n": 0,
+    "rate": null
+  },
+  "json_correct": {
+    "k": 0,
+    "n": 0,
+    "rate": null
+  },
+  "instruction_following": {
+    "k": 0,
+    "n": 0
+  },
+  "unique_outputs": 4,
+  "duplicate_excess_rate": 0.0,
+  "duplicate_member_rate": 0.0,
+  "mean_tokens": 64.0,
+  "total_inference_s": 1.872113041,
+  "flags": {
+    "correct_content_wrong_format": {
+      "k": 0,
+      "n": 4
+    },
+    "content_wrong": {
+      "k": 0,
+      "n": 4
+    },
+    "prompt_echo": {
+      "k": 0,
+      "n": 4
+    },
+    "mechanical_repetition": {
+      "k": 0,
+      "n": 4
+    },
+    "unrelated": {
+      "k": 0,
+      "n": 4
+    },
+    "over_explanation": {
+      "k": 0,
+      "n": 4
+    },
+    "json_syntax_error": {
+      "k": 0,
+      "n": 4
+    },
+    "json_structure_content_error": {
+      "k": 0,
+      "n": 4
+    },
+    "special_token_leak": {
+      "k": 0,
+      "n": 4
+    },
+    "empty": {
+      "k": 0,
+      "n": 4
+    },
+    "length_cap": {
+      "k": 4,
+      "n": 4
+    },
+    "no_eos_observed": {
+      "k": 4,
+      "n": 4
+    },
+    "unfinished": {
+      "k": 3,
+      "n": 4
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "n": 60,
+  "strict": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "wilson95": [
+      -6.938893903907228e-18,
+      0.06017393047793289
+    ]
+  },
+  "output_form": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0,
+    "wilson95": [
+      -6.938893903907228e-18,
+      0.06017393047793289
+    ]
+  },
+  "prompt_echo": {
+    "k": 18,
+    "n": 60,
+    "rate": 0.3,
+    "wilson95": [
+      0.19898010252726892,
+      0.42508946966390415
+    ]
+  },
+  "repetition": {
+    "k": 33,
+    "n": 60,
+    "rate": 0.55,
+    "wilson95": [
+      0.42491714548981496,
+      0.6690654614623918
+    ]
+  },
+  "abnormal": {
+    "k": 39,
+    "n": 60,
+    "rate": 0.65,
+    "wilson95": [
+      0.5236238380947751,
+      0.7583239827618451
+    ]
+  },
+  "eos": {
+    "k": 11,
+    "n": 60,
+    "rate": 0.18333333333333332,
+    "wilson95": [
+      0.1055768903713613,
+      0.29919993226466285
+    ]
+  },
+  "content_correct": {
+    "k": 2,
+    "n": 60,
+    "rate": 0.03333333333333333
+  },
+  "content_wrong": {
+    "k": 0,
+    "n": 60,
+    "rate": 0.0
+  },
+  "content_uncertain": {
+    "k": 58,
+    "n": 60,
+    "rate": 0.9666666666666667
+  },
+  "json_syntax": {
+    "k": 0,
+    "n": 9,
+    "rate": 0.0
+  },
+  "json_correct": {
+    "k": 0,
+    "n": 0,
+    "rate": null
+  },
+  "instruction_following": {
+    "k": 0,
+    "n": 9
+  },
+  "unique_outputs": 56,
+  "duplicate_excess_rate": 0.06666666666666667,
+  "duplicate_member_rate": 0.13333333333333333,
+  "mean_tokens": 112.46666666666667,
+  "total_inference_s": 33.458325456,
+  "flags": {
+    "correct_content_wrong_format": {
+      "k": 2,
+      "n": 60
+    },
+    "content_wrong": {
+      "k": 0,
+      "n": 60
+    },
+    "prompt_echo": {
+      "k": 18,
+      "n": 60
+    },
+    "mechanical_repetition": {
+      "k": 33,
+      "n": 60
+    },
+    "unrelated": {
+      "k": 0,
+      "n": 60
+    },
+    "over_explanation": {
+      "k": 0,
+      "n": 60
+    },
+    "json_syntax_error": {
+      "k": 9,
+      "n": 60
+    },
+    "json_structure_content_error": {
+      "k": 0,
+      "n": 60
+    },
+    "special_token_leak": {
+      "k": 3,
+      "n": 60
+    },
+    "empty": {
+      "k": 0,
+      "n": 60
+    },
+    "length_cap": {
+      "k": 49,
+      "n": 60
+    },
+    "no_eos_observed": {
+      "k": 49,
+      "n": 60
+    },
+    "unfinished": {
+      "k": 44,
+      "n": 60
+    }
+  }
+}

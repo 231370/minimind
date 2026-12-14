@@ -1,0 +1,22 @@
+{
+  "environment": {
+    "git_commit": "2415562ac6a5cd695ce821efbe42c9c339543f2c",
+    "tracked_diff_sha256": "9f809936bb47ae898e11ee63e1f5036f48d425d45ffe053f6f7795bbda519ed8",
+    "torch": "2.8.0",
+    "seed": 42,
+    "time_utc": "2026-12-14T03:00:46Z",
+    "hardware": {
+      "chip": null,
+      "cpu_cores": null,
+      "memory_bytes": null,
+      "os": "macOS-26.6-arm64-arm-64bit",
+      "architecture": "arm64"
+    },
+    "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+    "torch_num_threads": 4,
+    "torch_num_interop_threads": 10
+  },
+  "records": 316,
+  "scorer_sha256": "0bdb8fdfb54b748f3c21a1fe6fec69dbec249213327c9641179799ba6e49c424",
+  "reviewer_sha256": "05186e9b63371cafc6da963fe6908a4d7eed67168335e48728efd2721118fc3a"
+}

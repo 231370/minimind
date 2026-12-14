@@ -1,0 +1,16 @@
+{
+  "sha256": "addee5cdecb352ad05cd75b36721d67e620453d3f3cf5f37385f9c78ab10b67e",
+  "samples": 120,
+  "seed": 808,
+  "split": "15 development families / 15 holdout families, 60 each",
+  "near_duplicate_threshold": 0.75,
+  "near_duplicates": [],
+  "exact_duplicates": 0,
+  "holdout_policy": "Do not infer holdout in task08; exclude its families and direct variants from task09 training",
+  "open_rubric": [
+    "relevance",
+    "factual soundness",
+    "clarity",
+    "completion; manual only, no strict score"
+  ]
+}

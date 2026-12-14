@@ -1,0 +1,174 @@
+{
+  "lengths": {
+    "256": {
+      "assistant_body_truncated": 8679,
+      "truncated": 8697,
+      "assistant_truncated": 8697,
+      "eos_total": 12561,
+      "eos_retained": 2057,
+      "supervised": 1946012,
+      "nonpad": 2405244,
+      "pad_supervised": 0,
+      "user_system_supervised": 0,
+      "zero_supervision": 24,
+      "mask_mismatch": 0,
+      "assistant_turns": 12561,
+      "assistant_turns_retained": 10629,
+      "full_tokens": 4788035,
+      "effective_labels": 1946012,
+      "eos_newline_matches": 12561,
+      "n": 10000
+    },
+    "512": {
+      "assistant_body_truncated": 4335,
+      "truncated": 4381,
+      "assistant_truncated": 4381,
+      "eos_total": 12561,
+      "eos_retained": 7641,
+      "supervised": 3717776,
+      "nonpad": 4207533,
+      "pad_supervised": 0,
+      "user_system_supervised": 0,
+      "zero_supervision": 0,
+      "mask_mismatch": 305,
+      "assistant_turns": 12561,
+      "assistant_turns_retained": 11895,
+      "full_tokens": 4788035,
+      "effective_labels": 3717776,
+      "eos_newline_matches": 12561,
+      "n": 10000
+    },
+    "768": {
+      "assistant_body_truncated": 511,
+      "truncated": 519,
+      "assistant_truncated": 519,
+      "eos_total": 12561,
+      "eos_retained": 11983,
+      "supervised": 4215911,
+      "nonpad": 4718743,
+      "pad_supervised": 0,
+      "user_system_supervised": 0,
+      "zero_supervision": 0,
+      "mask_mismatch": 439,
+      "assistant_turns": 12561,
+      "assistant_turns_retained": 12475,
+      "full_tokens": 4788035,
+      "effective_labels": 4215911,
+      "eos_newline_matches": 12561,
+      "n": 10000
+    }
+  },
+  "distribution": {
+    "turns": {
+      "mean": 1.2561,
+      "p50": 1.0,
+      "p90": 2.0,
+      "sum": 12561
+    },
+    "user_tokens": {
+      "mean": 33.5521,
+      "p50": 24.0,
+      "p90": 70.0,
+      "sum": 335521
+    },
+    "assistant_tokens": {
+      "mean": 302.5899,
+      "p50": 321.0,
+      "p90": 534.0,
+      "sum": 3025899
+    },
+    "full_tokens": {
+      "mean": 478.8035,
+      "p50": 488.0,
+      "p90": 705.0,
+      "sum": 4788035
+    },
+    "short_reply": {
+      "mean": 0.0209,
+      "p50": 0.0,
+      "p90": 0.0,
+      "sum": 209
+    },
+    "long_reply": {
+      "mean": 0.7485,
+      "p50": 1.0,
+      "p90": 1.0,
+      "sum": 7485
+    },
+    "code": {
+      "mean": 0.0741,
+      "p50": 0.0,
+      "p90": 0.0,
+      "sum": 741
+    },
+    "json_like": {
+      "mean": 0.001,
+      "p50": 0.0,
+      "p90": 0.0,
+      "sum": 10
+    },
+    "instruction_like": {
+      "mean": 0.0548,
+      "p50": 0.0,
+      "p90": 0.0,
+      "sum": 548
+    },
+    "echo_like": {
+      "mean": 0.3338,
+      "p50": 0.0,
+      "p90": 1.0,
+      "sum": 3338
+    },
+    "system": {
+      "mean": 0.0,
+      "p50": 0.0,
+      "p90": 0.0,
+      "sum": 0
+    },
+    "empty_think": {
+      "mean": 0.7149,
+      "p50": 1.0,
+      "p90": 1.0,
+      "sum": 7149
+    },
+    "nonempty_think": {
+      "mean": 0.3479,
+      "p50": 0.0,
+      "p90": 1.0,
+      "sum": 3479
+    },
+    "tool": {
+      "mean": 0.0,
+      "p50": 0.0,
+      "p90": 0.0,
+      "sum": 0
+    }
+  },
+  "duplicate_excess": 35,
+  "failures": [],
+  "elapsed_s": 46.292474291,
+  "sample_sha256": "9bad1d58e258cc54e9ea5b0ba566b419255947a3498abbf9045594bc0caf2948",
+  "environment": {
+    "git_commit": "2415562ac6a5cd695ce821efbe42c9c339543f2c",
+    "tracked_diff_sha256": "62dc11861c699f539809edc19198718b35878508a16e640ef8a0994f59ce5835",
+    "torch": "2.8.0",
+    "seed": 42,
+    "time_utc": "2026-12-14T03:00:42Z",
+    "hardware": {
+      "chip": null,
+      "cpu_cores": null,
+      "memory_bytes": null,
+      "os": "macOS-26.6-arm64-arm-64bit",
+      "architecture": "arm64"
+    },
+    "python": "3.9.6 (default, May 22 2026, 11:13:45) \n[Clang 21.0.0 (clang-2100.1.1.101)]",
+    "torch_num_threads": 4,
+    "torch_num_interop_threads": 10
+  },
+  "source_hashes": {
+    "dataset/lm_dataset.py": "7e6eb82f760d2e7db3cfbc60a74bed9a179b7d8667fd8b49e4a3c010391707ab",
+    "model/model_minimind.py": "548f1203282dccb3be43227b11463f469b976afbab614df52828bdd246c3786f",
+    "model/tokenizer_config.json": "d7cd6a60c9f191c4f9ffec69b2eb289ad2f960366724f328b681ae1e46e4c110",
+    "/Users/toph/Documents/Projects/minimind/experiments/task08/audit.py": "4ae1deaf4dd3fd7ec4d6ffc86e1543c5fbc63a7c6ac9370e2e807e81bb68ac7b"
+  }
+}

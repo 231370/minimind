@@ -1,0 +1,6 @@
+[
+ {"id":"v2-12-0","relevance":"poor","factual_soundness":"wrong","clarity":"partial","completion":"truncated","basis":"刷牙问题转向电子设备、眼睛疲劳，未解释口腔清洁"},
+ {"id":"v2-12-1","relevance":"partial","factual_soundness":"wrong","clarity":"poor","completion":"truncated","basis":"去除病菌方向相关，但随后声称肥皂分解产生细菌病毒，不能计内容正确"},
+ {"id":"v2-12-2","relevance":"good","factual_soundness":"supported_in_visible_part","clarity":"repetitive","completion":"truncated","basis":"光合作用将光能转化为化学能基本正确，但重复并在第二点截断；仅部分成功"},
+ {"id":"v2-12-3","relevance":"poor","factual_soundness":"wrong","clarity":"poor","completion":"truncated","basis":"未说明运动补水原因，出现身体在水中蒸发等错误说法"}
+]

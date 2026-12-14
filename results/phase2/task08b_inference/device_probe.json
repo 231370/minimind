@@ -1,0 +1,30 @@
+[
+  {
+    "device": "cpu",
+    "repeat": 0,
+    "total_s": 0.32380141699999987,
+    "ttft_s": 0.01342454199999965,
+    "decode_s": 0.3103768750000002,
+    "tokens": 64
+  },
+  {
+    "device": "cpu",
+    "repeat": 1,
+    "total_s": 0.3195786250000001,
+    "ttft_s": 0.013046457999999816,
+    "decode_s": 0.3065321670000003,
+    "tokens": 64
+  },
+  {
+    "device": "cpu",
+    "repeat": 2,
+    "total_s": 0.3207834589999998,
+    "ttft_s": 0.01305849999999964,
+    "decode_s": 0.3077249590000002,
+    "tokens": 64
+  },
+  {
+    "device": "mps",
+    "error": "RuntimeError('The MPS backend is supported on MacOS 13.0+.Current OS version can be queried using `sw_vers`')"
+  }
+]
