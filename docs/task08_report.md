@@ -80,3 +80,5 @@ V2共120条、30模板族，dev/holdout各60，构建脚本、seed808、哈希�
 详细证据见[08A](task08a_badcase_analysis.md)、[08B](task08b_inference_optimization.md)、[08C](task08c_sft_data_audit.md)。代码入口与验收清单见[复现补充](task08_reproduce.md)。所有正式自由生成原始结果、配置/seed、权重/数据/源文件hash、运行环境、时长、失败/未执行列表保留在results/phase2。Teacher Forcing与审计有各自metadata；运行时HEAD仍2415562，新增脚本当时未追踪，最终交付提交保存同一源代码；不能误称当时完全clean工作树或HEAD已包含新脚本。
 
 未完成的边界：没有历史训练语料身份证明；真实语料是当前公开版本的分散窗口抽样；没有执行训练因果消融；没有证明全面正确率提升；自动内容标注保守、uncertain多。以上均保留为限制，没有用虚构结果补齐。MPS当前沙箱不可用，因此选CPU。Git提交/推送、完整测试数与最终成本见delivery.json及最终回复。
+
+最终验收：34项测试全部通过、pip check通过、1540条生成无错误、baseline140/140逐Token一致、核心源码及v1历史文件不变，两个权重hash与阶段一一致。25组生成93606Token，累计推理606.66秒（约10.1分钟；不是全部任务CPU时间），Teacher Forcing与最终单次审计时长见delivery.json；开发审计重跑未单独精确计时。公开语料范围下载24MiB，付费API成本0、训练更新0。主成果提交6179e9e已正常推送origin/resume-optimization，master仍f659b55；本段由后续交付记录提交保存。

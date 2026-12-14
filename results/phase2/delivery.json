@@ -29,14 +29,16 @@
   "paid_api_cost": 0,
   "training_updates": 0,
   "v2_holdout_evaluated": 0,
-  "artifact_files": 128,
-  "artifact_bytes": 21642049,
-  "git_status": "pending commit/push; see final reply",
+  "git_status": "experiment commit successfully pushed to origin/resume-optimization; delivery-note follow-up commit records this observation",
   "limitations": [
     "current public data is not verified historical corpus",
     "CPU inference, MPS unavailable in sandbox",
     "conservative semantic scoring with many uncertain",
     "wall inference timings not benchmark speedups"
   ],
-  "cost_note": "Inference sum across25 groups; audit cost is final single run, development reruns not separately timed. Not total CPU time."
+  "cost_note": "Inference sum across25 groups; audit cost is final single run, development reruns not separately timed. Not total CPU time.",
+  "experiment_commit": "6179e9e780b4c2640ac7988b1b263cd9fb5f0d38",
+  "master_commit": "f659b55761b754d306bd140573493a6543cafd7f",
+  "artifact_files_excluding_delivery": 129,
+  "artifact_bytes_excluding_delivery": 21822040
 }
